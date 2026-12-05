@@ -1,4 +1,4 @@
-#+TITLE: Zajedničko mišljenje s mašinama — Od individualnog kognitivnog proširenja do kolektivne kognitivne organizacije
+#+TITLE: Zajedničko razmišljenje s mašinama — Od individualnog kognitivnog proširenja do kolektivne kognitivne organizacije
 #+AUTHOR: Milos Rancic
 #+LANGUAGE: sr
 #+DATE: 2026-12-05
