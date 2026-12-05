@@ -11,3 +11,7 @@ Canonical development series by Milos Rancic. The original essays repository is 
 - [07-folk-cognition-conspiracies-novelty](07-folk-cognition-conspiracies-novelty.org)
 - [08-authorship](08-authorship.org)
 - [09-thinking-together-with-machines](09-thinking-together-with-machines.org)
+
+## Translations
+
+- [09 — Zajedničko mišljenje s mašinama (sr)](translations/sr/09-thinking-together-with-machines.org)
