@@ -7,3 +7,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · Why a recovered queue can wait forever](systems/mad-reboot-credit.md)
 - [Systems science · How much overlap survives a change of voters?](systems/mad-voter-overlap.md)
 - [Systems science · Can a fully copied handoff still be unavailable?](systems/mad-handoff-availability.md)
+- [Systems science · When a signed handoff can outlive its voters](systems/mad-portable-decisions.md)
