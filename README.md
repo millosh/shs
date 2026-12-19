@@ -11,3 +11,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · When spreading replicas makes some outages worse](systems/mad-correlated-placement.md)
 - [Systems science · How much does a surviving service cost?](systems/mad-resilient-lease-cost.md)
 - [Systems science · How duplicate reviews consume a shared attention budget](systems/mad-attention-budget.md)
+- [Systems science · When faster review lets an objection arrive too late](systems/mad-delayed-objections.md)
