@@ -4,3 +4,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Essays — canonical development home](essays/)
 - [Systems science · What can a surviving population reconstruct?](systems/mad-reconstruction.md)
 - [Systems science · When a fair scheduler restarts, who gets the first packet?](systems/mad-restart-fairness.md)
+- [Systems science · Why a recovered queue can wait forever](systems/mad-reboot-credit.md)
