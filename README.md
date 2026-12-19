@@ -6,3 +6,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · When a fair scheduler restarts, who gets the first packet?](systems/mad-restart-fairness.md)
 - [Systems science · Why a recovered queue can wait forever](systems/mad-reboot-credit.md)
 - [Systems science · How much overlap survives a change of voters?](systems/mad-voter-overlap.md)
+- [Systems science · Can a fully copied handoff still be unavailable?](systems/mad-handoff-availability.md)
