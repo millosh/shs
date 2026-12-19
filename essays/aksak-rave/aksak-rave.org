@@ -1,0 +1,30 @@
+* Can a rave groove breathe in seven?
+Draft 0.1 · 19 December 2026 · Listening study in preparation
+
+Imagine a dancer marking three steps. The first step takes as much time as three short pulses. The second and third take two each. A kick can land on every step and still sound clumsy. If its tail and the bass recovery take exactly the same time after every strike, they occupy a different fraction of each step. The long step can feel empty and the short ones crowded.
+
+This suggests a musical question. How much of the character of an asymmetric dance can survive when the sound of the rhythm section changes completely?
+
+** The experiment
+The song is /Makedonsko devojče/. The performance used here is [[https://www.youtube.com/watch?v=gnyRMvuujPA][Warriors of Merope]]. The distinction matters. Our measurements concern this recording. Other arrangements of the song can place accents differently.
+
+Count seven equal units. Give extra weight to 1, 4 and 6. The resulting groups are 3 + 2 + 2. In a representative 1.596-second cycle, an idealized long step lasts 684 ms and each short one 456 ms. A bass recovery lasting a quarter of each step would therefore take 171 ms and 114 ms respectively. In the actual arrangement the boundaries follow the performance.
+
+A computer can hear repetition without knowing where the dancer puts a foot down. An initial ranking of periodicities slightly favored 2 + 3 + 2. Rotating the beginning of a cycle changes its description. On the retained timing map, mean onset strengths at the seven positions were approximately 4.95, 1.88, 2.86, 3.85, 1.58, 3.17 and 1.47 in relative units. The strongest three support 1, 4 and 6. This is a consistency check. We used attacks in the same recording to construct the map, so it cannot independently validate the transcription.
+
+** Three ways to organise the same material
+All three arrangements use the same source performance, estimated vocal stem, harmonic and percussive components, melody estimates and 105-cycle map. The production system schedules the electronic kick, bass recovery and accents in local musical time. The melody supplies pitch material for plucked and synthesized replies.
+
+- A, Pure Aksak. The electronic rhythm reinforces the long and short steps. The plucked line articulates the group starts and leaves room for the original tune.
+- B, Psychedelic Aksak. A rolling bass fills the subdivisions. A changing resonant timbre and delayed replies make a repeated melodic shape evolve across several cycles.
+- C, Polyrhythmic Rave. The main kick keeps the three steps. A second figure marks every two eighths and emphasizes every other strike. The shorter pattern meets the bar line again after two bars. Its four-eighth accent returns to the bar line after four bars, since four bars contain 28 eighths. This describes the underlying pattern. The arrangement also switches that figure on and off.
+
+** What would count as a better fit?
+Ask listeners to tap the three steps through a transition. Then ask them to hum the melody and point to any place where the electronic rhythm pulled them away from the song. A listener can find a groove exciting and still lose the first step. Those are two different observations.
+
+The three listening exports last about 170 seconds each. Measured integrated loudness is −12.0, −12.0 and −12.1 LUFS respectively. Start with the returns near 1:36 and 2:14, then listen to complete takes. Rotate playback order between listeners. Record recognition, ease of keeping the step pattern, perceived energy and preference separately. Include people familiar with the dance and people hearing it for the first time.
+
+These versions change several things together. A preference for B could be a preference for its timbre. A follow-up should hold the notes, sound design and gain constant while switching only between fixed-duration and group-relative envelopes. Compare tap offsets as a fraction of the local step duration and count missed downbeats separately. The hypothesis is that group-relative recovery improves continuity through the short steps. The test could just as easily show that listeners prefer fixed recovery.
+
+** Scope and status
+This is a production prototype and a proposed listening study. No listener ranking or causal finding is claimed. Separation can leave traces of other instruments, and a pitch tracker can follow an overtone. The timing map includes editorial choices. Other asymmetric meters need independent tests. No source audio, stems or remixes are distributed with this draft.

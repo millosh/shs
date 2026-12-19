@@ -5,3 +5,5 @@ Canonical development home for the essays previously published at [millosh/essay
 - [Thinking with Machines](thinking-with-machines/)
 - [epllmdas](epllmdas/)
 - [mltzip](mltzip/)
+
+- [Aksak Rave — Can a rave groove breathe in seven? (draft)](aksak-rave/aksak-rave.org)
