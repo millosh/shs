@@ -9,3 +9,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · Can a fully copied handoff still be unavailable?](systems/mad-handoff-availability.md)
 - [Systems science · When a signed handoff can outlive its voters](systems/mad-portable-decisions.md)
 - [Systems science · When spreading replicas makes some outages worse](systems/mad-correlated-placement.md)
+- [Systems science · How much does a surviving service cost?](systems/mad-resilient-lease-cost.md)
