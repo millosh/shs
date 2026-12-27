@@ -1,0 +1,19 @@
+test_confounding (__main__.Check.test_confounding) ... ok
+test_direct_differences (__main__.Check.test_direct_differences) ... ok
+test_rank_oracle (__main__.Check.test_rank_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_confounding (__main__.Check.test_confounding) ... ok
+test_direct_differences (__main__.Check.test_direct_differences) ... ok
+test_rank_oracle (__main__.Check.test_rank_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
