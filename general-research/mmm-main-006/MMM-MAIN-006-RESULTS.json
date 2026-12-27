@@ -1,0 +1,64 @@
+{
+  "cycle": {
+    "edges": 6,
+    "one_landmark_loss": {
+      "example": [
+        0,
+        1,
+        2
+      ],
+      "minimum": 3,
+      "number_optimal": 8
+    },
+    "ordinary": {
+      "example": [
+        0,
+        1
+      ],
+      "minimum": 2,
+      "number_optimal": 12
+    }
+  },
+  "path": {
+    "edges": 5,
+    "one_landmark_loss": {
+      "example": [
+        0,
+        5
+      ],
+      "minimum": 2,
+      "number_optimal": 1
+    },
+    "ordinary": {
+      "example": [
+        0
+      ],
+      "minimum": 1,
+      "number_optimal": 2
+    }
+  },
+  "star": {
+    "edges": 5,
+    "one_landmark_loss": {
+      "example": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "minimum": 5,
+      "number_optimal": 1
+    },
+    "ordinary": {
+      "example": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "minimum": 4,
+      "number_optimal": 5
+    }
+  }
+}

@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_independent_floyd_pair_oracle (__main__.QC.test_independent_floyd_pair_oracle) ... ok
+test_known_small_cases (__main__.QC.test_known_small_cases) ... ok
+test_landmark_loss (__main__.QC.test_landmark_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
