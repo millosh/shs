@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_fold_and_ratio (__main__.QC.test_fold_and_ratio) ... ok
+test_identical_closure (__main__.QC.test_identical_closure) ... ok
+test_integer_cross_products (__main__.QC.test_integer_cross_products) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK

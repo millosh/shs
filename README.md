@@ -28,3 +28,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Geometry before new hardware: a planar miniaturization bound for a benign printed frame](materials-additive-manufacturing/mmm-mat-001/)
 - [Materials and additive manufacturing · Clearance budgets under miniaturization: a conservative diameter-error model for passive printed fits](materials-additive-manufacturing/mmm-mat-002/)
 - [Materials and additive manufacturing · Size-aware tessellation budgets for benign circular features](materials-additive-manufacturing/mmm-mat-003/)
+- [Microbiology · Closure, absolute abundance and ratio interpretation: a synthetic microbiome counterexample](microbiology/mmm-micro-002/)
