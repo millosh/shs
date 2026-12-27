@@ -24,3 +24,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Preserving relative timing under abstraction: a finite orbit-counting reference](general-research/mmm-main-004/)
 - [General research · When can two idealized decay models be distinguished? An exact absolute-error reference](general-research/mmm-main-005/)
 - [General research · Landmark distinguishability and loss tolerance in idealized spatial graphs](general-research/mmm-main-006/)
+- [General research · When context-sensitive switching fails to improve a fixed strategy](general-research/mmm-main-007/)

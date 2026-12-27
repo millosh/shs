@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_extremes (__main__.QC.test_extremes) ... ok
+test_independent_outcome_enumeration (__main__.QC.test_independent_outcome_enumeration) ... ok
+test_strict_cost (__main__.QC.test_strict_cost) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

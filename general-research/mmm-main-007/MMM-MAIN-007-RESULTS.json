@@ -1,0 +1,36 @@
+{
+  "fixed_A": 11,
+  "fixed_B": 15,
+  "perfect_informed": 17,
+  "rows": [
+    {
+      "max_cost_to_tie_B": "-4",
+      "q": "1/2",
+      "switch_probability": "1/2",
+      "unit_cost_expected": "25/2",
+      "zero_cost_expected": "13"
+    },
+    {
+      "max_cost_to_tie_B": "0",
+      "q": "3/4",
+      "switch_probability": "5/8",
+      "unit_cost_expected": "115/8",
+      "zero_cost_expected": "15"
+    },
+    {
+      "max_cost_to_tie_B": "32/25",
+      "q": "7/8",
+      "switch_probability": "25/32",
+      "unit_cost_expected": "487/32",
+      "zero_cost_expected": "16"
+    },
+    {
+      "max_cost_to_tie_B": "2",
+      "q": "1",
+      "switch_probability": "1",
+      "unit_cost_expected": "16",
+      "zero_cost_expected": "17"
+    }
+  ],
+  "strict_switch_rule": "q>3/4 and c < (8*q-6)/(q*q+(1-q)**2), c>=0"
+}
