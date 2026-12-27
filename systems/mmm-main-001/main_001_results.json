@@ -1,0 +1,107 @@
+{
+  "classification": "synthetic finite-state model, no live workflow or human trial",
+  "configurations": [
+    {
+      "adopted": 0,
+      "arcs": 16,
+      "preexisting_authority": false,
+      "shared": false,
+      "states": 15,
+      "violations": []
+    },
+    {
+      "adopted": 2,
+      "arcs": 56,
+      "preexisting_authority": true,
+      "shared": false,
+      "states": 41,
+      "violations": []
+    },
+    {
+      "adopted": 0,
+      "arcs": 36,
+      "preexisting_authority": false,
+      "shared": true,
+      "states": 27,
+      "violations": []
+    },
+    {
+      "adopted": 2,
+      "arcs": 162,
+      "preexisting_authority": true,
+      "shared": true,
+      "states": 77,
+      "violations": []
+    }
+  ],
+  "mutants": {
+    "failed_test": {
+      "caught": true,
+      "shortest_counterexample": {
+        "invariant": "adoption-gate",
+        "trace": [
+          [
+            "R",
+            "review"
+          ],
+          [
+            "P",
+            "pilot"
+          ],
+          [
+            "P",
+            "assent"
+          ],
+          [
+            "R",
+            "test_fail"
+          ],
+          [
+            "C",
+            "assent"
+          ],
+          [
+            "P",
+            "adopt"
+          ]
+        ]
+      }
+    },
+    "ignore_consent": {
+      "caught": true,
+      "shortest_counterexample": {
+        "invariant": "adoption-gate",
+        "trace": [
+          [
+            "R",
+            "review"
+          ],
+          [
+            "P",
+            "pilot"
+          ],
+          [
+            "R",
+            "test_pass"
+          ],
+          [
+            "P",
+            "adopt"
+          ]
+        ]
+      }
+    },
+    "self_review": {
+      "caught": true,
+      "shortest_counterexample": {
+        "invariant": "self-review",
+        "trace": [
+          [
+            "P",
+            "review"
+          ]
+        ]
+      }
+    }
+  }
+}

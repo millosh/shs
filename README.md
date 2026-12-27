@@ -18,3 +18,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Microbiology · When longevity-associated microbiome signals disagree](microbiology/mmm-micro-001/)
 - [Molecular biology · Repeated measurements and shared error in molecular-aging biomarkers: an exact synthetic variance audit](molecular-biology/mmm-bio-001/)
 - [Life sciences · Separating group differences from batch effects in synthetic molecular-aging measurement designs](life-sciences/mmm-bio-002/)
+- [Systems science · Independent adoption and shared consent: a finite-state reference for research transfer](systems/mmm-main-001/)

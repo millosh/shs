@@ -1,0 +1,23 @@
+test_all_reachable_safety_and_opportunity (__main__.Tests.test_all_reachable_safety_and_opportunity) ... ok
+test_identity_and_terminal_decline (__main__.Tests.test_identity_and_terminal_decline) ... ok
+test_injected_faults_detected (__main__.Tests.test_injected_faults_detected) ... ok
+test_nonconsent_and_withdrawal (__main__.Tests.test_nonconsent_and_withdrawal) ... ok
+test_replay (__main__.Tests.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.021s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_all_reachable_safety_and_opportunity (__main__.Tests.test_all_reachable_safety_and_opportunity) ... ok
+test_identity_and_terminal_decline (__main__.Tests.test_identity_and_terminal_decline) ... ok
+test_injected_faults_detected (__main__.Tests.test_injected_faults_detected) ... ok
+test_nonconsent_and_withdrawal (__main__.Tests.test_nonconsent_and_withdrawal) ... ok
+test_replay (__main__.Tests.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.039s
+
+OK
