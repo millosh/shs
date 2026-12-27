@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_bound_monotonic (__main__.QC.test_bound_monotonic) ... ok
+test_geometry_midpoint_oracle (__main__.QC.test_geometry_midpoint_oracle) ... ok
+test_scaling (__main__.QC.test_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

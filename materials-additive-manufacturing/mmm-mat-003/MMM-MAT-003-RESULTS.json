@@ -1,0 +1,113 @@
+{
+  "assumptions": "regular inscribed polygon, ideal circular section, cap+side triangulation for size estimate; no physical print",
+  "rows": [
+    {
+      "actual_sagitta_mm": 0.009314054,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.004815273,
+      "min_sides": 23,
+      "model_binary_STL_bytes": 4484,
+      "radius_mm": 1,
+      "stipulated_radial_budget_mm": 0.01
+    },
+    {
+      "actual_sagitta_mm": 0.021852399,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.004815273,
+      "min_sides": 15,
+      "model_binary_STL_bytes": 2884,
+      "radius_mm": 1,
+      "stipulated_radial_budget_mm": 0.025
+    },
+    {
+      "actual_sagitta_mm": 0.048943484,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.004815273,
+      "min_sides": 10,
+      "model_binary_STL_bytes": 1884,
+      "radius_mm": 1,
+      "stipulated_radial_budget_mm": 0.05
+    },
+    {
+      "actual_sagitta_mm": 0.009513255,
+      "fixed_32_sides_pass": false,
+      "fixed_32_sides_sagitta_mm": 0.012038183,
+      "min_sides": 36,
+      "model_binary_STL_bytes": 7084,
+      "radius_mm": 2.5,
+      "stipulated_radial_budget_mm": 0.01
+    },
+    {
+      "actual_sagitta_mm": 0.023285135,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.012038183,
+      "min_sides": 23,
+      "model_binary_STL_bytes": 4484,
+      "radius_mm": 2.5,
+      "stipulated_radial_budget_mm": 0.025
+    },
+    {
+      "actual_sagitta_mm": 0.048036799,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.012038183,
+      "min_sides": 16,
+      "model_binary_STL_bytes": 3084,
+      "radius_mm": 2.5,
+      "stipulated_radial_budget_mm": 0.05
+    },
+    {
+      "actual_sagitta_mm": 0.009866358,
+      "fixed_32_sides_pass": false,
+      "fixed_32_sides_sagitta_mm": 0.024076367,
+      "min_sides": 50,
+      "model_binary_STL_bytes": 9884,
+      "radius_mm": 5,
+      "stipulated_radial_budget_mm": 0.01
+    },
+    {
+      "actual_sagitta_mm": 0.024076367,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.024076367,
+      "min_sides": 32,
+      "model_binary_STL_bytes": 6284,
+      "radius_mm": 5,
+      "stipulated_radial_budget_mm": 0.025
+    },
+    {
+      "actual_sagitta_mm": 0.04657027,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.024076367,
+      "min_sides": 23,
+      "model_binary_STL_bytes": 4484,
+      "radius_mm": 5,
+      "stipulated_radial_budget_mm": 0.05
+    },
+    {
+      "actual_sagitta_mm": 0.009787735,
+      "fixed_32_sides_pass": false,
+      "fixed_32_sides_sagitta_mm": 0.048152733,
+      "min_sides": 71,
+      "model_binary_STL_bytes": 14084,
+      "radius_mm": 10,
+      "stipulated_radial_budget_mm": 0.01
+    },
+    {
+      "actual_sagitta_mm": 0.024359497,
+      "fixed_32_sides_pass": false,
+      "fixed_32_sides_sagitta_mm": 0.048152733,
+      "min_sides": 45,
+      "model_binary_STL_bytes": 8884,
+      "radius_mm": 10,
+      "stipulated_radial_budget_mm": 0.025
+    },
+    {
+      "actual_sagitta_mm": 0.048152733,
+      "fixed_32_sides_pass": true,
+      "fixed_32_sides_sagitta_mm": 0.048152733,
+      "min_sides": 32,
+      "model_binary_STL_bytes": 6284,
+      "radius_mm": 10,
+      "stipulated_radial_budget_mm": 0.05
+    }
+  ]
+}
