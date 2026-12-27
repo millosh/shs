@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "distance": 1,
+      "model_1": "1",
+      "model_2": "1",
+      "gap": "0",
+      "strict_epsilon_threshold": "0",
+      "separable_at_epsilon_1_16": false
+    },
+    {
+      "distance": 2,
+      "model_1": "1/2",
+      "model_2": "1/4",
+      "gap": "1/4",
+      "strict_epsilon_threshold": "1/8",
+      "separable_at_epsilon_1_16": true
+    },
+    {
+      "distance": 4,
+      "model_1": "1/4",
+      "model_2": "1/16",
+      "gap": "3/16",
+      "strict_epsilon_threshold": "3/32",
+      "separable_at_epsilon_1_16": true
+    },
+    {
+      "distance": 8,
+      "model_1": "1/8",
+      "model_2": "1/64",
+      "gap": "7/64",
+      "strict_epsilon_threshold": "7/128",
+      "separable_at_epsilon_1_16": false
+    }
+  ],
+  "assumptions": [
+    "normalized fixed amplitude",
+    "absolute bounded error",
+    "exact distances",
+    "two fixed exponents"
+  ]
+}

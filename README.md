@@ -22,3 +22,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · Non-equivalent taxonomies: retaining alternatives in a finite crosswalk](systems/mmm-main-002/)
 - [Systems science · A three-outcome evidence gate for research completion: exhaustive finite qualification](systems/mmm-main-003/)
 - [General research · Preserving relative timing under abstraction: a finite orbit-counting reference](general-research/mmm-main-004/)
+- [General research · When can two idealized decay models be distinguished? An exact absolute-error reference](general-research/mmm-main-005/)

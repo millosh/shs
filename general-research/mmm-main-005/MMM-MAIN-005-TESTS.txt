@@ -1,0 +1,19 @@
+test_boundary (__main__.Check.test_boundary) ... ok
+test_farther_not_always_better (__main__.Check.test_farther_not_always_better) ... ok
+test_intervals (__main__.Check.test_intervals) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_boundary (__main__.Check.test_boundary) ... ok
+test_farther_not_always_better (__main__.Check.test_farther_not_always_better) ... ok
+test_intervals (__main__.Check.test_intervals) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
