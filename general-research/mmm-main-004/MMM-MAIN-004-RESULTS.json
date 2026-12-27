@@ -1,0 +1,18 @@
+{
+  "slots": 6,
+  "pairs": 225,
+  "independent_classes": 9,
+  "common_classes": 39,
+  "ambiguous_independent_classes": 9,
+  "fibers": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    6,
+    6,
+    6,
+    6
+  ]
+}

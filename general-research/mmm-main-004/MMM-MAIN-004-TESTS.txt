@@ -1,0 +1,19 @@
+test_burnside (__main__.Check.test_burnside) ... ok
+test_information_loss (__main__.Check.test_information_loss) ... ok
+test_relative_overlap (__main__.Check.test_relative_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_burnside (__main__.Check.test_burnside) ... ok
+test_information_loss (__main__.Check.test_information_loss) ... ok
+test_relative_overlap (__main__.Check.test_relative_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.011s
+
+OK
