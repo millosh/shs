@@ -1,0 +1,33 @@
+{
+  "classification": "synthetic arbitrary units, not human data or epigenetic clock prediction",
+  "rows": [
+    {
+      "independent_mse": "4",
+      "mean_independent": "0",
+      "mean_shared": "0",
+      "replicates": 1,
+      "shared_offset_mse": "13"
+    },
+    {
+      "independent_mse": "2",
+      "mean_independent": "0",
+      "mean_shared": "0",
+      "replicates": 2,
+      "shared_offset_mse": "11"
+    },
+    {
+      "independent_mse": "1",
+      "mean_independent": "0",
+      "mean_shared": "0",
+      "replicates": 4,
+      "shared_offset_mse": "10"
+    },
+    {
+      "independent_mse": "1/2",
+      "mean_independent": "0",
+      "mean_shared": "0",
+      "replicates": 8,
+      "shared_offset_mse": "19/2"
+    }
+  ]
+}

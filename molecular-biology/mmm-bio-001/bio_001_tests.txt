@@ -1,0 +1,19 @@
+test_analytic_oracle (__main__.Test.test_analytic_oracle) ... ok
+test_floor_and_replay (__main__.Test.test_floor_and_replay) ... ok
+test_means_zero (__main__.Test.test_means_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.010s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_analytic_oracle (__main__.Test.test_analytic_oracle) ... ok
+test_floor_and_replay (__main__.Test.test_floor_and_replay) ... ok
+test_means_zero (__main__.Test.test_means_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.024s
+
+OK

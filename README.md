@@ -16,3 +16,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · What survives when the last worker stops?](systems/mad-worker-extinction.md)
 - [Systems science · Which decisions should receive scarce attention first?](systems/mad-attention-allocation.md)
 - [Microbiology · When longevity-associated microbiome signals disagree](microbiology/mmm-micro-001/)
+- [Molecular biology · Repeated measurements and shared error in molecular-aging biomarkers: an exact synthetic variance audit](molecular-biology/mmm-bio-001/)
