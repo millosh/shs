@@ -26,3 +26,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Landmark distinguishability and loss tolerance in idealized spatial graphs](general-research/mmm-main-006/)
 - [General research · When context-sensitive switching fails to improve a fixed strategy](general-research/mmm-main-007/)
 - [Materials and additive manufacturing · Geometry before new hardware: a planar miniaturization bound for a benign printed frame](materials-additive-manufacturing/mmm-mat-001/)
+- [Materials and additive manufacturing · Clearance budgets under miniaturization: a conservative diameter-error model for passive printed fits](materials-additive-manufacturing/mmm-mat-002/)

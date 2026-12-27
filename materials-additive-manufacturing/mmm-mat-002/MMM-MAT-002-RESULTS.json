@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "per_part_error_mm": "1/20",
+      "pin_diameter_mm": "8",
+      "scaled_gap_mm": "3/5",
+      "uniform_min_gap_mm": "1/2",
+      "fixed_min_gap_mm": "1/5",
+      "required_gap_mm": "1/5",
+      "uniform_meets_target": true,
+      "fixed_meets_target": true,
+      "required_gap_fraction": "1/40"
+    },
+    {
+      "per_part_error_mm": "1/20",
+      "pin_diameter_mm": "4",
+      "scaled_gap_mm": "3/10",
+      "uniform_min_gap_mm": "1/5",
+      "fixed_min_gap_mm": "1/5",
+      "required_gap_mm": "1/5",
+      "uniform_meets_target": true,
+      "fixed_meets_target": true,
+      "required_gap_fraction": "1/20"
+    },
+    {
+      "per_part_error_mm": "1/20",
+      "pin_diameter_mm": "2",
+      "scaled_gap_mm": "3/20",
+      "uniform_min_gap_mm": "1/20",
+      "fixed_min_gap_mm": "1/5",
+      "required_gap_mm": "1/5",
+      "uniform_meets_target": false,
+      "fixed_meets_target": true,
+      "required_gap_fraction": "1/10"
+    },
+    {
+      "per_part_error_mm": "1/10",
+      "pin_diameter_mm": "8",
+      "scaled_gap_mm": "3/5",
+      "uniform_min_gap_mm": "2/5",
+      "fixed_min_gap_mm": "1/10",
+      "required_gap_mm": "3/10",
+      "uniform_meets_target": true,
+      "fixed_meets_target": true,
+      "required_gap_fraction": "3/80"
+    },
+    {
+      "per_part_error_mm": "1/10",
+      "pin_diameter_mm": "4",
+      "scaled_gap_mm": "3/10",
+      "uniform_min_gap_mm": "1/10",
+      "fixed_min_gap_mm": "1/10",
+      "required_gap_mm": "3/10",
+      "uniform_meets_target": true,
+      "fixed_meets_target": true,
+      "required_gap_fraction": "3/40"
+    },
+    {
+      "per_part_error_mm": "1/10",
+      "pin_diameter_mm": "2",
+      "scaled_gap_mm": "3/20",
+      "uniform_min_gap_mm": "-1/20",
+      "fixed_min_gap_mm": "1/10",
+      "required_gap_mm": "3/10",
+      "uniform_meets_target": false,
+      "fixed_meets_target": true,
+      "required_gap_fraction": "3/20"
+    },
+    {
+      "per_part_error_mm": "1/5",
+      "pin_diameter_mm": "8",
+      "scaled_gap_mm": "3/5",
+      "uniform_min_gap_mm": "1/5",
+      "fixed_min_gap_mm": "-1/10",
+      "required_gap_mm": "1/2",
+      "uniform_meets_target": true,
+      "fixed_meets_target": false,
+      "required_gap_fraction": "1/16"
+    },
+    {
+      "per_part_error_mm": "1/5",
+      "pin_diameter_mm": "4",
+      "scaled_gap_mm": "3/10",
+      "uniform_min_gap_mm": "-1/10",
+      "fixed_min_gap_mm": "-1/10",
+      "required_gap_mm": "1/2",
+      "uniform_meets_target": false,
+      "fixed_meets_target": false,
+      "required_gap_fraction": "1/8"
+    },
+    {
+      "per_part_error_mm": "1/5",
+      "pin_diameter_mm": "2",
+      "scaled_gap_mm": "3/20",
+      "uniform_min_gap_mm": "-1/4",
+      "fixed_min_gap_mm": "-1/10",
+      "required_gap_mm": "1/2",
+      "uniform_meets_target": false,
+      "fixed_meets_target": false,
+      "required_gap_fraction": "1/4"
+    }
+  ],
+  "target_minimum_diametral_clearance_mm": "0.1",
+  "error_model": "independent sign choices, bounded diametral deviation, worst case"
+}

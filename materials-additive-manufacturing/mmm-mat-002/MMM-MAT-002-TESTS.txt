@@ -1,0 +1,19 @@
+test_corners (__main__.Check.test_corners) ... ok
+test_minimum (__main__.Check.test_minimum) ... ok
+test_scaling (__main__.Check.test_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_corners (__main__.Check.test_corners) ... ok
+test_minimum (__main__.Check.test_minimum) ... ok
+test_scaling (__main__.Check.test_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK
