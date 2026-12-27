@@ -1,0 +1,19 @@
+test_conservation_replay (__main__.Test.test_conservation_replay) ... ok
+test_exhaustive_oracle (__main__.Test.test_exhaustive_oracle) ... ok
+test_set_ambiguity (__main__.Test.test_set_ambiguity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_conservation_replay (__main__.Test.test_conservation_replay) ... ok
+test_exhaustive_oracle (__main__.Test.test_exhaustive_oracle) ... ok
+test_set_ambiguity (__main__.Test.test_set_ambiguity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

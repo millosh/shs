@@ -1,0 +1,60 @@
+{
+  "ambiguous": 8,
+  "classification": "invented taxonomy partitions, not field data",
+  "counts": {
+    "A": {
+      "X": 3,
+      "Y": 1
+    },
+    "B": {
+      "X": 1,
+      "Y": 3
+    }
+  },
+  "policy": "set containment retains possibilities, not exact classification; require independent context or abstain",
+  "rows": [
+    [
+      "a",
+      "A",
+      "X"
+    ],
+    [
+      "b",
+      "A",
+      "X"
+    ],
+    [
+      "c",
+      "A",
+      "X"
+    ],
+    [
+      "d",
+      "A",
+      "Y"
+    ],
+    [
+      "e",
+      "B",
+      "X"
+    ],
+    [
+      "f",
+      "B",
+      "Y"
+    ],
+    [
+      "g",
+      "B",
+      "Y"
+    ],
+    [
+      "h",
+      "B",
+      "Y"
+    ]
+  ],
+  "set_contains_target": 8,
+  "single_label_correct": 6,
+  "total": 8
+}
