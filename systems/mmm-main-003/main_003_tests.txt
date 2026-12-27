@@ -1,0 +1,19 @@
+test_historical_cases (__main__.Test.test_historical_cases) ... ok
+test_independent_partition (__main__.Test.test_independent_partition) ... ok
+test_no_pass_without_verified (__main__.Test.test_no_pass_without_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_historical_cases (__main__.Test.test_historical_cases) ... ok
+test_independent_partition (__main__.Test.test_independent_partition) ... ok
+test_no_pass_without_verified (__main__.Test.test_no_pass_without_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

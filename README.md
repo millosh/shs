@@ -20,3 +20,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Separating group differences from batch effects in synthetic molecular-aging measurement designs](life-sciences/mmm-bio-002/)
 - [Systems science · Independent adoption and shared consent: a finite-state reference for research transfer](systems/mmm-main-001/)
 - [Systems science · Non-equivalent taxonomies: retaining alternatives in a finite crosswalk](systems/mmm-main-002/)
+- [Systems science · A three-outcome evidence gate for research completion: exhaustive finite qualification](systems/mmm-main-003/)

@@ -1,0 +1,120 @@
+{
+  "classification": "synthetic exhaustive policy table",
+  "counts": {
+    "FAIL": 12,
+    "PASS": 1,
+    "UNKNOWN": 5
+  },
+  "rows": [
+    {
+      "block": false,
+      "criterion": true,
+      "evidence": "verified",
+      "outcome": "PASS"
+    },
+    {
+      "block": true,
+      "criterion": true,
+      "evidence": "verified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": true,
+      "evidence": "unverified",
+      "outcome": "UNKNOWN"
+    },
+    {
+      "block": true,
+      "criterion": true,
+      "evidence": "unverified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": true,
+      "evidence": "missing",
+      "outcome": "UNKNOWN"
+    },
+    {
+      "block": true,
+      "criterion": true,
+      "evidence": "missing",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": false,
+      "evidence": "verified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": true,
+      "criterion": false,
+      "evidence": "verified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": false,
+      "evidence": "unverified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": true,
+      "criterion": false,
+      "evidence": "unverified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": false,
+      "evidence": "missing",
+      "outcome": "FAIL"
+    },
+    {
+      "block": true,
+      "criterion": false,
+      "evidence": "missing",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": null,
+      "evidence": "verified",
+      "outcome": "UNKNOWN"
+    },
+    {
+      "block": true,
+      "criterion": null,
+      "evidence": "verified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": null,
+      "evidence": "unverified",
+      "outcome": "UNKNOWN"
+    },
+    {
+      "block": true,
+      "criterion": null,
+      "evidence": "unverified",
+      "outcome": "FAIL"
+    },
+    {
+      "block": false,
+      "criterion": null,
+      "evidence": "missing",
+      "outcome": "UNKNOWN"
+    },
+    {
+      "block": true,
+      "criterion": null,
+      "evidence": "missing",
+      "outcome": "FAIL"
+    }
+  ],
+  "unknown_lost_as_failure": 5,
+  "unknown_lost_as_success": 5
+}
