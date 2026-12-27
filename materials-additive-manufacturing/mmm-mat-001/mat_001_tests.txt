@@ -1,0 +1,19 @@
+test_feasibility_and_replay (__main__.Test.test_feasibility_and_replay) ... ok
+test_independent_strip_area (__main__.Test.test_independent_strip_area) ... ok
+test_two_perimeter (__main__.Test.test_two_perimeter) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+SHS internal reproducibility replay — 2026-12-27
+Python 3.12.16; standard-library only; two generated JSON results identical and equal to supplied JSON.
+test_feasibility_and_replay (__main__.Test.test_feasibility_and_replay) ... ok
+test_independent_strip_area (__main__.Test.test_independent_strip_area) ... ok
+test_two_perimeter (__main__.Test.test_two_perimeter) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

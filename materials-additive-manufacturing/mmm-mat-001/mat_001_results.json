@@ -1,0 +1,51 @@
+{
+  "baseline_outer_mm": "20",
+  "baseline_volume_mm3": "6552/25",
+  "baseline_wall_mm": "9/5",
+  "classification": "unprinted planar geometry, not measured printability or cost",
+  "fixed_height_mm": "2",
+  "reference_extrusion_width_mm": "9/20",
+  "rows": [
+    {
+      "minimum_uniform_outer_mm": "5",
+      "minimum_wall_preserving_outer_mm": "29/10",
+      "perimeters": 1,
+      "uniform_volume_mm3": "819/50",
+      "uniform_wall_mm": "9/20",
+      "wall_mm": "9/20",
+      "wall_preserving_volume_fraction": "7/208",
+      "wall_preserving_volume_mm3": "441/50"
+    },
+    {
+      "minimum_uniform_outer_mm": "10",
+      "minimum_wall_preserving_outer_mm": "19/5",
+      "perimeters": 2,
+      "uniform_volume_mm3": "1638/25",
+      "uniform_wall_mm": "9/10",
+      "wall_mm": "9/10",
+      "wall_preserving_volume_fraction": "29/364",
+      "wall_preserving_volume_mm3": "522/25"
+    },
+    {
+      "minimum_uniform_outer_mm": "15",
+      "minimum_wall_preserving_outer_mm": "47/10",
+      "perimeters": 3,
+      "uniform_volume_mm3": "7371/50",
+      "uniform_wall_mm": "27/20",
+      "wall_mm": "27/20",
+      "wall_preserving_volume_fraction": "201/1456",
+      "wall_preserving_volume_mm3": "1809/50"
+    },
+    {
+      "minimum_uniform_outer_mm": "20",
+      "minimum_wall_preserving_outer_mm": "28/5",
+      "perimeters": 4,
+      "uniform_volume_mm3": "6552/25",
+      "uniform_wall_mm": "9/5",
+      "wall_mm": "9/5",
+      "wall_preserving_volume_fraction": "19/91",
+      "wall_preserving_volume_mm3": "1368/25"
+    }
+  ],
+  "stipulated_aperture_min_mm": "2"
+}

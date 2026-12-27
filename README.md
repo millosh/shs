@@ -25,3 +25,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · When can two idealized decay models be distinguished? An exact absolute-error reference](general-research/mmm-main-005/)
 - [General research · Landmark distinguishability and loss tolerance in idealized spatial graphs](general-research/mmm-main-006/)
 - [General research · When context-sensitive switching fails to improve a fixed strategy](general-research/mmm-main-007/)
+- [Materials and additive manufacturing · Geometry before new hardware: a planar miniaturization bound for a benign printed frame](materials-additive-manufacturing/mmm-mat-001/)
