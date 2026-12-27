@@ -1,0 +1,12 @@
+test_absent_field (__main__.QC.test_absent_field) ... ok
+test_blank_or_invalid_field (__main__.QC.test_blank_or_invalid_field) ... ok
+test_hand_calculation (__main__.QC.test_hand_calculation) ... ok
+test_invalid_counts (__main__.QC.test_invalid_counts) ... ok
+test_replay (__main__.QC.test_replay) ... ok
+test_same_metadata_not_proof (__main__.QC.test_same_metadata_not_proof) ... ok
+test_source_scope (__main__.QC.test_source_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

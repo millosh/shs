@@ -15,3 +15,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Systems science · When saved attention changes a decision](systems/mad-revision-cost.md)
 - [Systems science · What survives when the last worker stops?](systems/mad-worker-extinction.md)
 - [Systems science · Which decisions should receive scarce attention first?](systems/mad-attention-allocation.md)
+- [Microbiology · When longevity-associated microbiome signals disagree](microbiology/mmm-micro-001/)

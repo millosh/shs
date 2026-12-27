@@ -1,0 +1,66 @@
+{
+  "status": "abstract-context audit and synthetic nonclinical methods fixture",
+  "claims": [
+    {
+      "id": "W21",
+      "source": "https://doi.org/10.1038/s42255-021-00348-0",
+      "feature_definition": "high Bacteroides dominance",
+      "measure": "dominance measure; exact definition requires full methods",
+      "contrast": "high versus lower dominance in older participants",
+      "population": "older participants; mortality analysis cohort",
+      "endpoint": "survival over four years",
+      "estimand": "reported observational association; effect estimate not extracted",
+      "direction": "lower survival"
+    },
+    {
+      "id": "P23",
+      "source": "https://doi.org/10.1038/s43587-023-00389-y",
+      "feature_definition": "Bacteroides-dominated enterotype",
+      "measure": "enterotype classification",
+      "contrast": "centenarians versus older adult comparison group",
+      "population": "Guangxi China cross-sectional age groups",
+      "endpoint": "enterotype over-representation",
+      "estimand": "reported cross-sectional group difference; effect estimate not extracted",
+      "direction": "higher representation"
+    }
+  ],
+  "comparability": {
+    "left": "W21",
+    "right": "P23",
+    "mismatched_fields": [
+      "feature_definition",
+      "measure",
+      "contrast",
+      "population",
+      "endpoint",
+      "estimand"
+    ],
+    "disposition": "hold-comparison",
+    "limitation": "Exact metadata equality is necessary for this fixture gate, never sufficient for pooling or causality."
+  },
+  "synthetic": {
+    "invented_counts": [
+      {
+        "id": "A",
+        "x1_events": 18,
+        "x1_total": 90,
+        "x0_events": 1,
+        "x0_total": 10
+      },
+      {
+        "id": "B",
+        "x1_events": 8,
+        "x1_total": 10,
+        "x0_events": 63,
+        "x0_total": 90
+      }
+    ],
+    "within_stratum_risk_difference": [
+      "1/10",
+      "1/10"
+    ],
+    "pooled_risk_difference": "-19/50",
+    "equal_stratum_standardized_rd": "1/10"
+  },
+  "limitations": "No raw study data, actual effect estimate, meta-analysis, clinical, biological or causal inference. Toy reversal is a possibility, not an explanation of W21/P23."
+}
