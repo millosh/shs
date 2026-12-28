@@ -1,0 +1,25 @@
+{
+  "historical_two_item_winners": [
+    [
+      "B"
+    ],
+    [
+      "B"
+    ],
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A"
+    ],
+    [
+      "A"
+    ]
+  ],
+  "pareto_points": 3500,
+  "tie_or_endpoint_only_supported": 26,
+  "triples": 2300,
+  "triples_with_unsupported": 37,
+  "unsupported_points": 37
+}

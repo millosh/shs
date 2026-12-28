@@ -67,3 +67,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Latest document is not necessarily the applicable evidence: a finite jurisdiction-and-version audit](general-research/mmm-main-034/)
 - [General research · A historical energy-transmission patent is documentary evidence, not an efficiency measurement](general-research/mmm-main-035/)
 - [General research · Termination is not equivalent to a completed record: a finite agreement-state counterexample](general-research/mmm-main-036/)
+- [General research · Visibility and utility as separate criteria: unsupported nondominated alternatives in a finite cultural-selection analogy](general-research/mmm-main-037/)
