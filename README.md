@@ -56,3 +56,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · A scenario stress-test can detect a failure without distinguishing its source](general-research/mmm-main-023/)
 - [General research · Reference changes can reverse a fixed lottery ranking: a finite diagnostic](general-research/mmm-main-024/)
 - [General research · Counting provenance roots is not counting reports: a bounded diagnostic for oral and local knowledge](general-research/mmm-main-025/)
+- [General research · Minimum aggregate task time need not minimize peak assigned load](general-research/mmm-main-026/)

@@ -1,0 +1,68 @@
+{
+  "assignments_per_matrix": 8,
+  "counts": {
+    "disjoint_optima": 76,
+    "joint_optimum": 653,
+    "unique_total_min": 216
+  },
+  "matrices": 729,
+  "max_total_penalty_at_min_peak": 1,
+  "witness": {
+    "min_peak": 3,
+    "min_total": 5,
+    "peak_optima": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        6,
+        3
+      ],
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        6,
+        3
+      ]
+    ],
+    "times": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "total_optima": [
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        5,
+        5
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        5,
+        4
+      ]
+    ]
+  }
+}
