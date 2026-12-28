@@ -1,0 +1,28 @@
+{
+  "boundary_a4_b5_k2": {
+    "best_total": 5,
+    "both_strictly_dominant": true,
+    "joint_total": 5,
+    "singleton_strictly_better": false,
+    "strict_dominance_gap": 0
+  },
+  "example_a4_b5_k3": {
+    "best_total": 5,
+    "both_strictly_dominant": true,
+    "joint_total": 3,
+    "singleton_strictly_better": true,
+    "strict_dominance_gap": 2
+  },
+  "grid_cells": 180,
+  "max_gap": 3,
+  "no_coupling_a4_b5_k0": {
+    "best_total": 9,
+    "both_strictly_dominant": true,
+    "joint_total": 9,
+    "singleton_strictly_better": false,
+    "strict_dominance_gap": 0
+  },
+  "scope": "synthetic integer parameter grid; no empirical governance observations",
+  "strict_dominant_cells": 90,
+  "strictly_suboptimal_dominant_cells": 19
+}

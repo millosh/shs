@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_exhaustive_oracle (__main__.Check.test_exhaustive_oracle) ... ok
+test_no_coupling (__main__.Check.test_no_coupling) ... ok
+test_theorem_boundaries (__main__.Check.test_theorem_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

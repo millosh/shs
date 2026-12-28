@@ -38,3 +38,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Nonlinear averaging in synthetic saturating-response measurements](life-sciences/mmm-bio-009/)
 - [Life sciences · A two-component tissue mixture can conceal concordant within-component marker changes](life-sciences/mmm-bio-010/)
 - [Life sciences · Baseline-selected synthetic molecular-marker change without latent change](life-sciences/mmm-bio-011/)
+- [General research · When individually dominant adoption loses joint value: a finite congestion counterexample](general-research/mmm-main-008/)
