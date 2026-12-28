@@ -1,0 +1,10 @@
+{
+  "active": 6144,
+  "not_started": 4096,
+  "terminated": 5385,
+  "terminated_both": 748,
+  "terminated_closure": 3840,
+  "terminated_either": 4018,
+  "terminated_unsettled": 926,
+  "traces": 15625
+}
