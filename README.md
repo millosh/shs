@@ -33,3 +33,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Equal state occupancy, unequal temporal evidence: a finite cell-state measurement thought experiment](life-sciences/mmm-bio-004/)
 - [Life sciences · Ordering positive molecular measurement summaries depends on the estimand: an exact finite audit](life-sciences/mmm-bio-005/)
 - [Life sciences · Missing bounded marker values can leave group-mean direction unidentified](life-sciences/mmm-bio-006/)
+- [Life sciences · Technical duplication changes a naive permutation reference without adding independent units](life-sciences/mmm-bio-007/)

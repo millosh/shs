@@ -1,0 +1,236 @@
+{
+  "invalid_row_rejections_at_1_20": 4,
+  "p_pairs": [
+    {
+      "count": 6,
+      "row": "67/77",
+      "unit": "1"
+    },
+    {
+      "count": 2,
+      "row": "1/462",
+      "unit": "1/10"
+    },
+    {
+      "count": 2,
+      "row": "1/33",
+      "unit": "1/5"
+    },
+    {
+      "count": 4,
+      "row": "34/231",
+      "unit": "2/5"
+    },
+    {
+      "count": 6,
+      "row": "199/462",
+      "unit": "7/10"
+    }
+  ],
+  "row_permutations": 924,
+  "row_smaller": 20,
+  "rows": [
+    {
+      "row_p": "1/462",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        1,
+        2
+      ],
+      "unit_p": "1/10"
+    },
+    {
+      "row_p": "1/33",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        1,
+        3
+      ],
+      "unit_p": "1/5"
+    },
+    {
+      "row_p": "34/231",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        1,
+        4
+      ],
+      "unit_p": "2/5"
+    },
+    {
+      "row_p": "199/462",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        1,
+        5
+      ],
+      "unit_p": "7/10"
+    },
+    {
+      "row_p": "34/231",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        2,
+        3
+      ],
+      "unit_p": "2/5"
+    },
+    {
+      "row_p": "199/462",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        2,
+        4
+      ],
+      "unit_p": "7/10"
+    },
+    {
+      "row_p": "67/77",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        2,
+        5
+      ],
+      "unit_p": "1"
+    },
+    {
+      "row_p": "67/77",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        3,
+        4
+      ],
+      "unit_p": "1"
+    },
+    {
+      "row_p": "67/77",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        3,
+        5
+      ],
+      "unit_p": "1"
+    },
+    {
+      "row_p": "199/462",
+      "row_smaller": true,
+      "unit_labels": [
+        0,
+        4,
+        5
+      ],
+      "unit_p": "7/10"
+    },
+    {
+      "row_p": "199/462",
+      "row_smaller": true,
+      "unit_labels": [
+        1,
+        2,
+        3
+      ],
+      "unit_p": "7/10"
+    },
+    {
+      "row_p": "67/77",
+      "row_smaller": true,
+      "unit_labels": [
+        1,
+        2,
+        4
+      ],
+      "unit_p": "1"
+    },
+    {
+      "row_p": "67/77",
+      "row_smaller": true,
+      "unit_labels": [
+        1,
+        2,
+        5
+      ],
+      "unit_p": "1"
+    },
+    {
+      "row_p": "67/77",
+      "row_smaller": true,
+      "unit_labels": [
+        1,
+        3,
+        4
+      ],
+      "unit_p": "1"
+    },
+    {
+      "row_p": "199/462",
+      "row_smaller": true,
+      "unit_labels": [
+        1,
+        3,
+        5
+      ],
+      "unit_p": "7/10"
+    },
+    {
+      "row_p": "34/231",
+      "row_smaller": true,
+      "unit_labels": [
+        1,
+        4,
+        5
+      ],
+      "unit_p": "2/5"
+    },
+    {
+      "row_p": "199/462",
+      "row_smaller": true,
+      "unit_labels": [
+        2,
+        3,
+        4
+      ],
+      "unit_p": "7/10"
+    },
+    {
+      "row_p": "34/231",
+      "row_smaller": true,
+      "unit_labels": [
+        2,
+        3,
+        5
+      ],
+      "unit_p": "2/5"
+    },
+    {
+      "row_p": "1/33",
+      "row_smaller": true,
+      "unit_labels": [
+        2,
+        4,
+        5
+      ],
+      "unit_p": "1/5"
+    },
+    {
+      "row_p": "1/462",
+      "row_smaller": true,
+      "unit_labels": [
+        3,
+        4,
+        5
+      ],
+      "unit_p": "1/10"
+    }
+  ],
+  "unit_assignments": 20,
+  "unit_rejections_at_1_20": 0
+}
