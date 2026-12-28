@@ -1,0 +1,110 @@
+{
+  "jobs": {
+    "A": [
+      1,
+      7,
+      "X"
+    ],
+    "B": [
+      2,
+      6,
+      "Y"
+    ],
+    "C": [
+      3,
+      5,
+      "X"
+    ],
+    "D": [
+      6,
+      2,
+      "Y"
+    ],
+    "E": [
+      7,
+      1,
+      "X"
+    ]
+  },
+  "classification": "deterministic finite permutation-flow-shop model, no measured operation",
+  "orders_per_case": 120,
+  "rows": [
+    {
+      "setup": 0,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 22,
+      "baseline_changes": 4,
+      "optimal_order": "ABCDE",
+      "optimal_makespan": 22,
+      "optimal_changes": 4,
+      "gap": 0,
+      "optimal_order_count": 10
+    },
+    {
+      "setup": 1,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 26,
+      "baseline_changes": 4,
+      "optimal_order": "ACEBD",
+      "optimal_makespan": 23,
+      "optimal_changes": 1,
+      "gap": 3,
+      "optimal_order_count": 1
+    },
+    {
+      "setup": 2,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 30,
+      "baseline_changes": 4,
+      "optimal_order": "ACEBD",
+      "optimal_makespan": 24,
+      "optimal_changes": 1,
+      "gap": 6,
+      "optimal_order_count": 1
+    },
+    {
+      "setup": 3,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 34,
+      "baseline_changes": 4,
+      "optimal_order": "ACEBD",
+      "optimal_makespan": 25,
+      "optimal_changes": 1,
+      "gap": 9,
+      "optimal_order_count": 1
+    },
+    {
+      "setup": 4,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 38,
+      "baseline_changes": 4,
+      "optimal_order": "ACEBD",
+      "optimal_makespan": 26,
+      "optimal_changes": 1,
+      "gap": 12,
+      "optimal_order_count": 1
+    },
+    {
+      "setup": 5,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 42,
+      "baseline_changes": 4,
+      "optimal_order": "ACEBD",
+      "optimal_makespan": 27,
+      "optimal_changes": 1,
+      "gap": 15,
+      "optimal_order_count": 1
+    },
+    {
+      "setup": 6,
+      "baseline_order": "ABCDE",
+      "baseline_makespan": 46,
+      "baseline_changes": 4,
+      "optimal_order": "ACEBD",
+      "optimal_makespan": 28,
+      "optimal_changes": 1,
+      "gap": 18,
+      "optimal_order_count": 1
+    }
+  ]
+}

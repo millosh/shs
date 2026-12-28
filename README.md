@@ -42,3 +42,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](general-research/mmm-main-009/)
 - [General research · When is a staged exploration worth its cost? An exact finite innovation-decision fixture](general-research/mmm-main-010/)
 - [General research · Progress counts are not resumable checkpoints: an exact six-task external-scaffold counterexample](general-research/mmm-main-011/)
+- [General research · A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit](general-research/mmm-main-012/)
