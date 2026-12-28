@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests (elapsed omitted for deterministic log)
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_example (__main__.Test.test_example) ... ok
+test_second_moment_oracle (__main__.Test.test_second_moment_oracle) ... ok
+test_symmetry_and_scaling (__main__.Test.test_symmetry_and_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

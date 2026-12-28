@@ -1,0 +1,88 @@
+{
+  "cases": 9,
+  "within_20_percent": 3,
+  "max_exceeds_1_5": 3,
+  "rows": [
+    {
+      "nominal_mm": "1/2",
+      "absolute_error_mm": "1/20",
+      "relative_error": "1/10",
+      "min_compliance_ratio": "1000/1331",
+      "max_compliance_ratio": "1000/729",
+      "within_20_percent": false,
+      "max_exceeds_1_5": false
+    },
+    {
+      "nominal_mm": "1/2",
+      "absolute_error_mm": "1/10",
+      "relative_error": "1/5",
+      "min_compliance_ratio": "125/216",
+      "max_compliance_ratio": "125/64",
+      "within_20_percent": false,
+      "max_exceeds_1_5": true
+    },
+    {
+      "nominal_mm": "1/2",
+      "absolute_error_mm": "1/5",
+      "relative_error": "2/5",
+      "min_compliance_ratio": "125/343",
+      "max_compliance_ratio": "125/27",
+      "within_20_percent": false,
+      "max_exceeds_1_5": true
+    },
+    {
+      "nominal_mm": "1",
+      "absolute_error_mm": "1/20",
+      "relative_error": "1/20",
+      "min_compliance_ratio": "8000/9261",
+      "max_compliance_ratio": "8000/6859",
+      "within_20_percent": true,
+      "max_exceeds_1_5": false
+    },
+    {
+      "nominal_mm": "1",
+      "absolute_error_mm": "1/10",
+      "relative_error": "1/10",
+      "min_compliance_ratio": "1000/1331",
+      "max_compliance_ratio": "1000/729",
+      "within_20_percent": false,
+      "max_exceeds_1_5": false
+    },
+    {
+      "nominal_mm": "1",
+      "absolute_error_mm": "1/5",
+      "relative_error": "1/5",
+      "min_compliance_ratio": "125/216",
+      "max_compliance_ratio": "125/64",
+      "within_20_percent": false,
+      "max_exceeds_1_5": true
+    },
+    {
+      "nominal_mm": "2",
+      "absolute_error_mm": "1/20",
+      "relative_error": "1/40",
+      "min_compliance_ratio": "64000/68921",
+      "max_compliance_ratio": "64000/59319",
+      "within_20_percent": true,
+      "max_exceeds_1_5": false
+    },
+    {
+      "nominal_mm": "2",
+      "absolute_error_mm": "1/10",
+      "relative_error": "1/20",
+      "min_compliance_ratio": "8000/9261",
+      "max_compliance_ratio": "8000/6859",
+      "within_20_percent": true,
+      "max_exceeds_1_5": false
+    },
+    {
+      "nominal_mm": "2",
+      "absolute_error_mm": "1/5",
+      "relative_error": "1/10",
+      "min_compliance_ratio": "1000/1331",
+      "max_compliance_ratio": "1000/729",
+      "within_20_percent": false,
+      "max_exceeds_1_5": false
+    }
+  ]
+}

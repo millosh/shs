@@ -74,3 +74,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Serial versus common-datum dimensional errors in a miniature modular layout: exact modeled bounds](materials-additive-manufacturing/mmm-mat-005/)
 - [Materials and additive manufacturing · Mixing in-plane orientations improves ideal miniature token layout: six exact grid certificates](materials-additive-manufacturing/mmm-mat-006/)
 - [Materials and additive manufacturing · When a replaceable miniature label saves material: an ideal volume break-even model](materials-additive-manufacturing/mmm-mat-007/)
+- [Materials and additive manufacturing · Thickness uncertainty and ideal elastic compliance in miniaturized decorative material strips](materials-additive-manufacturing/mmm-mat-008/)
