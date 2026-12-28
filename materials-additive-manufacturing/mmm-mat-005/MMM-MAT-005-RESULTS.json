@@ -1,0 +1,47 @@
+{
+  "classification": "modeled one-dimensional independent two-point errors; not actual print performance",
+  "stipulated_error_mm": "1/10",
+  "stipulated_acceptance_mm": "1/5",
+  "rows": [
+    {
+      "n": 2,
+      "nominal_segment_mm": "2",
+      "sequential_bound_mm": "1/5",
+      "shared_datum_bound_mm": "1/5",
+      "sequential_variance_mm2": "1/50",
+      "shared_datum_variance_mm2": "1/50",
+      "sequential_pass_fraction": "1",
+      "shared_datum_pass_fraction": "1"
+    },
+    {
+      "n": 3,
+      "nominal_segment_mm": "2",
+      "sequential_bound_mm": "3/10",
+      "shared_datum_bound_mm": "1/5",
+      "sequential_variance_mm2": "3/100",
+      "shared_datum_variance_mm2": "1/50",
+      "sequential_pass_fraction": "3/4",
+      "shared_datum_pass_fraction": "1"
+    },
+    {
+      "n": 5,
+      "nominal_segment_mm": "2",
+      "sequential_bound_mm": "1/2",
+      "shared_datum_bound_mm": "1/5",
+      "sequential_variance_mm2": "1/20",
+      "shared_datum_variance_mm2": "1/50",
+      "sequential_pass_fraction": "5/8",
+      "shared_datum_pass_fraction": "1"
+    },
+    {
+      "n": 8,
+      "nominal_segment_mm": "2",
+      "sequential_bound_mm": "4/5",
+      "shared_datum_bound_mm": "1/5",
+      "sequential_variance_mm2": "2/25",
+      "shared_datum_variance_mm2": "1/50",
+      "sequential_pass_fraction": "91/128",
+      "shared_datum_pass_fraction": "1"
+    }
+  ]
+}

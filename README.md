@@ -71,3 +71,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Possession and permission are distinct: a finite purpose-specific rights-chain audit](general-research/mmm-main-038/)
 - [General research · Perfect annotator agreement does not certify an interpretation: a finite reference-accuracy audit](general-research/mmm-main-039/)
 - [Materials and additive manufacturing · Counting layers before buying hardware: a discrete adaptive-layer bound for benign planar miniature features](materials-additive-manufacturing/mmm-mat-004/)
+- [Materials and additive manufacturing · Serial versus common-datum dimensional errors in a miniature modular layout: exact modeled bounds](materials-additive-manufacturing/mmm-mat-005/)
