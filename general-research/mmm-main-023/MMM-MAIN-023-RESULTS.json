@@ -1,0 +1,177 @@
+{
+  "minimum_detect": 1,
+  "minimum_pairs": 5,
+  "minimum_single": 3,
+  "probe_masks": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    21,
+    6,
+    24,
+    31
+  ],
+  "rows": [
+    {
+      "detect_all_nonzero": 0,
+      "detection_not_identification_witness": null,
+      "identify_zero_and_single": 0,
+      "identify_zero_single_pairs": 0,
+      "max_distinct_signatures": 1,
+      "probes": 0,
+      "subsets": 1
+    },
+    {
+      "detect_all_nonzero": 1,
+      "detection_not_identification_witness": {
+        "distinct": 2,
+        "indices": [
+          8
+        ]
+      },
+      "identify_zero_and_single": 0,
+      "identify_zero_single_pairs": 0,
+      "max_distinct_signatures": 2,
+      "probes": 1,
+      "subsets": 9
+    },
+    {
+      "detect_all_nonzero": 8,
+      "detection_not_identification_witness": {
+        "distinct": 3,
+        "indices": [
+          0,
+          8
+        ]
+      },
+      "identify_zero_and_single": 0,
+      "identify_zero_single_pairs": 0,
+      "max_distinct_signatures": 4,
+      "probes": 2,
+      "subsets": 36
+    },
+    {
+      "detect_all_nonzero": 33,
+      "detection_not_identification_witness": {
+        "distinct": 5,
+        "indices": [
+          0,
+          1,
+          8
+        ]
+      },
+      "identify_zero_and_single": 1,
+      "identify_zero_single_pairs": 0,
+      "max_distinct_signatures": 8,
+      "probes": 3,
+      "subsets": 84
+    },
+    {
+      "detect_all_nonzero": 78,
+      "detection_not_identification_witness": {
+        "distinct": 11,
+        "indices": [
+          0,
+          1,
+          2,
+          7
+        ]
+      },
+      "identify_zero_and_single": 14,
+      "identify_zero_single_pairs": 0,
+      "max_distinct_signatures": 11,
+      "probes": 4,
+      "subsets": 126
+    },
+    {
+      "detect_all_nonzero": 106,
+      "detection_not_identification_witness": {
+        "distinct": 14,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "identify_zero_and_single": 78,
+      "identify_zero_single_pairs": 1,
+      "max_distinct_signatures": 16,
+      "probes": 5,
+      "subsets": 126
+    },
+    {
+      "detect_all_nonzero": 81,
+      "detection_not_identification_witness": {
+        "distinct": 14,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "identify_zero_and_single": 77,
+      "identify_zero_single_pairs": 7,
+      "max_distinct_signatures": 16,
+      "probes": 6,
+      "subsets": 84
+    },
+    {
+      "detect_all_nonzero": 36,
+      "detection_not_identification_witness": {
+        "distinct": 14,
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          8
+        ]
+      },
+      "identify_zero_and_single": 36,
+      "identify_zero_single_pairs": 11,
+      "max_distinct_signatures": 16,
+      "probes": 7,
+      "subsets": 36
+    },
+    {
+      "detect_all_nonzero": 9,
+      "detection_not_identification_witness": {
+        "distinct": 15,
+        "indices": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "identify_zero_and_single": 9,
+      "identify_zero_single_pairs": 6,
+      "max_distinct_signatures": 16,
+      "probes": 8,
+      "subsets": 9
+    },
+    {
+      "detect_all_nonzero": 1,
+      "detection_not_identification_witness": null,
+      "identify_zero_and_single": 1,
+      "identify_zero_single_pairs": 1,
+      "max_distinct_signatures": 16,
+      "probes": 9,
+      "subsets": 1
+    }
+  ],
+  "state_count": 16
+}

@@ -53,3 +53,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Balance is not completeness: three nested synthetic journal checks](general-research/mmm-main-020/)
 - [General research · Workload-specific computational routing: a finite decision-table qualification note](general-research/mmm-main-021/)
 - [General research · Equal marginal losses, opposite risk rankings: a finite joint-table study](general-research/mmm-main-022/)
+- [General research · A scenario stress-test can detect a failure without distinguishing its source](general-research/mmm-main-023/)
