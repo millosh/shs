@@ -30,3 +30,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Size-aware tessellation budgets for benign circular features](materials-additive-manufacturing/mmm-mat-003/)
 - [Microbiology · Closure, absolute abundance and ratio interpretation: a synthetic microbiome counterexample](microbiology/mmm-micro-002/)
 - [Life sciences · Identical steady-state flux need not identify distributed control: an exact two-step synthetic counterexample](life-sciences/mmm-bio-003/)
+- [Life sciences · Equal state occupancy, unequal temporal evidence: a finite cell-state measurement thought experiment](life-sciences/mmm-bio-004/)
