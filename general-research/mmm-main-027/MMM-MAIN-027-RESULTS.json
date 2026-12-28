@@ -1,0 +1,150 @@
+{
+  "profiles": 625,
+  "rows": [
+    {
+      "counts": {
+        "both": 221,
+        "floor_only": 35,
+        "neither": 235,
+        "sum_only": 134
+      },
+      "floor": 2,
+      "sum_only_witness": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "sum_threshold": 12
+    },
+    {
+      "counts": {
+        "both": 81,
+        "floor_only": 0,
+        "neither": 270,
+        "sum_only": 274
+      },
+      "floor": 3,
+      "sum_only_witness": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "sum_threshold": 12
+    },
+    {
+      "counts": {
+        "both": 16,
+        "floor_only": 0,
+        "neither": 270,
+        "sum_only": 339
+      },
+      "floor": 4,
+      "sum_only_witness": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "sum_threshold": 12
+    },
+    {
+      "counts": {
+        "both": 150,
+        "floor_only": 106,
+        "neither": 329,
+        "sum_only": 40
+      },
+      "floor": 2,
+      "sum_only_witness": [
+        1,
+        3,
+        5,
+        5
+      ],
+      "sum_threshold": 14
+    },
+    {
+      "counts": {
+        "both": 76,
+        "floor_only": 5,
+        "neither": 430,
+        "sum_only": 114
+      },
+      "floor": 3,
+      "sum_only_witness": [
+        1,
+        3,
+        5,
+        5
+      ],
+      "sum_threshold": 14
+    },
+    {
+      "counts": {
+        "both": 16,
+        "floor_only": 0,
+        "neither": 435,
+        "sum_only": 174
+      },
+      "floor": 4,
+      "sum_only_witness": [
+        1,
+        3,
+        5,
+        5
+      ],
+      "sum_threshold": 14
+    },
+    {
+      "counts": {
+        "both": 66,
+        "floor_only": 190,
+        "neither": 365,
+        "sum_only": 4
+      },
+      "floor": 2,
+      "sum_only_witness": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "sum_threshold": 16
+    },
+    {
+      "counts": {
+        "both": 50,
+        "floor_only": 31,
+        "neither": 524,
+        "sum_only": 20
+      },
+      "floor": 3,
+      "sum_only_witness": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "sum_threshold": 16
+    },
+    {
+      "counts": {
+        "both": 16,
+        "floor_only": 0,
+        "neither": 555,
+        "sum_only": 54
+      },
+      "floor": 4,
+      "sum_only_witness": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "sum_threshold": 16
+    }
+  ],
+  "threshold_pairs": 9
+}

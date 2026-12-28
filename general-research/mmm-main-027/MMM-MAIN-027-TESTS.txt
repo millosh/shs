@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests (elapsed omitted)
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_inventory (__main__.Check.test_inventory) ... ok
+test_polynomial_oracle (__main__.Check.test_polynomial_oracle) ... ok
+test_symmetry_and_monotonicity (__main__.Check.test_symmetry_and_monotonicity) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK
