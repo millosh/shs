@@ -39,3 +39,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · A two-component tissue mixture can conceal concordant within-component marker changes](life-sciences/mmm-bio-010/)
 - [Life sciences · Baseline-selected synthetic molecular-marker change without latent change](life-sciences/mmm-bio-011/)
 - [General research · When individually dominant adoption loses joint value: a finite congestion counterexample](general-research/mmm-main-008/)
+- [General research · Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](general-research/mmm-main-009/)

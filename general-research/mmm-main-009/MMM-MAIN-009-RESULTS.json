@@ -1,0 +1,49 @@
+{
+  "admissible_crosswalk_conclusion": "possible shared sampling frame; no pooled respondent count, no inferred prehistoric origin",
+  "given_alternative_positive_probability": "1/5",
+  "given_hypothesis_positive_probability": "4/5",
+  "public_record_crosswalk": [
+    {
+      "independence": "unresolved",
+      "locality": "Pirot District",
+      "report": "Pavlovic et al., conference abstract, 2023",
+      "unit": "survey report",
+      "wild_fruit_respondents": 633
+    },
+    {
+      "independence": "unresolved",
+      "locality": "four Pirot District municipalities",
+      "report": "Markovic et al., Ethnobotanika 3, 2023",
+      "unit": "survey report",
+      "wild_fruit_respondents": 633
+    }
+  ],
+  "rows": [
+    {
+      "copy_probability": "0",
+      "likelihood_ratio": "16",
+      "posterior_equal_prior": "16/17"
+    },
+    {
+      "copy_probability": "1/4",
+      "likelihood_ratio": "17/2",
+      "posterior_equal_prior": "17/19"
+    },
+    {
+      "copy_probability": "1/2",
+      "likelihood_ratio": "6",
+      "posterior_equal_prior": "6/7"
+    },
+    {
+      "copy_probability": "3/4",
+      "likelihood_ratio": "19/4",
+      "posterior_equal_prior": "19/23"
+    },
+    {
+      "copy_probability": "1",
+      "likelihood_ratio": "4",
+      "posterior_equal_prior": "4/5"
+    }
+  ],
+  "scope": "synthetic likelihood only; unrelated to Pirot survey probabilities"
+}
