@@ -1,0 +1,128 @@
+{
+  "counts": {
+    "fixtures": 224,
+    "nearest_peak_above_half": 191,
+    "nearest_peak_strictly_lower_both": 160,
+    "nearest_smaller_absmean_both": 160,
+    "nearest_zero_mean_nonzero_peak": 97,
+    "nearest_zero_mean_peak_above_half": 64,
+    "nearest_zero_signed_mean": 97
+  },
+  "max_nearest_peak_layer_units": "5/2",
+  "witnesses": {
+    "nearest_peak_above_half": {
+      "columns": 2,
+      "metrics": {
+        "ceil": [
+          "1/4",
+          "3/4"
+        ],
+        "floor": [
+          "-1/4",
+          "3/4"
+        ],
+        "nearest": [
+          "1/4",
+          "3/4"
+        ]
+      },
+      "phase": "1/4",
+      "rise_layer_units": 1
+    },
+    "nearest_peak_strictly_lower_both": {
+      "columns": 2,
+      "metrics": {
+        "ceil": [
+          "1/2",
+          "1"
+        ],
+        "floor": [
+          "-1/2",
+          "1"
+        ],
+        "nearest": [
+          "0",
+          "1/2"
+        ]
+      },
+      "phase": "0",
+      "rise_layer_units": 1
+    },
+    "nearest_smaller_absmean_both": {
+      "columns": 2,
+      "metrics": {
+        "ceil": [
+          "1/2",
+          "1"
+        ],
+        "floor": [
+          "-1/2",
+          "1"
+        ],
+        "nearest": [
+          "0",
+          "1/2"
+        ]
+      },
+      "phase": "0",
+      "rise_layer_units": 1
+    },
+    "nearest_zero_mean_nonzero_peak": {
+      "columns": 2,
+      "metrics": {
+        "ceil": [
+          "1/2",
+          "1"
+        ],
+        "floor": [
+          "-1/2",
+          "1"
+        ],
+        "nearest": [
+          "0",
+          "1/2"
+        ]
+      },
+      "phase": "0",
+      "rise_layer_units": 1
+    },
+    "nearest_zero_mean_peak_above_half": {
+      "columns": 2,
+      "metrics": {
+        "ceil": [
+          "1/2",
+          "3/2"
+        ],
+        "floor": [
+          "-1/2",
+          "3/2"
+        ],
+        "nearest": [
+          "0",
+          "1"
+        ]
+      },
+      "phase": "0",
+      "rise_layer_units": 3
+    },
+    "nearest_zero_signed_mean": {
+      "columns": 2,
+      "metrics": {
+        "ceil": [
+          "1/2",
+          "1"
+        ],
+        "floor": [
+          "-1/2",
+          "1"
+        ],
+        "nearest": [
+          "0",
+          "1/2"
+        ]
+      },
+      "phase": "0",
+      "rise_layer_units": 1
+    }
+  }
+}

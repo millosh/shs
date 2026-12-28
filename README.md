@@ -82,3 +82,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Pairwise fit feasibility does not guarantee batch interchangeability](materials-additive-manufacturing/mmm-mat-013/)
 - [Materials and additive manufacturing · Individual digital feature visibility does not guarantee joint visibility on a fixed grid](materials-additive-manufacturing/mmm-mat-014/)
 - [Materials and additive manufacturing · Equal planar area, unequal geometric boundary: a digital pre-screen for miniaturized labels](materials-additive-manufacturing/mmm-mat-015/)
+- [Materials and additive manufacturing · Zero signed mean does not imply small local error in an ideal stepped ramp](materials-additive-manufacturing/mmm-mat-016/)

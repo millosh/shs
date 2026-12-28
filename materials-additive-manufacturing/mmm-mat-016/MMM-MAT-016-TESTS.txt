@@ -1,0 +1,19 @@
+test_bound_and_objective (__main__.Checks.test_bound_and_objective) ... ok
+test_endpoint_oracle (__main__.Checks.test_endpoint_oracle) ... ok
+test_zero_mean_positive_peak (__main__.Checks.test_zero_mean_positive_peak) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.134s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_bound_and_objective (__main__.Checks.test_bound_and_objective) ... ok
+test_endpoint_oracle (__main__.Checks.test_endpoint_oracle) ... ok
+test_zero_mean_positive_peak (__main__.Checks.test_zero_mean_positive_peak) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.213s
+
+OK
