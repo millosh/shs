@@ -1,0 +1,58 @@
+{
+  "by_mutation": {
+    "both_amount": [
+      81,
+      0,
+      0,
+      81
+    ],
+    "credit_account": [
+      81,
+      0,
+      0,
+      81
+    ],
+    "debit_account": [
+      81,
+      0,
+      0,
+      81
+    ],
+    "duplicate": [
+      81,
+      0,
+      81,
+      81
+    ],
+    "omit": [
+      81,
+      0,
+      81,
+      81
+    ],
+    "one_leg": [
+      81,
+      81,
+      81,
+      81
+    ],
+    "wrong_id": [
+      81,
+      0,
+      81,
+      81
+    ]
+  },
+  "columns": [
+    "cases",
+    "global_balance",
+    "id_multiplicity",
+    "exact_reference"
+  ],
+  "totals": [
+    567,
+    81,
+    324,
+    567
+  ]
+}

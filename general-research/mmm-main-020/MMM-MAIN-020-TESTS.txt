@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests (elapsed omitted)
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_by_fault (__main__.Oracle.test_by_fault) ... ok
+test_reference (__main__.Oracle.test_reference) ... ok
+test_totals (__main__.Oracle.test_totals) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK
