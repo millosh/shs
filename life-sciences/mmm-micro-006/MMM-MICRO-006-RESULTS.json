@@ -1,0 +1,33 @@
+{
+  "cases": 900,
+  "common_weight_counts": {
+    "preserved": 300,
+    "reversal": 0,
+    "tie": 0
+  },
+  "counts": {
+    "preserved": 894,
+    "reversal": 2,
+    "tie": 4
+  },
+  "witness": {
+    "A_quarters": [
+      1,
+      4
+    ],
+    "A_weights_quarters": [
+      3,
+      1
+    ],
+    "B_quarters": [
+      0,
+      3
+    ],
+    "B_weights_quarters": [
+      1,
+      3
+    ],
+    "pooled_A_sixteenths": 7,
+    "pooled_B_sixteenths": 9
+  }
+}

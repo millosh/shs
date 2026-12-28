@@ -89,3 +89,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Microbiology · Equal underlying richness, unequal expected detection: an exact four-category microbiome-methods counterexample](microbiology/mmm-micro-003/)
 - [Microbiology · Presence and abundance dissimilarity can rank artificial communities oppositely](microbiology/mmm-micro-004/)
 - [Microbiology · Richness and abundance-weighted diversity can rank equal-depth samples oppositely](microbiology/mmm-micro-005/)
+- [Life sciences · Aggregation can reverse synthetic relative-composition contrasts across two strata](life-sciences/mmm-micro-006/)
