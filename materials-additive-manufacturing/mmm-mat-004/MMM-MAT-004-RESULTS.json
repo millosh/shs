@@ -1,0 +1,55 @@
+{
+  "band_height_mm": 1,
+  "cases": [
+    {
+      "adaptive_count": 20,
+      "adaptive_layer_heights_mm": [
+        "1/4",
+        "1/8",
+        "1/8"
+      ],
+      "epsilon_mm": "1/10",
+      "feasible": true,
+      "layer_count_fraction_saved": "1/6",
+      "layer_count_saved": 4,
+      "max_adaptive_cusp_mm": "1/10",
+      "normal_cosines": [
+        "1/5",
+        "3/5",
+        "4/5"
+      ],
+      "uniform_count": 24,
+      "uniform_height_mm": "1/8"
+    },
+    {
+      "adaptive_count": 24,
+      "adaptive_layer_heights_mm": [
+        "1/8",
+        "1/8",
+        "1/8"
+      ],
+      "epsilon_mm": "1/10",
+      "feasible": true,
+      "layer_count_fraction_saved": "0",
+      "layer_count_saved": 0,
+      "max_adaptive_cusp_mm": "1/10",
+      "normal_cosines": [
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "uniform_count": 24,
+      "uniform_height_mm": "1/8"
+    },
+    {
+      "feasible": false
+    }
+  ],
+  "layer_heights_mm": [
+    "1/10",
+    "1/8",
+    "1/5",
+    "1/4"
+  ],
+  "scope": "ideal planar-band model with no layer crossing, no physical measured result"
+}

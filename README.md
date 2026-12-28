@@ -70,3 +70,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Visibility and utility as separate criteria: unsupported nondominated alternatives in a finite cultural-selection analogy](general-research/mmm-main-037/)
 - [General research · Possession and permission are distinct: a finite purpose-specific rights-chain audit](general-research/mmm-main-038/)
 - [General research · Perfect annotator agreement does not certify an interpretation: a finite reference-accuracy audit](general-research/mmm-main-039/)
+- [Materials and additive manufacturing · Counting layers before buying hardware: a discrete adaptive-layer bound for benign planar miniature features](materials-additive-manufacturing/mmm-mat-004/)
