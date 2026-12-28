@@ -1,0 +1,23 @@
+{
+  "cases": 96,
+  "common_error_preserved": 24,
+  "counts": {
+    "preserved": 66,
+    "strict_reversal": 26,
+    "tie": 4
+  },
+  "witness": {
+    "error_amplitudes": [
+      0,
+      2
+    ],
+    "observed_slopes": [
+      "1",
+      "2/5"
+    ],
+    "true_slopes": [
+      1,
+      2
+    ]
+  }
+}
