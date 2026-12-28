@@ -1,0 +1,58 @@
+{
+  "comparable_reversals": 0,
+  "componentwise_comparable": 308,
+  "counts": {
+    "all_tied": 0,
+    "constant_strict": 342,
+    "strict_reversal": 3,
+    "weak_only_or_ties": 33
+  },
+  "lotteries": 28,
+  "pairs": 378,
+  "references": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "witness": {
+    "a": [
+      -3,
+      2
+    ],
+    "b": [
+      -1,
+      -1
+    ],
+    "signs": [
+      1,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "twice_scores_a": [
+      5,
+      2,
+      -1,
+      -4,
+      -7,
+      -10,
+      -14
+    ],
+    "twice_scores_b": [
+      4,
+      2,
+      0,
+      -4,
+      -8,
+      -12,
+      -16
+    ]
+  }
+}
