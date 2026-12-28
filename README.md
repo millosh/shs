@@ -35,3 +35,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Missing bounded marker values can leave group-mean direction unidentified](life-sciences/mmm-bio-006/)
 - [Life sciences · Technical duplication changes a naive permutation reference without adding independent units](life-sciences/mmm-bio-007/)
 - [Life sciences · Unequal covariate reliability can reverse synthetic molecular-marker slope rankings](life-sciences/mmm-bio-008/)
+- [Life sciences · Nonlinear averaging in synthetic saturating-response measurements](life-sciences/mmm-bio-009/)

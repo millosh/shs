@@ -1,0 +1,19 @@
+test_chord_bounds (__main__.IndependentAlgebra.test_chord_bounds) ... ok
+test_exact_gap_identity (__main__.IndependentAlgebra.test_exact_gap_identity) ... ok
+test_integer_mixture_reversal (__main__.IndependentAlgebra.test_integer_mixture_reversal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.020s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_chord_bounds (__main__.IndependentAlgebra.test_chord_bounds) ... ok
+test_exact_gap_identity (__main__.IndependentAlgebra.test_exact_gap_identity) ... ok
+test_integer_mixture_reversal (__main__.IndependentAlgebra.test_integer_mixture_reversal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.029s
+
+OK
