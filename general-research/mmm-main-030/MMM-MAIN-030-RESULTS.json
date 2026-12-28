@@ -1,0 +1,252 @@
+{
+  "counts": {
+    "branch_route_wins": 136,
+    "branch_tie": 64,
+    "branch_upstream_wins": 56,
+    "normal_route_wins": 16,
+    "normal_tie": 24,
+    "normal_upstream_branch_route": 96,
+    "normal_upstream_wins": 216,
+    "route_improves_branch": 136,
+    "route_no_branch_gain": 120,
+    "route_no_normal_gain": 240
+  },
+  "fixture_count": 256,
+  "profile_order": [
+    "normal",
+    "worst_single_branch_outage",
+    "shared_upstream_outage"
+  ],
+  "witnesses": {
+    "branch_route_wins": {
+      "added_route": [
+        2,
+        2,
+        0
+      ],
+      "baseline": [
+        2,
+        1,
+        0
+      ],
+      "capacities": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "branch_tie": {
+      "added_route": [
+        1,
+        1,
+        0
+      ],
+      "baseline": [
+        1,
+        1,
+        0
+      ],
+      "capacities": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "branch_upstream_wins": {
+      "added_route": [
+        1,
+        1,
+        0
+      ],
+      "baseline": [
+        1,
+        1,
+        0
+      ],
+      "capacities": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        2,
+        0
+      ]
+    },
+    "normal_route_wins": {
+      "added_route": [
+        3,
+        2,
+        0
+      ],
+      "baseline": [
+        2,
+        1,
+        0
+      ],
+      "capacities": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "normal_tie": {
+      "added_route": [
+        2,
+        2,
+        0
+      ],
+      "baseline": [
+        2,
+        1,
+        0
+      ],
+      "capacities": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "normal_upstream_branch_route": {
+      "added_route": [
+        2,
+        2,
+        0
+      ],
+      "baseline": [
+        2,
+        1,
+        0
+      ],
+      "capacities": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "upstream_capacity": [
+        3,
+        1,
+        0
+      ]
+    },
+    "normal_upstream_wins": {
+      "added_route": [
+        1,
+        1,
+        0
+      ],
+      "baseline": [
+        1,
+        1,
+        0
+      ],
+      "capacities": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "route_improves_branch": {
+      "added_route": [
+        2,
+        2,
+        0
+      ],
+      "baseline": [
+        2,
+        1,
+        0
+      ],
+      "capacities": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "route_no_branch_gain": {
+      "added_route": [
+        1,
+        1,
+        0
+      ],
+      "baseline": [
+        1,
+        1,
+        0
+      ],
+      "capacities": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    },
+    "route_no_normal_gain": {
+      "added_route": [
+        1,
+        1,
+        0
+      ],
+      "baseline": [
+        1,
+        1,
+        0
+      ],
+      "capacities": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "upstream_capacity": [
+        2,
+        1,
+        0
+      ]
+    }
+  }
+}

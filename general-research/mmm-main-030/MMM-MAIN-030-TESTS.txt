@@ -1,0 +1,19 @@
+test_all_cuts (__main__.IndependentFormTests.test_all_cuts) ... ok
+test_conflicting_objectives (__main__.IndependentFormTests.test_conflicting_objectives) ... ok
+test_monotonic_bounds (__main__.IndependentFormTests.test_monotonic_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.054s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_all_cuts (__main__.IndependentFormTests.test_all_cuts) ... ok
+test_conflicting_objectives (__main__.IndependentFormTests.test_conflicting_objectives) ... ok
+test_monotonic_bounds (__main__.IndependentFormTests.test_monotonic_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.077s
+
+OK
