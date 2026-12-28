@@ -1,0 +1,11 @@
+{
+  "ambiguous": 32,
+  "cases": 512,
+  "naive_documentation_only": 32,
+  "naive_lower_priority": 25,
+  "naive_no_document": 86,
+  "naive_not_effective": 16,
+  "naive_not_top": 286,
+  "naive_wrong_jurisdiction": 213,
+  "scoped_no_document": 248
+}

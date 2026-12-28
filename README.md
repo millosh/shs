@@ -64,3 +64,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Recipient- and revision-specific evidence for research handoff milestones](general-research/mmm-main-031/)
 - [General research · Identical event multisets, different adoption endpoints under cumulative feedback](general-research/mmm-main-032/)
 - [General research · Doctoral genealogy is not philosophical contact: a bounded source-typed Turing case study](general-research/mmm-main-033/)
+- [General research · Latest document is not necessarily the applicable evidence: a finite jurisdiction-and-version audit](general-research/mmm-main-034/)
