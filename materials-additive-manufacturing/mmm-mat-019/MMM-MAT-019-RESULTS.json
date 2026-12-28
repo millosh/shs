@@ -1,0 +1,62 @@
+{
+  "assumed_radius_mm": "2/5",
+  "cases": [
+    {
+      "area_loss_mm2_bracket": [
+        "388/2825",
+        "182/1325"
+      ],
+      "feasible": true,
+      "height_mm": "4",
+      "relative_loss_percent_bracket": [
+        "97/226",
+        "91/212"
+      ],
+      "relative_loss_percent_decimal": [
+        0.429204,
+        0.429245
+      ],
+      "width_mm": "8"
+    },
+    {
+      "area_loss_mm2_bracket": [
+        "388/2825",
+        "182/1325"
+      ],
+      "feasible": true,
+      "height_mm": "2",
+      "relative_loss_percent_bracket": [
+        "194/113",
+        "91/53"
+      ],
+      "relative_loss_percent_decimal": [
+        1.716814,
+        1.716981
+      ],
+      "width_mm": "4"
+    },
+    {
+      "area_loss_mm2_bracket": [
+        "388/2825",
+        "182/1325"
+      ],
+      "feasible": true,
+      "height_mm": "1",
+      "relative_loss_percent_bracket": [
+        "776/113",
+        "364/53"
+      ],
+      "relative_loss_percent_decimal": [
+        6.867257,
+        6.867925
+      ],
+      "width_mm": "2"
+    },
+    {
+      "feasible": false,
+      "height_mm": "1/2",
+      "width_mm": "1"
+    }
+  ],
+  "model": "nominal rounded rectangle only, no process prediction"
+}
