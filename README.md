@@ -40,3 +40,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Baseline-selected synthetic molecular-marker change without latent change](life-sciences/mmm-bio-011/)
 - [General research · When individually dominant adoption loses joint value: a finite congestion counterexample](general-research/mmm-main-008/)
 - [General research · Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](general-research/mmm-main-009/)
+- [General research · When is a staged exploration worth its cost? An exact finite innovation-decision fixture](general-research/mmm-main-010/)
