@@ -59,3 +59,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Minimum aggregate task time need not minimize peak assigned load](general-research/mmm-main-026/)
 - [General research · Aggregate acceptance and criterion floors in a constructed listening rubric](general-research/mmm-main-027/)
 - [General research · Equal market concentration does not identify label-resolved share change](general-research/mmm-main-028/)
+- [General research · Optional discussion adjacency versus mandatory discussion transit in a constructed workspace graph](general-research/mmm-main-029/)
