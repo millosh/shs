@@ -68,3 +68,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · A historical energy-transmission patent is documentary evidence, not an efficiency measurement](general-research/mmm-main-035/)
 - [General research · Termination is not equivalent to a completed record: a finite agreement-state counterexample](general-research/mmm-main-036/)
 - [General research · Visibility and utility as separate criteria: unsupported nondominated alternatives in a finite cultural-selection analogy](general-research/mmm-main-037/)
+- [General research · Possession and permission are distinct: a finite purpose-specific rights-chain audit](general-research/mmm-main-038/)

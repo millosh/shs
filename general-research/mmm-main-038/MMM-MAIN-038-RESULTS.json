@@ -1,0 +1,30 @@
+{
+  "cross_path_fixture": {
+    "naive_stagewise": true,
+    "paths": [
+      [
+        "G",
+        "D",
+        "G"
+      ],
+      [
+        "D",
+        "G",
+        "G"
+      ]
+    ],
+    "qualified": "D"
+  },
+  "naive_any_grant": 19,
+  "naive_false_release": 18,
+  "qualified_status": {
+    "D": 19,
+    "G": 1,
+    "U": 7
+  },
+  "separate_purpose_fixture": {
+    "inspect": "G",
+    "redistribute": "U"
+  },
+  "states": 27
+}
