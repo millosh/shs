@@ -1,0 +1,72 @@
+{
+  "counts": {
+    "all_three_visible": 330,
+    "not_all_visible": 3766,
+    "triplets_all_phases": 1,
+    "triplets_no_phase": 392,
+    "triplets_some_phase": 120
+  },
+  "no_common_phase_witness": {
+    "counts_by_phase": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "widths": [
+      1,
+      1,
+      1
+    ]
+  },
+  "phase_cases": 4096,
+  "pitch_units": 8,
+  "triplets": 512,
+  "visible_phase_histogram": {
+    "0": 392,
+    "1": 36,
+    "2": 28,
+    "3": 21,
+    "4": 15,
+    "5": 10,
+    "6": 6,
+    "7": 3,
+    "8": 1
+  }
+}
