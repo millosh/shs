@@ -1,0 +1,113 @@
+{
+  "classification": "synthetic dependency graph; no participant usability data",
+  "dependencies": {
+    "A": [],
+    "B": [
+      "A"
+    ],
+    "C": [
+      "A"
+    ],
+    "D": [
+      "B"
+    ],
+    "E": [
+      "C"
+    ],
+    "F": [
+      "D",
+      "E"
+    ]
+  },
+  "valid_states": 11,
+  "ambiguous_progress_counts": 3,
+  "states_in_ambiguous_counts": 7,
+  "summaries": [
+    {
+      "completed_count": 0,
+      "states": [
+        {
+          "completed": "",
+          "eligible": "A"
+        }
+      ],
+      "distinct_eligible_sets": 1
+    },
+    {
+      "completed_count": 1,
+      "states": [
+        {
+          "completed": "A",
+          "eligible": "BC"
+        }
+      ],
+      "distinct_eligible_sets": 1
+    },
+    {
+      "completed_count": 2,
+      "states": [
+        {
+          "completed": "AB",
+          "eligible": "CD"
+        },
+        {
+          "completed": "AC",
+          "eligible": "BE"
+        }
+      ],
+      "distinct_eligible_sets": 2
+    },
+    {
+      "completed_count": 3,
+      "states": [
+        {
+          "completed": "ABC",
+          "eligible": "DE"
+        },
+        {
+          "completed": "ABD",
+          "eligible": "C"
+        },
+        {
+          "completed": "ACE",
+          "eligible": "B"
+        }
+      ],
+      "distinct_eligible_sets": 3
+    },
+    {
+      "completed_count": 4,
+      "states": [
+        {
+          "completed": "ABCD",
+          "eligible": "E"
+        },
+        {
+          "completed": "ABCE",
+          "eligible": "D"
+        }
+      ],
+      "distinct_eligible_sets": 2
+    },
+    {
+      "completed_count": 5,
+      "states": [
+        {
+          "completed": "ABCDE",
+          "eligible": "F"
+        }
+      ],
+      "distinct_eligible_sets": 1
+    },
+    {
+      "completed_count": 6,
+      "states": [
+        {
+          "completed": "ABCDEF",
+          "eligible": ""
+        }
+      ],
+      "distinct_eligible_sets": 1
+    }
+  ]
+}

@@ -41,3 +41,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · When individually dominant adoption loses joint value: a finite congestion counterexample](general-research/mmm-main-008/)
 - [General research · Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](general-research/mmm-main-009/)
 - [General research · When is a staged exploration worth its cost? An exact finite innovation-decision fixture](general-research/mmm-main-010/)
+- [General research · Progress counts are not resumable checkpoints: an exact six-task external-scaffold counterexample](general-research/mmm-main-011/)
