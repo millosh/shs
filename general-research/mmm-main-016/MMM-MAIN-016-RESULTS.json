@@ -1,0 +1,208 @@
+{
+  "cases": 6561,
+  "nominal_vs_Fisher_quantity": {
+    "-1,-1": 2121,
+    "-1,0": 335,
+    "-1,1": 529,
+    "0,-1": 199,
+    "0,0": 193,
+    "0,1": 199,
+    "1,-1": 529,
+    "1,0": 335,
+    "1,1": 2121
+  },
+  "strict_nominal_real_reversals": 1058,
+  "strict_Laspeyres_Paasche_reversals": 292,
+  "any_Laspeyres_Paasche_sign_disagreement": 780,
+  "examples": {
+    "0,0": {
+      "p0": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        1
+      ],
+      "p1": [
+        1,
+        1
+      ],
+      "q1": [
+        1,
+        1
+      ],
+      "nominal_ratio": "1",
+      "Fisher_quantity_squared": "1",
+      "Fisher_price_squared": "1"
+    },
+    "1,1": {
+      "p0": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        1
+      ],
+      "p1": [
+        1,
+        1
+      ],
+      "q1": [
+        1,
+        2
+      ],
+      "nominal_ratio": "3/2",
+      "Fisher_quantity_squared": "9/4",
+      "Fisher_price_squared": "1"
+    },
+    "1,0": {
+      "p0": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        1
+      ],
+      "p1": [
+        1,
+        2
+      ],
+      "q1": [
+        1,
+        1
+      ],
+      "nominal_ratio": "3/2",
+      "Fisher_quantity_squared": "1",
+      "Fisher_price_squared": "9/4"
+    },
+    "-1,-1": {
+      "p0": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        2
+      ],
+      "p1": [
+        1,
+        1
+      ],
+      "q1": [
+        1,
+        1
+      ],
+      "nominal_ratio": "2/3",
+      "Fisher_quantity_squared": "4/9",
+      "Fisher_price_squared": "1"
+    },
+    "0,-1": {
+      "p0": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        2
+      ],
+      "p1": [
+        1,
+        2
+      ],
+      "q1": [
+        1,
+        1
+      ],
+      "nominal_ratio": "1",
+      "Fisher_quantity_squared": "2/5",
+      "Fisher_price_squared": "5/2"
+    },
+    "1,-1": {
+      "p0": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        2
+      ],
+      "p1": [
+        1,
+        2
+      ],
+      "q1": [
+        2,
+        1
+      ],
+      "nominal_ratio": "4/3",
+      "Fisher_quantity_squared": "4/5",
+      "Fisher_price_squared": "20/9"
+    },
+    "-1,0": {
+      "p0": [
+        1,
+        2
+      ],
+      "q0": [
+        1,
+        1
+      ],
+      "p1": [
+        1,
+        1
+      ],
+      "q1": [
+        1,
+        1
+      ],
+      "nominal_ratio": "2/3",
+      "Fisher_quantity_squared": "1",
+      "Fisher_price_squared": "4/9"
+    },
+    "0,1": {
+      "p0": [
+        1,
+        2
+      ],
+      "q0": [
+        1,
+        1
+      ],
+      "p1": [
+        1,
+        1
+      ],
+      "q1": [
+        1,
+        2
+      ],
+      "nominal_ratio": "1",
+      "Fisher_quantity_squared": "5/2",
+      "Fisher_price_squared": "2/5"
+    },
+    "-1,1": {
+      "p0": [
+        1,
+        2
+      ],
+      "q0": [
+        1,
+        2
+      ],
+      "p1": [
+        1,
+        1
+      ],
+      "q1": [
+        1,
+        3
+      ],
+      "nominal_ratio": "4/5",
+      "Fisher_quantity_squared": "28/15",
+      "Fisher_price_squared": "12/35"
+    }
+  }
+}
