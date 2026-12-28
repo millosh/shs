@@ -1,0 +1,25 @@
+{
+  "accuracy_a_values": [
+    "0",
+    "1",
+    "1/2",
+    "1/4",
+    "3/4"
+  ],
+  "accuracy_max": "1",
+  "accuracy_min": "0",
+  "faithful": [
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "inverted": [
+    "1",
+    "1",
+    "0",
+    "0"
+  ],
+  "kappa_one_pairs": 14,
+  "pairs": 256
+}
