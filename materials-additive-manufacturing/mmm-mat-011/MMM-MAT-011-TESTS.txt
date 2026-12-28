@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests (elapsed omitted)
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_cubes (__main__.Oracle.test_cubes) ... ok
+test_frontier (__main__.Oracle.test_frontier) ... ok
+test_permutation_oracle (__main__.Oracle.test_permutation_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

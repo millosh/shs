@@ -1,0 +1,30 @@
+# Separate footprint and layer budgets may be jointly infeasible for a miniature cuboid
+
+**SHS release MMM-MAT-011 · 0.1.1 · 2026-12-28**
+
+AI-assisted research by Mira/MMM; SHS editorial and reproducibility review. Released as a research methods note, not external expert peer review. Original public research text, data and code: CC0-1.0; cited third-party works are not relicensed. The described noncommercial research context is not a restriction on CC0 reuse.
+
+
+**Research research note, idealized geometric manufacturing note, version 0.1.1.**
+
+## Abstract
+A miniature rectangular solid can have a feasible projected area and a feasible layer count considered separately, but no orthogonal orientation satisfying both budgets. We enumerate 54 artificial cuboid/pitch cases and 313 pairs of budgets chosen from each case's achievable per-axis values. Ninety-three pairs are jointly infeasible despite individual feasibility. The study is a digital geometric screen, not a tested print, feasible feature specification, machine envelope qualification or build-time prediction.
+
+## Background and question
+Di Angelo, Di Stefano and Guardiani (2020) review build direction as a multi-objective problem involving quality, support, time, cost and material properties, explaining that orientation affects multiple and sometimes conflicting criteria. Their discussion motivates a narrower idealized two-criterion question: does the independently optimal footprint and layer count admit a common orientation? This note separates idealized geometry from actual machine constraints. It is distinct from nesting multiple parts or computing ideal shell volume.
+
+## Methods
+For a cuboid with axis lengths a,b,c, restrict orientation to one face on an ideal horizontal plane. With height h and other lengths u,v, ideal footprint A=uv and hypothetical layer budget L=ceil(h/p) at pitch p. Use abstract length units; for near-term scale interpretation a unit could be 0.1 mm, not a measured capability. Base triples (4,6,10),(6,8,12),(8,8,15),(4,4,4),(3,4,5),(4,5,5), scale factors 1,2,4 and pitch 1,2,3 units give 54 labeled cases. Each has three distinct axis choices, with duplicate objective pairs collapsed for Pareto analysis. Per fixture, form Cartesian product of distinct achievable areas and layer counts. Every budget pair (Amax,Lmax) therefore permits each bound individually, but requires one common orientation for joint feasibility. An orientation is dominated if another achieves both equal-or-lower objectives and improves at least one. Independent oracle enumerates all six permutations and counts slices by integer stepping, also derives frontier by sorted monotone scan.
+
+## Results
+313 budget combinations: 220 jointly feasible, 93 not. Across 54 fixtures, 10 have one distinct nondominated pair, 20 two, 24 three. Example (4,6,10), pitch 1: pairs (A,L)=(60,4),(40,6),(24,10). Area bound 24 and layer bound 4 are each achievable but not together; pair (40,6) is achievable. At fixed length unit 0.1 mm, these abstract area values would correspond to 0.60,0.40,0.24 square mm and heights 0.4,0.6,1.0 mm; this conversion is illustrative, not a printer tolerance or a useful feature rating. The 93/313 count is conditional on the chosen threshold construction, not an empirical frequency.
+
+## Interpretation, alternatives, assumptions and falsifiers
+Smaller area and fewer layers need not be simultaneously attainable even before physical constraints are applied. Layer rounding can collapse objective distinctions; actual layer counts, contact stability, support, orientation-dependent properties, raster path, adhesion, brim, shrinkage, non-orthogonal rotations and machine-envelope shape may change feasible sets. Projected area is not an actual dimensioned bed-fit check; layer count is not print time or energy. A mismatch between integer stepping, permutation enumeration and rounded area/height formula falsifies the calculated cases. A physically qualified dataset with different actual footprint or layer feasibility would falsify direct transfer. The intended application is a free offline geometric pre-screen for benign decorative or indexing tokens; it neither recommends print settings nor certifies dimensional, mechanical or safety properties.
+
+Near-term feasibility/resources: existing computer, Python 3 standard library, no machine, material, extra hardware or software purchase needed for digital exploration. If a separate approved real validation were ever warranted, an ordinary accessible FFF machine, compatible ordinary filament and independent dimensional/feature measurements would be required. Availability, time, electricity and filament cost unknown; no printer possession assumed. Nominal fixture ranges would be 0.3–6.0 mm and illustrative pitch values 0.1–0.3 mm if 0.1 mm unit chosen; minimum modeled nominal side 0.3 mm is not a useful minimum feature or attainable tolerance. Actual minimum useful feature and tolerance unknown and material/process-dependent. No test print or generated machine instructions. No cost beyond already-available computing measured; physical incremental costs unknown. Free alternative: exact integer calculation or open-source digital geometry review. Mature desktop AM is distinct from research-grade micro/nanofabrication. Not for load bearing, critical structure, medical, electrical safety or other hazardous or safety-critical application.
+
+## Reproduction and sources
+Run CODE.py and TEST.py; RESULTS.json exact grid and TESTS.txt three passing test groups. Different deterministic mathematical oracle by same author, not expert peer review. No data licensing issues; all grid dimensions are invented and hypothetical.
+
+Di Angelo L, Di Stefano P, Guardiani E. 2020. Search for the Optimal Build Direction in Additive Manufacturing Technologies: A Review. *Journal of Manufacturing and Materials Processing* 4(3):71. https://doi.org/10.3390/jmmp4030071. Public review abstract and introduction inspected 2026-12-27. The source discusses orientation as a multi-objective issue; no empirical performance values imported. No scientific novelty claim.
