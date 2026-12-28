@@ -1,0 +1,19 @@
+{
+  "345_example": {
+    "edge_sum_mm": 7,
+    "ratio": "7/5",
+    "target_mm": 5
+  },
+  "directions": 48,
+  "exact_length_fixtures": 48,
+  "fixtures": 192,
+  "max_squared_ratio": "2",
+  "over_10pct_fixtures": 144,
+  "pitches_mm": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8"
+  ],
+  "refinement_same_ratio": true
+}
