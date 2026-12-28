@@ -1,0 +1,59 @@
+{
+  "classification": "all equally enumerated ordered abstract code-set pairs; not observed annotators",
+  "labels": [
+    "S",
+    "A",
+    "P"
+  ],
+  "unknown": "U means no candidate tag in the stipulated sets, not a negative claim about a person",
+  "rows": [
+    {
+      "priority": "SAP",
+      "pairs": 64,
+      "exact_set_matches": 8,
+      "projected_matches": 22,
+      "hidden_set_disagreement": 14,
+      "hidden_among_projected_matches": "7/11"
+    },
+    {
+      "priority": "SPA",
+      "pairs": 64,
+      "exact_set_matches": 8,
+      "projected_matches": 22,
+      "hidden_set_disagreement": 14,
+      "hidden_among_projected_matches": "7/11"
+    },
+    {
+      "priority": "ASP",
+      "pairs": 64,
+      "exact_set_matches": 8,
+      "projected_matches": 22,
+      "hidden_set_disagreement": 14,
+      "hidden_among_projected_matches": "7/11"
+    },
+    {
+      "priority": "APS",
+      "pairs": 64,
+      "exact_set_matches": 8,
+      "projected_matches": 22,
+      "hidden_set_disagreement": 14,
+      "hidden_among_projected_matches": "7/11"
+    },
+    {
+      "priority": "PSA",
+      "pairs": 64,
+      "exact_set_matches": 8,
+      "projected_matches": 22,
+      "hidden_set_disagreement": 14,
+      "hidden_among_projected_matches": "7/11"
+    },
+    {
+      "priority": "PAS",
+      "pairs": 64,
+      "exact_set_matches": 8,
+      "projected_matches": 22,
+      "hidden_set_disagreement": 14,
+      "hidden_among_projected_matches": "7/11"
+    }
+  ]
+}

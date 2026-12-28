@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_all_priorities (__main__.Test.test_all_priorities) ... ok
+test_example (__main__.Test.test_example) ... ok
+test_unknown_and_refinement (__main__.Test.test_unknown_and_refinement) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
