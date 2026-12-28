@@ -36,3 +36,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Technical duplication changes a naive permutation reference without adding independent units](life-sciences/mmm-bio-007/)
 - [Life sciences · Unequal covariate reliability can reverse synthetic molecular-marker slope rankings](life-sciences/mmm-bio-008/)
 - [Life sciences · Nonlinear averaging in synthetic saturating-response measurements](life-sciences/mmm-bio-009/)
+- [Life sciences · A two-component tissue mixture can conceal concordant within-component marker changes](life-sciences/mmm-bio-010/)

@@ -1,0 +1,13 @@
+{
+  "both_decrease": 900,
+  "both_decrease_bulk_equal": 4,
+  "both_decrease_bulk_increase": 2,
+  "both_increase": 900,
+  "both_increase_bulk_decrease": 2,
+  "both_increase_bulk_equal": 4,
+  "fixed_weights_reversals": 0,
+  "fixtures": 5625,
+  "observed_decrease": 2610,
+  "observed_equal": 405,
+  "observed_increase": 2610
+}
