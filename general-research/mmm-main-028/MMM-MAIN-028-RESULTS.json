@@ -1,0 +1,27 @@
+{
+  "N": 12,
+  "counts": {
+    "equal_hhi": 288,
+    "equal_hhi_changed_unique_leader": 204,
+    "equal_hhi_distinct_sorted_profiles": 90,
+    "equal_hhi_leader_tie": 24,
+    "equal_hhi_same_unique_leader": 60
+  },
+  "maximum_equal_hhi_tv_numerator": 12,
+  "nonpermutation_witness": {
+    "hhi_numerator": 74,
+    "p": [
+      0,
+      5,
+      7
+    ],
+    "q": [
+      1,
+      3,
+      8
+    ],
+    "tv_numerator": 2
+  },
+  "unordered_distinct_pairs": 4095,
+  "vectors": 91
+}
