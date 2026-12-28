@@ -1,0 +1,114 @@
+{
+  "cases": 12,
+  "over_half_solid": 8,
+  "rows": [
+    {
+      "outer_mm": "4",
+      "assumed_wall_mm": "1/2",
+      "outer_mm3": "64",
+      "void_mm3": "63/2",
+      "shell_mm3": "65/2",
+      "shell_fraction": "65/128",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "4",
+      "assumed_wall_mm": "1",
+      "outer_mm3": "64",
+      "void_mm3": "12",
+      "shell_mm3": "52",
+      "shell_fraction": "13/16",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "4",
+      "assumed_wall_mm": "3/2",
+      "outer_mm3": "64",
+      "void_mm3": "5/2",
+      "shell_mm3": "123/2",
+      "shell_fraction": "123/128",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "6",
+      "assumed_wall_mm": "1/2",
+      "outer_mm3": "216",
+      "void_mm3": "275/2",
+      "shell_mm3": "157/2",
+      "shell_fraction": "157/432",
+      "over_half_solid": false
+    },
+    {
+      "outer_mm": "6",
+      "assumed_wall_mm": "1",
+      "outer_mm3": "216",
+      "void_mm3": "80",
+      "shell_mm3": "136",
+      "shell_fraction": "17/27",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "6",
+      "assumed_wall_mm": "3/2",
+      "outer_mm3": "216",
+      "void_mm3": "81/2",
+      "shell_mm3": "351/2",
+      "shell_fraction": "13/16",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "8",
+      "assumed_wall_mm": "1/2",
+      "outer_mm3": "512",
+      "void_mm3": "735/2",
+      "shell_mm3": "289/2",
+      "shell_fraction": "289/1024",
+      "over_half_solid": false
+    },
+    {
+      "outer_mm": "8",
+      "assumed_wall_mm": "1",
+      "outer_mm3": "512",
+      "void_mm3": "252",
+      "shell_mm3": "260",
+      "shell_fraction": "65/128",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "8",
+      "assumed_wall_mm": "3/2",
+      "outer_mm3": "512",
+      "void_mm3": "325/2",
+      "shell_mm3": "699/2",
+      "shell_fraction": "699/1024",
+      "over_half_solid": true
+    },
+    {
+      "outer_mm": "12",
+      "assumed_wall_mm": "1/2",
+      "outer_mm3": "1728",
+      "void_mm3": "2783/2",
+      "shell_mm3": "673/2",
+      "shell_fraction": "673/3456",
+      "over_half_solid": false
+    },
+    {
+      "outer_mm": "12",
+      "assumed_wall_mm": "1",
+      "outer_mm3": "1728",
+      "void_mm3": "1100",
+      "shell_mm3": "628",
+      "shell_fraction": "157/432",
+      "over_half_solid": false
+    },
+    {
+      "outer_mm": "12",
+      "assumed_wall_mm": "3/2",
+      "outer_mm3": "1728",
+      "void_mm3": "1701/2",
+      "shell_mm3": "1755/2",
+      "shell_fraction": "65/128",
+      "over_half_solid": true
+    }
+  ]
+}
