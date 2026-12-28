@@ -73,3 +73,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Counting layers before buying hardware: a discrete adaptive-layer bound for benign planar miniature features](materials-additive-manufacturing/mmm-mat-004/)
 - [Materials and additive manufacturing · Serial versus common-datum dimensional errors in a miniature modular layout: exact modeled bounds](materials-additive-manufacturing/mmm-mat-005/)
 - [Materials and additive manufacturing · Mixing in-plane orientations improves ideal miniature token layout: six exact grid certificates](materials-additive-manufacturing/mmm-mat-006/)
+- [Materials and additive manufacturing · When a replaceable miniature label saves material: an ideal volume break-even model](materials-additive-manufacturing/mmm-mat-007/)
