@@ -62,3 +62,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Optional discussion adjacency versus mandatory discussion transit in a constructed workspace graph](general-research/mmm-main-029/)
 - [General research · Local redundancy versus shared capacity: a finite flow counterexample](general-research/mmm-main-030/)
 - [General research · Recipient- and revision-specific evidence for research handoff milestones](general-research/mmm-main-031/)
+- [General research · Identical event multisets, different adoption endpoints under cumulative feedback](general-research/mmm-main-032/)

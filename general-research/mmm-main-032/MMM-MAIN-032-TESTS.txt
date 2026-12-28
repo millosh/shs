@@ -1,0 +1,19 @@
+test_grid_and_strict_counterexample (__main__.Checks.test_grid_and_strict_counterexample) ... ok
+test_no_feedback_and_symmetry (__main__.Checks.test_no_feedback_and_symmetry) ... ok
+test_recursive_multiset_oracle (__main__.Checks.test_recursive_multiset_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.014s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_grid_and_strict_counterexample (__main__.Checks.test_grid_and_strict_counterexample) ... ok
+test_no_feedback_and_symmetry (__main__.Checks.test_no_feedback_and_symmetry) ... ok
+test_recursive_multiset_oracle (__main__.Checks.test_recursive_multiset_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.021s
+
+OK
