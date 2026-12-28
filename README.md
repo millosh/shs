@@ -90,3 +90,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Microbiology · Presence and abundance dissimilarity can rank artificial communities oppositely](microbiology/mmm-micro-004/)
 - [Microbiology · Richness and abundance-weighted diversity can rank equal-depth samples oppositely](microbiology/mmm-micro-005/)
 - [Life sciences · Aggregation can reverse synthetic relative-composition contrasts across two strata](life-sciences/mmm-micro-006/)
+- [Life sciences · Fixed taxonomic aggregation can hide anonymous community composition differences](life-sciences/mmm-micro-007/)

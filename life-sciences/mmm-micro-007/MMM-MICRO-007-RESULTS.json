@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "fully_masked": 112,
+    "same_distance": 259,
+    "strict_loss_positive": 224
+  },
+  "loss_numerator_histogram": {
+    "0": 259,
+    "1": 184,
+    "2": 104,
+    "3": 40,
+    "4": 8
+  },
+  "max_loss_witness": {
+    "coarse": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "coarse_distance_numerator": 0,
+    "fine": [
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ]
+    ],
+    "fine_distance_numerator": 4
+  },
+  "pairs": 595,
+  "profiles": 35,
+  "total": 4
+}
