@@ -1,0 +1,12 @@
+{
+  "all_true_models_retained": true,
+  "fixtures": 225,
+  "max_single_width_mm": "8/25",
+  "max_two_width_mm": "0",
+  "model_count": 25,
+  "single_ambiguous": 189,
+  "single_width_gt_0p10": 189,
+  "strictly_narrower": 189,
+  "two_ambiguous": 0,
+  "two_width_gt_0p10": 0
+}
