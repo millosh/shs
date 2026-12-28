@@ -92,3 +92,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Aggregation can reverse synthetic relative-composition contrasts across two strata](life-sciences/mmm-micro-006/)
 - [Life sciences · Fixed taxonomic aggregation can hide anonymous community composition differences](life-sciences/mmm-micro-007/)
 - [Life sciences · Exact finite-depth null dissimilarity under anonymous multinomial sampling](life-sciences/mmm-micro-008/)
+- [Life sciences · Repeat-detection summaries can identify occupancy only under their stipulated observation law](life-sciences/mmm-micro-009/)

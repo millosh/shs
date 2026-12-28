@@ -1,0 +1,29 @@
+{
+  "dependent_ambiguous_classes": 40,
+  "dependent_example_joint": [
+    "5/8",
+    "1/8",
+    "1/8",
+    "1/8"
+  ],
+  "dependent_example_models": [
+    [
+      "1/2",
+      "1/2",
+      "1/4"
+    ],
+    [
+      "1",
+      "1/4",
+      "1/8"
+    ]
+  ],
+  "dependent_joint_classes": 138,
+  "dependent_models": 192,
+  "independent_models": 64,
+  "joint_independent_ambiguous": 0,
+  "joint_independent_classes": 64,
+  "single_ambiguous_classes": 24,
+  "single_max_models": 4,
+  "single_summary_classes": 30
+}
