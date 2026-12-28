@@ -1,0 +1,55 @@
+{
+  "complete_count": 64,
+  "partial_grid_count": 729,
+  "complete": {
+    "F,F": 37,
+    "T,F": 12,
+    "T,T": 15
+  },
+  "partial_including_complete": {
+    "F,F": 217,
+    "T,F": 24,
+    "T,T": 53,
+    "T,U": 48,
+    "U,F": 120,
+    "U,U": 267
+  },
+  "complete_counterexample": {
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "per_endpoint": "T",
+    "common_kind": "F"
+  },
+  "partial_example": {
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "verdict": [
+      "T",
+      "U"
+    ]
+  }
+}

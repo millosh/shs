@@ -45,3 +45,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit](general-research/mmm-main-012/)
 - [General research · Concealed disagreement under single-tag projection: an exact audit for a provisional identity-evidence codebook](general-research/mmm-main-013/)
 - [General research · Stability and rank-sum efficiency are separate objectives: a finite matching audit](general-research/mmm-main-014/)
+- [General research · Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit](general-research/mmm-main-015/)
