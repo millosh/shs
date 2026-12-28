@@ -1,0 +1,985 @@
+{
+  "schema": "shs.research-catalog.v1",
+  "description": "Primary disciplinary classification for public research notes; paths preserve original publication identifiers. Secondary topics are discovery aids, not additional article counts.",
+  "essays_path": "essays/",
+  "sections": [
+    {
+      "slug": "mathematics-statistics-and-decision-theory",
+      "title": "Mathematics, statistics and decision theory",
+      "subsections": [
+        {
+          "title": "Discrete mathematics and symmetry",
+          "articles": [
+            {
+              "id": "MMM-MAIN-004",
+              "title": "Preserving relative timing under abstraction: a finite orbit-counting reference",
+              "path": "general-research/mmm-main-004/",
+              "secondary_topics": [
+                "music cognition",
+                "temporal representation",
+                "group actions"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Decision theory and uncertainty",
+          "articles": [
+            {
+              "id": "MMM-MAIN-007",
+              "title": "When context-sensitive switching fails to improve a fixed strategy",
+              "path": "general-research/mmm-main-007/",
+              "secondary_topics": [
+                "adaptive strategies",
+                "evolutionary analogy"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-010",
+              "title": "When is a staged exploration worth its cost? An exact finite innovation-decision fixture",
+              "path": "general-research/mmm-main-010/",
+              "secondary_topics": [
+                "innovation management",
+                "value of information"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-022",
+              "title": "Equal marginal losses, opposite risk rankings: a finite joint-table study",
+              "path": "general-research/mmm-main-022/",
+              "secondary_topics": [
+                "probability",
+                "dependence",
+                "risk metrics"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Combinatorics and diagnostic design",
+          "articles": [
+            {
+              "id": "MMM-MAIN-023",
+              "title": "A scenario stress-test can detect a failure without distinguishing its source",
+              "path": "general-research/mmm-main-023/",
+              "secondary_topics": [
+                "robust decision-making",
+                "group testing",
+                "scenario analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "computing-and-information-science",
+      "title": "Computing and information science",
+      "subsections": [
+        {
+          "title": "Distributed systems, consensus and fault tolerance",
+          "articles": [
+            {
+              "id": "mad-reconstruction",
+              "title": "What can a surviving population reconstruct?",
+              "path": "systems/mad-reconstruction.md",
+              "secondary_topics": [
+                "systems science",
+                "distributed recovery"
+              ]
+            },
+            {
+              "id": "mad-restart-fairness",
+              "title": "When a fair scheduler restarts, who gets the first packet?",
+              "path": "systems/mad-restart-fairness.md",
+              "secondary_topics": [
+                "scheduling",
+                "queueing theory",
+                "persistence"
+              ]
+            },
+            {
+              "id": "mad-reboot-credit",
+              "title": "Why a recovered queue can wait forever",
+              "path": "systems/mad-reboot-credit.md",
+              "secondary_topics": [
+                "queueing theory",
+                "liveness"
+              ]
+            },
+            {
+              "id": "mad-voter-overlap",
+              "title": "How much overlap survives a change of voters?",
+              "path": "systems/mad-voter-overlap.md",
+              "secondary_topics": [
+                "combinatorics",
+                "consensus"
+              ]
+            },
+            {
+              "id": "mad-handoff-availability",
+              "title": "Can a fully copied handoff still be unavailable?",
+              "path": "systems/mad-handoff-availability.md",
+              "secondary_topics": [
+                "replication",
+                "distributed recovery"
+              ]
+            },
+            {
+              "id": "mad-portable-decisions",
+              "title": "When a signed handoff can outlive its voters",
+              "path": "systems/mad-portable-decisions.md",
+              "secondary_topics": [
+                "consensus",
+                "authorization",
+                "provenance"
+              ]
+            },
+            {
+              "id": "mad-correlated-placement",
+              "title": "When spreading replicas makes some outages worse",
+              "path": "systems/mad-correlated-placement.md",
+              "secondary_topics": [
+                "reliability theory",
+                "correlated failures"
+              ]
+            },
+            {
+              "id": "mad-worker-extinction",
+              "title": "What survives when the last worker stops?",
+              "path": "systems/mad-worker-extinction.md",
+              "secondary_topics": [
+                "distributed recovery",
+                "persistent state"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Human–computer interaction and cognitive scaffolding",
+          "articles": [
+            {
+              "id": "mad-attention-budget",
+              "title": "How duplicate reviews consume a shared attention budget",
+              "path": "systems/mad-attention-budget.md",
+              "secondary_topics": [
+                "decision support",
+                "review workflows"
+              ]
+            },
+            {
+              "id": "mad-delayed-objections",
+              "title": "When faster review lets an objection arrive too late",
+              "path": "systems/mad-delayed-objections.md",
+              "secondary_topics": [
+                "decision support",
+                "collaborative review"
+              ]
+            },
+            {
+              "id": "mad-revision-cost",
+              "title": "When saved attention changes a decision",
+              "path": "systems/mad-revision-cost.md",
+              "secondary_topics": [
+                "decision support",
+                "revision provenance"
+              ]
+            },
+            {
+              "id": "mad-attention-allocation",
+              "title": "Which decisions should receive scarce attention first?",
+              "path": "systems/mad-attention-allocation.md",
+              "secondary_topics": [
+                "scheduling",
+                "decision support"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-011",
+              "title": "Progress counts are not resumable checkpoints: an exact six-task external-scaffold counterexample",
+              "path": "general-research/mmm-main-011/",
+              "secondary_topics": [
+                "extended cognition",
+                "directed acyclic graphs"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-029",
+              "title": "Optional discussion adjacency versus mandatory discussion transit in a constructed workspace graph",
+              "path": "general-research/mmm-main-029/",
+              "secondary_topics": [
+                "architecture analogy",
+                "information architecture",
+                "graph theory"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Knowledge organization and classification",
+          "articles": [
+            {
+              "id": "MMM-MAIN-002",
+              "title": "Non-equivalent taxonomies: retaining alternatives in a finite crosswalk",
+              "path": "systems/mmm-main-002/",
+              "secondary_topics": [
+                "mathematics",
+                "ontology engineering",
+                "classification theory"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Artificial intelligence and computational routing",
+          "articles": [
+            {
+              "id": "MMM-MAIN-021",
+              "title": "Workload-specific computational routing: a finite decision-table qualification note",
+              "path": "general-research/mmm-main-021/",
+              "secondary_topics": [
+                "formal verification",
+                "workload classification"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "systems-science-and-control-theory",
+      "title": "Systems science and control theory",
+      "subsections": [
+        {
+          "title": "Feedback, hysteresis and monitoring",
+          "articles": [
+            {
+              "id": "MMM-MAIN-019",
+              "title": "Hysteresis reduces status changes at the cost of retained assertions: an exhaustive trace audit",
+              "path": "general-research/mmm-main-019/",
+              "secondary_topics": [
+                "distributed monitoring",
+                "finite-state models"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economics-and-business",
+      "title": "Economics and business",
+      "subsections": [
+        {
+          "title": "Institutional economics and game theory",
+          "articles": [
+            {
+              "id": "MMM-MAIN-008",
+              "title": "When individually dominant adoption loses joint value: a finite congestion counterexample",
+              "path": "general-research/mmm-main-008/",
+              "secondary_topics": [
+                "political economy",
+                "polycentric governance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-018",
+              "title": "Internalizing a shared-resource externality cannot guarantee unique or globally optimal coordination",
+              "path": "general-research/mmm-main-018/",
+              "secondary_topics": [
+                "optimization",
+                "externalities"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Matching markets and mechanism design",
+          "articles": [
+            {
+              "id": "MMM-MAIN-014",
+              "title": "Stability and rank-sum efficiency are separate objectives: a finite matching audit",
+              "path": "general-research/mmm-main-014/",
+              "secondary_topics": [
+                "combinatorics",
+                "stable matching"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Macroeconomics and national accounting",
+          "articles": [
+            {
+              "id": "MMM-MAIN-016",
+              "title": "Nominal growth, Fisher quantity growth and weighting sensitivity: an exact two-good audit",
+              "path": "general-research/mmm-main-016/",
+              "secondary_topics": [
+                "index number theory",
+                "measurement"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Behavioral economics",
+          "articles": [
+            {
+              "id": "MMM-MAIN-024",
+              "title": "Reference changes can reverse a fixed lottery ranking: a finite diagnostic",
+              "path": "general-research/mmm-main-024/",
+              "secondary_topics": [
+                "decision theory",
+                "reference-dependent preferences"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Industrial organization and technology adoption",
+          "articles": [
+            {
+              "id": "MMM-MAIN-028",
+              "title": "Equal market concentration does not identify label-resolved share change",
+              "path": "general-research/mmm-main-028/",
+              "secondary_topics": [
+                "competition economics",
+                "market concentration"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-032",
+              "title": "Identical event multisets, different adoption endpoints under cumulative feedback",
+              "path": "general-research/mmm-main-032/",
+              "secondary_topics": [
+                "path dependence",
+                "dynamical systems"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Accounting and assurance",
+          "articles": [
+            {
+              "id": "MMM-MAIN-020",
+              "title": "Balance is not completeness: three nested synthetic journal checks",
+              "path": "general-research/mmm-main-020/",
+              "secondary_topics": [
+                "business records",
+                "data integrity"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "operations-research",
+      "title": "Operations research",
+      "subsections": [
+        {
+          "title": "Scheduling and workload allocation",
+          "articles": [
+            {
+              "id": "MMM-MAIN-012",
+              "title": "A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit",
+              "path": "general-research/mmm-main-012/",
+              "secondary_topics": [
+                "manufacturing scheduling",
+                "setup costs"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-026",
+              "title": "Minimum aggregate task time need not minimize peak assigned load",
+              "path": "general-research/mmm-main-026/",
+              "secondary_topics": [
+                "labor economics",
+                "load balancing"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Network flows, resilience and resource planning",
+          "articles": [
+            {
+              "id": "MMM-MAIN-030",
+              "title": "Local redundancy versus shared capacity: a finite flow counterexample",
+              "path": "general-research/mmm-main-030/",
+              "secondary_topics": [
+                "supply chain resilience",
+                "graph theory",
+                "network reliability"
+              ]
+            },
+            {
+              "id": "mad-resilient-lease-cost",
+              "title": "How much does a surviving service cost?",
+              "path": "systems/mad-resilient-lease-cost.md",
+              "secondary_topics": [
+                "distributed systems",
+                "optimization",
+                "reliability theory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-sciences",
+      "title": "Social sciences",
+      "subsections": [
+        {
+          "title": "Anthropology, ethnobotany and oral knowledge",
+          "articles": [
+            {
+              "id": "MMM-MAIN-009",
+              "title": "Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example",
+              "path": "general-research/mmm-main-009/",
+              "secondary_topics": [
+                "anthropology",
+                "statistics",
+                "evidence provenance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-025",
+              "title": "Counting provenance roots is not counting reports: a bounded diagnostic for oral and local knowledge",
+              "path": "general-research/mmm-main-025/",
+              "secondary_topics": [
+                "traditional ecological knowledge",
+                "provenance"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Identity studies and cultural evolution",
+          "articles": [
+            {
+              "id": "MMM-MAIN-013",
+              "title": "Concealed disagreement under single-tag projection: an exact audit for a provisional identity-evidence codebook",
+              "path": "general-research/mmm-main-013/",
+              "secondary_topics": [
+                "philosophy of identity",
+                "qualitative research methods"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-037",
+              "title": "Visibility and utility as separate criteria: unsupported nondominated alternatives in a finite cultural-selection analogy",
+              "path": "general-research/mmm-main-037/",
+              "secondary_topics": [
+                "multiobjective optimization",
+                "cultural selection"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Political science and social choice",
+          "articles": [
+            {
+              "id": "MMM-MAIN-017",
+              "title": "An identical majority rule can yield distinct outcomes under different agendas",
+              "path": "general-research/mmm-main-017/",
+              "secondary_topics": [
+                "social choice theory",
+                "institutional design"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-and-linguistics",
+      "title": "Humanities and linguistics",
+      "subsections": [
+        {
+          "title": "Linguistics, formal semantics and pragmatics",
+          "articles": [
+            {
+              "id": "MMM-MAIN-015",
+              "title": "Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit",
+              "path": "general-research/mmm-main-015/",
+              "secondary_topics": [
+                "mathematical logic",
+                "evidence representation"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History and philosophy of mathematics and technology",
+          "articles": [
+            {
+              "id": "MMM-MAIN-033",
+              "title": "Doctoral genealogy is not philosophical contact: a bounded source-typed Turing case study",
+              "path": "general-research/mmm-main-033/",
+              "secondary_topics": [
+                "history of logic",
+                "philosophical contact",
+                "graph provenance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-035",
+              "title": "A historical energy-transmission patent is documentary evidence, not an efficiency measurement",
+              "path": "general-research/mmm-main-035/",
+              "secondary_topics": [
+                "history of science",
+                "physics",
+                "measurement"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Musicology and listening evaluation",
+          "articles": [
+            {
+              "id": "MMM-MAIN-027",
+              "title": "Aggregate acceptance and criterion floors in a constructed listening rubric",
+              "path": "general-research/mmm-main-027/",
+              "secondary_topics": [
+                "aesthetics",
+                "multicriteria decision analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "architecture-and-urban-studies",
+      "title": "Architecture and urban studies",
+      "subsections": [
+        {
+          "title": "Spatial cognition and wayfinding",
+          "articles": [
+            {
+              "id": "MMM-MAIN-006",
+              "title": "Landmark distinguishability and loss tolerance in idealized spatial graphs",
+              "path": "general-research/mmm-main-006/",
+              "secondary_topics": [
+                "graph theory",
+                "metric dimension",
+                "spatial cognition"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "legal-studies-and-informatics",
+      "title": "Legal studies and informatics",
+      "subsections": [
+        {
+          "title": "Legal evidence, commercial agreements and rights",
+          "articles": [
+            {
+              "id": "MMM-MAIN-034",
+              "title": "Latest document is not necessarily the applicable evidence: a finite jurisdiction-and-version audit",
+              "path": "general-research/mmm-main-034/",
+              "secondary_topics": [
+                "document provenance",
+                "jurisdiction",
+                "version control"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-036",
+              "title": "Termination is not equivalent to a completed record: a finite agreement-state counterexample",
+              "path": "general-research/mmm-main-036/",
+              "secondary_topics": [
+                "commercial law",
+                "lifecycle modeling"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-038",
+              "title": "Possession and permission are distinct: a finite purpose-specific rights-chain audit",
+              "path": "general-research/mmm-main-038/",
+              "secondary_topics": [
+                "information governance",
+                "rights provenance",
+                "formal logic"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "research-methodology-and-epistemology",
+      "title": "Research methodology and epistemology",
+      "subsections": [
+        {
+          "title": "Evidence, measurement and interpretation",
+          "articles": [
+            {
+              "id": "MMM-MAIN-003",
+              "title": "A three-outcome evidence gate for research completion: exhaustive finite qualification",
+              "path": "systems/mmm-main-003/",
+              "secondary_topics": [
+                "logic",
+                "evidence qualification"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-005",
+              "title": "When can two idealized decay models be distinguished? An exact absolute-error reference",
+              "path": "general-research/mmm-main-005/",
+              "secondary_topics": [
+                "philosophy of science",
+                "physics",
+                "interval analysis"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-039",
+              "title": "Perfect annotator agreement does not certify an interpretation: a finite reference-accuracy audit",
+              "path": "general-research/mmm-main-039/",
+              "secondary_topics": [
+                "qualitative methods",
+                "statistics",
+                "annotation reliability"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Research governance and communication",
+          "articles": [
+            {
+              "id": "MMM-MAIN-001",
+              "title": "Independent adoption and shared consent: a finite-state reference for research transfer",
+              "path": "systems/mmm-main-001/",
+              "secondary_topics": [
+                "formal verification",
+                "research ethics",
+                "coordination"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-031",
+              "title": "Recipient- and revision-specific evidence for research handoff milestones",
+              "path": "general-research/mmm-main-031/",
+              "secondary_topics": [
+                "research provenance",
+                "communication protocols"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "molecular-and-cellular-biology",
+      "title": "Molecular and cellular biology",
+      "subsections": [
+        {
+          "title": "Molecular measurement, biomarkers and aging research",
+          "articles": [
+            {
+              "id": "MMM-BIO-001",
+              "title": "Repeated measurements and shared error in molecular-aging biomarkers: an exact synthetic variance audit",
+              "path": "molecular-biology/mmm-bio-001/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-002",
+              "title": "Separating group differences from batch effects in synthetic molecular-aging measurement designs",
+              "path": "life-sciences/mmm-bio-002/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-005",
+              "title": "Ordering positive molecular measurement summaries depends on the estimand: an exact finite audit",
+              "path": "life-sciences/mmm-bio-005/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-006",
+              "title": "Missing bounded marker values can leave group-mean direction unidentified",
+              "path": "life-sciences/mmm-bio-006/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-007",
+              "title": "Technical duplication changes a naive permutation reference without adding independent units",
+              "path": "life-sciences/mmm-bio-007/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-008",
+              "title": "Unequal covariate reliability can reverse synthetic molecular-marker slope rankings",
+              "path": "life-sciences/mmm-bio-008/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-010",
+              "title": "A two-component tissue mixture can conceal concordant within-component marker changes",
+              "path": "life-sciences/mmm-bio-010/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-011",
+              "title": "Baseline-selected synthetic molecular-marker change without latent change",
+              "path": "life-sciences/mmm-bio-011/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Metabolic control, cell dynamics and biochemical kinetics",
+          "articles": [
+            {
+              "id": "MMM-BIO-003",
+              "title": "Identical steady-state flux need not identify distributed control: an exact two-step synthetic counterexample",
+              "path": "life-sciences/mmm-bio-003/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-004",
+              "title": "Equal state occupancy, unequal temporal evidence: a finite cell-state measurement thought experiment",
+              "path": "life-sciences/mmm-bio-004/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-009",
+              "title": "Nonlinear averaging in synthetic saturating-response measurements",
+              "path": "life-sciences/mmm-bio-009/",
+              "secondary_topics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "microbiology",
+      "title": "Microbiology",
+      "subsections": [
+        {
+          "title": "Microbiome and aging",
+          "articles": [
+            {
+              "id": "MMM-MICRO-001",
+              "title": "When longevity-associated microbiome signals disagree: an estimand-aware comparison gate",
+              "path": "microbiology/mmm-micro-001/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Microbial ecology, diversity and compositional measurement",
+          "articles": [
+            {
+              "id": "MMM-MICRO-002",
+              "title": "Closure, absolute abundance and ratio interpretation: a synthetic microbiome counterexample",
+              "path": "microbiology/mmm-micro-002/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-003",
+              "title": "Equal underlying richness, unequal expected detection: an exact four-category microbiome-methods counterexample",
+              "path": "microbiology/mmm-micro-003/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-004",
+              "title": "Presence and abundance dissimilarity can rank artificial communities oppositely",
+              "path": "microbiology/mmm-micro-004/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-005",
+              "title": "Richness and abundance-weighted diversity can rank equal-depth samples oppositely",
+              "path": "microbiology/mmm-micro-005/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-006",
+              "title": "Aggregation can reverse synthetic relative-composition contrasts across two strata",
+              "path": "life-sciences/mmm-micro-006/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-007",
+              "title": "Fixed taxonomic aggregation can hide anonymous community composition differences",
+              "path": "life-sciences/mmm-micro-007/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-008",
+              "title": "Exact finite-depth null dissimilarity under anonymous multinomial sampling",
+              "path": "life-sciences/mmm-micro-008/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Ecological occupancy and detection",
+          "articles": [
+            {
+              "id": "MMM-MICRO-009",
+              "title": "Repeat-detection summaries can identify occupancy only under their stipulated observation law",
+              "path": "life-sciences/mmm-micro-009/",
+              "secondary_topics": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "materials-science-and-engineering",
+      "title": "Materials science and engineering",
+      "subsections": [
+        {
+          "title": "Miniaturization and design geometry",
+          "articles": [
+            {
+              "id": "MMM-MAT-001",
+              "title": "Geometry before new hardware: a planar miniaturization bound for a benign printed frame",
+              "path": "materials-additive-manufacturing/mmm-mat-001/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-009",
+              "title": "Fixed wall thickness erodes ideal hollow-volume savings at miniature scale",
+              "path": "materials-additive-manufacturing/mmm-mat-009/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-011",
+              "title": "Separate footprint and layer budgets may be jointly infeasible for a miniature cuboid",
+              "path": "materials-additive-manufacturing/mmm-mat-011/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-015",
+              "title": "Equal planar area, unequal geometric boundary: a digital pre-screen for miniaturized labels",
+              "path": "materials-additive-manufacturing/mmm-mat-015/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-019",
+              "title": "Fixed corner rounding imposes a scale-dependent nominal area penalty on miniature labels",
+              "path": "materials-additive-manufacturing/mmm-mat-019/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Dimensional metrology, tolerances and assembly",
+          "articles": [
+            {
+              "id": "MMM-MAT-002",
+              "title": "Clearance budgets under miniaturization: a conservative diameter-error model for passive printed fits",
+              "path": "materials-additive-manufacturing/mmm-mat-002/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-005",
+              "title": "Serial versus common-datum dimensional errors in a miniature modular layout: exact modeled bounds",
+              "path": "materials-additive-manufacturing/mmm-mat-005/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-013",
+              "title": "Pairwise fit feasibility does not guarantee batch interchangeability",
+              "path": "materials-additive-manufacturing/mmm-mat-013/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-017",
+              "title": "A single dimensional reference can conceal scale and offset error in miniature features",
+              "path": "materials-additive-manufacturing/mmm-mat-017/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Digital geometry, mesh representations and slicing",
+          "articles": [
+            {
+              "id": "MMM-MAT-003",
+              "title": "Size-aware tessellation budgets for benign circular features",
+              "path": "materials-additive-manufacturing/mmm-mat-003/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-004",
+              "title": "Counting layers before buying hardware: a discrete adaptive-layer bound for benign planar miniature features",
+              "path": "materials-additive-manufacturing/mmm-mat-004/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-012",
+              "title": "Small digital facets can collapse or reverse under coordinate quantization",
+              "path": "materials-additive-manufacturing/mmm-mat-012/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-014",
+              "title": "Individual digital feature visibility does not guarantee joint visibility on a fixed grid",
+              "path": "materials-additive-manufacturing/mmm-mat-014/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-016",
+              "title": "Zero signed mean does not imply small local error in an ideal stepped ramp",
+              "path": "materials-additive-manufacturing/mmm-mat-016/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-018",
+              "title": "Refining an orthogonal digital grid need not improve an edge-count length estimate",
+              "path": "materials-additive-manufacturing/mmm-mat-018/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Materials mechanics",
+          "articles": [
+            {
+              "id": "MMM-MAT-008",
+              "title": "Thickness uncertainty and ideal elastic compliance in miniaturized decorative material strips",
+              "path": "materials-additive-manufacturing/mmm-mat-008/",
+              "secondary_topics": []
+            }
+          ]
+        },
+        {
+          "title": "Manufacturing layout and resource efficiency",
+          "articles": [
+            {
+              "id": "MMM-MAT-006",
+              "title": "Mixing in-plane orientations improves ideal miniature token layout: six exact grid certificates",
+              "path": "materials-additive-manufacturing/mmm-mat-006/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-007",
+              "title": "When a replaceable miniature label saves material: an ideal volume break-even model",
+              "path": "materials-additive-manufacturing/mmm-mat-007/",
+              "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-010",
+              "title": "Modeling fixed material overhead and batch loss in miniature benign print jobs",
+              "path": "materials-additive-manufacturing/mmm-mat-010/",
+              "secondary_topics": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
