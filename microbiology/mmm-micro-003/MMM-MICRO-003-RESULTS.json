@@ -1,0 +1,140 @@
+{
+  "classification": "anonymous iid categorical sampling, not microbiome data",
+  "rows": [
+    {
+      "profile": "even",
+      "probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "n": 3,
+      "true_richness": 4,
+      "mean_detected": "37/16",
+      "mean_detected_approx": 2.3125,
+      "all_seen": "0",
+      "all_seen_approx": 0.0
+    },
+    {
+      "profile": "even",
+      "probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "n": 6,
+      "true_richness": 4,
+      "mean_detected": "3367/1024",
+      "mean_detected_approx": 3.288086,
+      "all_seen": "195/512",
+      "all_seen_approx": 0.380859
+    },
+    {
+      "profile": "even",
+      "probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "n": 10,
+      "true_richness": 4,
+      "mean_detected": "989527/262144",
+      "mean_detected_approx": 3.774746,
+      "all_seen": "102315/131072",
+      "all_seen_approx": 0.780602
+    },
+    {
+      "profile": "moderate",
+      "probabilities": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/8"
+      ],
+      "n": 3,
+      "true_richness": 4,
+      "mean_detected": "541/256",
+      "mean_detected_approx": 2.113281,
+      "all_seen": "0",
+      "all_seen_approx": 0.0
+    },
+    {
+      "profile": "moderate",
+      "probabilities": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/8"
+      ],
+      "n": 6,
+      "true_richness": 4,
+      "mean_detected": "381263/131072",
+      "mean_detected_approx": 2.908806,
+      "all_seen": "1605/8192",
+      "all_seen_approx": 0.195923
+    },
+    {
+      "profile": "moderate",
+      "probabilities": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/8"
+      ],
+      "n": 10,
+      "true_richness": 4,
+      "mean_detected": "1834251023/536870912",
+      "mean_detected_approx": 3.416559,
+      "all_seen": "16448235/33554432",
+      "all_seen_approx": 0.490196
+    },
+    {
+      "profile": "uneven",
+      "probabilities": [
+        "7/10",
+        "1/10",
+        "1/10",
+        "1/10"
+      ],
+      "n": 3,
+      "true_richness": 4,
+      "mean_detected": "893/500",
+      "mean_detected_approx": 1.786,
+      "all_seen": "0",
+      "all_seen_approx": 0.0
+    },
+    {
+      "profile": "uneven",
+      "probabilities": [
+        "7/10",
+        "1/10",
+        "1/10",
+        "1/10"
+      ],
+      "n": 6,
+      "true_richness": 4,
+      "mean_detected": "601237/250000",
+      "mean_detected_approx": 2.404948,
+      "all_seen": "231/3125",
+      "all_seen_approx": 0.07392
+    },
+    {
+      "profile": "uneven",
+      "probabilities": [
+        "7/10",
+        "1/10",
+        "1/10",
+        "1/10"
+      ],
+      "n": 10,
+      "true_richness": 4,
+      "mean_detected": "7384896937/2500000000",
+      "mean_detected_approx": 2.953959,
+      "all_seen": "30979263/125000000",
+      "all_seen_approx": 0.247834
+    }
+  ]
+}

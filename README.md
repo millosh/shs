@@ -86,3 +86,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · A single dimensional reference can conceal scale and offset error in miniature features](materials-additive-manufacturing/mmm-mat-017/)
 - [Materials and additive manufacturing · Refining an orthogonal digital grid need not improve an edge-count length estimate](materials-additive-manufacturing/mmm-mat-018/)
 - [Materials and additive manufacturing · Fixed corner rounding imposes a scale-dependent nominal area penalty on miniature labels](materials-additive-manufacturing/mmm-mat-019/)
+- [Microbiology · Equal underlying richness, unequal expected detection: an exact four-category microbiome-methods counterexample](microbiology/mmm-micro-003/)
