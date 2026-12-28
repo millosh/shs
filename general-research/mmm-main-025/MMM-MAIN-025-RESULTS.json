@@ -1,0 +1,37 @@
+{
+  "bounds_histogram": {
+    "1-1": 24,
+    "1-2": 50,
+    "1-3": 35,
+    "1-4": 10,
+    "1-5": 1,
+    "2-2": 50,
+    "2-3": 70,
+    "2-4": 30,
+    "2-5": 4,
+    "3-3": 35,
+    "3-4": 30,
+    "3-5": 6,
+    "4-4": 10,
+    "4-5": 4,
+    "5-5": 1
+  },
+  "counts": {
+    "ambiguous": 96,
+    "definitely_at_least_two": 240,
+    "definitely_below_two": 24
+  },
+  "partial_histories": 360,
+  "records_per_history": 5,
+  "witness": {
+    "max_roots": 5,
+    "min_roots": 1,
+    "partial": [
+      -1,
+      -2,
+      -2,
+      -2,
+      -2
+    ]
+  }
+}
