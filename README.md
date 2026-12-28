@@ -47,3 +47,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Stability and rank-sum efficiency are separate objectives: a finite matching audit](general-research/mmm-main-014/)
 - [General research · Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit](general-research/mmm-main-015/)
 - [General research · Nominal growth, Fisher quantity growth and weighting sensitivity: an exact two-good audit](general-research/mmm-main-016/)
+- [General research · An identical majority rule can yield distinct outcomes under different agendas](general-research/mmm-main-017/)
