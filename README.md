@@ -37,3 +37,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Unequal covariate reliability can reverse synthetic molecular-marker slope rankings](life-sciences/mmm-bio-008/)
 - [Life sciences · Nonlinear averaging in synthetic saturating-response measurements](life-sciences/mmm-bio-009/)
 - [Life sciences · A two-component tissue mixture can conceal concordant within-component marker changes](life-sciences/mmm-bio-010/)
+- [Life sciences · Baseline-selected synthetic molecular-marker change without latent change](life-sciences/mmm-bio-011/)

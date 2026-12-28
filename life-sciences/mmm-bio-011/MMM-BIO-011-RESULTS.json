@@ -1,0 +1,21 @@
+{
+  "all": {
+    "baseline_mean": "1",
+    "change_mean": "0",
+    "n": 8,
+    "repeat_mean": "1"
+  },
+  "high_baseline": {
+    "baseline_mean": "3",
+    "change_mean": "-1",
+    "n": 2,
+    "repeat_mean": "2"
+  },
+  "latent_change": 0,
+  "low_baseline": {
+    "baseline_mean": "-1",
+    "change_mean": "1",
+    "n": 2,
+    "repeat_mean": "0"
+  }
+}

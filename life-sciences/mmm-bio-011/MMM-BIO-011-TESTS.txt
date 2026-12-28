@@ -1,0 +1,17 @@
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 4 tests passed.
+test_balance (__main__.Oracle.test_balance) ... ok
+test_high (__main__.Oracle.test_high) ... ok
+test_low (__main__.Oracle.test_low) ... ok
+test_truth (__main__.Oracle.test_truth) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
