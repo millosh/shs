@@ -79,3 +79,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Modeling fixed material overhead and batch loss in miniature benign print jobs](materials-additive-manufacturing/mmm-mat-010/)
 - [Materials and additive manufacturing · Separate footprint and layer budgets may be jointly infeasible for a miniature cuboid](materials-additive-manufacturing/mmm-mat-011/)
 - [Materials and additive manufacturing · Small digital facets can collapse or reverse under coordinate quantization](materials-additive-manufacturing/mmm-mat-012/)
+- [Materials and additive manufacturing · Pairwise fit feasibility does not guarantee batch interchangeability](materials-additive-manufacturing/mmm-mat-013/)
