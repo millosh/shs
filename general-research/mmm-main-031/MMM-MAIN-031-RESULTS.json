@@ -1,0 +1,27 @@
+{
+  "delivery_verified_adoption_unestablished": 72,
+  "delivery_verified_both_unestablished": 64,
+  "delivery_verified_either_unestablished": 80,
+  "delivery_verified_reading_unestablished": 72,
+  "exact_profiles": {
+    "UUU": 512,
+    "UUV": 64,
+    "UVU": 64,
+    "UVV": 8,
+    "VUU": 64,
+    "VUV": 8,
+    "VVU": 8,
+    "VVV": 1
+  },
+  "exact_verified": [
+    81,
+    81,
+    81
+  ],
+  "fixtures": 729,
+  "revision_blind_false_verified": [
+    243,
+    243,
+    243
+  ]
+}

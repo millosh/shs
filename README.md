@@ -61,3 +61,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Equal market concentration does not identify label-resolved share change](general-research/mmm-main-028/)
 - [General research · Optional discussion adjacency versus mandatory discussion transit in a constructed workspace graph](general-research/mmm-main-029/)
 - [General research · Local redundancy versus shared capacity: a finite flow counterexample](general-research/mmm-main-030/)
+- [General research · Recipient- and revision-specific evidence for research handoff milestones](general-research/mmm-main-031/)
