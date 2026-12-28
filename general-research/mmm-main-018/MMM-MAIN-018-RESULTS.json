@@ -1,0 +1,223 @@
+{
+  "counts": {
+    "adjusted_all_optimal": 156,
+    "adjusted_equilibria": 3924,
+    "adjusted_inefficient_equilibria": 2331,
+    "adjusted_max_gap": 6,
+    "adjusted_none_optimal": 0,
+    "adjusted_some_optimal": 768,
+    "adjusted_worst_improves": 463,
+    "adjusted_worst_worsens": 123,
+    "cases": 768,
+    "private_all_optimal": 104,
+    "private_equilibria": 2769,
+    "private_inefficient_equilibria": 2029,
+    "private_max_gap": 30,
+    "private_none_optimal": 310,
+    "private_some_optimal": 458
+  },
+  "witness": {
+    "private": {
+      "benefits": [
+        1,
+        1,
+        1
+      ],
+      "r": 1,
+      "c": 1,
+      "optimum": 1,
+      "equilibria": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "welfare": [
+        1,
+        -1,
+        1,
+        -1,
+        -3,
+        -1,
+        -3,
+        -5,
+        1,
+        -1,
+        -3,
+        -1,
+        -3,
+        -5,
+        -3,
+        -5,
+        -7,
+        -1,
+        -3,
+        -5,
+        -3,
+        -5,
+        -7,
+        -5,
+        -7,
+        -9
+      ]
+    },
+    "adjusted": {
+      "benefits": [
+        1,
+        1,
+        2
+      ],
+      "r": 1,
+      "c": 1,
+      "optimum": 2,
+      "equilibria": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "welfare": [
+        2,
+        1,
+        1
+      ]
+    }
+  }
+}

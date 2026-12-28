@@ -48,3 +48,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit](general-research/mmm-main-015/)
 - [General research · Nominal growth, Fisher quantity growth and weighting sensitivity: an exact two-good audit](general-research/mmm-main-016/)
 - [General research · An identical majority rule can yield distinct outcomes under different agendas](general-research/mmm-main-017/)
+- [General research · Internalizing a shared-resource externality cannot guarantee unique or globally optimal coordination](general-research/mmm-main-018/)
