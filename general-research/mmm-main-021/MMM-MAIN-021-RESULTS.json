@@ -1,0 +1,20 @@
+{
+  "alternative_bypasses_review": 13,
+  "alternative_disagreements": 31,
+  "cases": 64,
+  "counts": {
+    "deterministic": 24,
+    "inspect": 9,
+    "qualified-semantic": 3,
+    "review": 16,
+    "symbolic": 12
+  },
+  "flag_order": [
+    "consequential",
+    "verified_authority",
+    "exact",
+    "explicit_constraints",
+    "semantic",
+    "qualified_semantic"
+  ]
+}

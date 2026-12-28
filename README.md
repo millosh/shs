@@ -51,3 +51,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Internalizing a shared-resource externality cannot guarantee unique or globally optimal coordination](general-research/mmm-main-018/)
 - [General research · Hysteresis reduces status changes at the cost of retained assertions: an exhaustive trace audit](general-research/mmm-main-019/)
 - [General research · Balance is not completeness: three nested synthetic journal checks](general-research/mmm-main-020/)
+- [General research · Workload-specific computational routing: a finite decision-table qualification note](general-research/mmm-main-021/)
