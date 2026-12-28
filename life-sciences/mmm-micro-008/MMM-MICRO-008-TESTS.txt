@@ -1,0 +1,19 @@
+test_exact_tiny_reference_and_depth (__main__.Checks.test_exact_tiny_reference_and_depth) ... ok
+test_marginal_binomial_oracle (__main__.Checks.test_marginal_binomial_oracle) ... ok
+test_probability_mass_and_collision (__main__.Checks.test_probability_mass_and_collision) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.083s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_exact_tiny_reference_and_depth (__main__.Checks.test_exact_tiny_reference_and_depth) ... ok
+test_marginal_binomial_oracle (__main__.Checks.test_marginal_binomial_oracle) ... ok
+test_probability_mass_and_collision (__main__.Checks.test_probability_mass_and_collision) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.086s
+
+OK
