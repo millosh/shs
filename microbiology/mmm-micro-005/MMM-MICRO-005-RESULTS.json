@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "both_tied": 9533,
+    "pairs": 207025,
+    "same_N2_different_richness": 2480,
+    "same_richness_different_N2": 70464,
+    "strict_agreement": 111700,
+    "strict_reversal": 12848
+  },
+  "vectors": 455,
+  "witness": [
+    {
+      "N0": 2,
+      "N2": "8/5",
+      "counts": [
+        0,
+        0,
+        3,
+        9
+      ]
+    },
+    {
+      "N0": 3,
+      "N2": "24/17",
+      "counts": [
+        0,
+        1,
+        1,
+        10
+      ]
+    }
+  ]
+}

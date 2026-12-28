@@ -88,3 +88,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · Fixed corner rounding imposes a scale-dependent nominal area penalty on miniature labels](materials-additive-manufacturing/mmm-mat-019/)
 - [Microbiology · Equal underlying richness, unequal expected detection: an exact four-category microbiome-methods counterexample](microbiology/mmm-micro-003/)
 - [Microbiology · Presence and abundance dissimilarity can rank artificial communities oppositely](microbiology/mmm-micro-004/)
+- [Microbiology · Richness and abundance-weighted diversity can rank equal-depth samples oppositely](microbiology/mmm-micro-005/)
