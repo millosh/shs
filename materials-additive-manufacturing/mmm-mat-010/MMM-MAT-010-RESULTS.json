@@ -1,0 +1,1450 @@
+{
+  "cases": 144,
+  "counts": {
+    "batch_lower": 89,
+    "equal": 8,
+    "single_lower": 47
+  },
+  "rows": [
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "equal",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "equal",
+      "n": 2,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "18/25",
+      "batch_input_per_accepted": "9/4",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "18/25",
+      "batch_input_per_accepted": "45/28",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "18/25",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "18/25",
+      "batch_input_per_accepted": "9/8",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "81/100",
+      "batch_input_per_accepted": "9/4",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "81/100",
+      "batch_input_per_accepted": "45/28",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "81/100",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "81/100",
+      "batch_input_per_accepted": "9/8",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "9/4",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "45/28",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "9/10",
+      "comparison": "equal",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "9/8",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "15/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "5/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "3/2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "27/40",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/40",
+      "batch_input_per_accepted": "15/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/40",
+      "batch_input_per_accepted": "5/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/40",
+      "batch_input_per_accepted": "3/2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "3/4",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/4",
+      "batch_input_per_accepted": "15/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/4",
+      "batch_input_per_accepted": "5/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/4",
+      "batch_input_per_accepted": "3/2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "12/25",
+      "batch_input_per_accepted": "6",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "12/25",
+      "batch_input_per_accepted": "30/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "12/25",
+      "batch_input_per_accepted": "10/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "12/25",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "27/50",
+      "batch_input_per_accepted": "6",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/50",
+      "batch_input_per_accepted": "30/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/50",
+      "batch_input_per_accepted": "10/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/50",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "6",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "30/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "10/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/5",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 2,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "equal",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "equal",
+      "n": 4,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "17/25",
+      "batch_input_per_accepted": "17/8",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "17/25",
+      "batch_input_per_accepted": "85/56",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "17/25",
+      "batch_input_per_accepted": "85/72",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "17/25",
+      "batch_input_per_accepted": "17/16",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "153/200",
+      "batch_input_per_accepted": "17/8",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "153/200",
+      "batch_input_per_accepted": "85/56",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "153/200",
+      "batch_input_per_accepted": "85/72",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "153/200",
+      "batch_input_per_accepted": "17/16",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "17/20",
+      "batch_input_per_accepted": "17/8",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "17/20",
+      "batch_input_per_accepted": "85/56",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "17/20",
+      "batch_input_per_accepted": "85/72",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "17/20",
+      "batch_input_per_accepted": "17/16",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1/2",
+      "batch_input_per_accepted": "5/2",
+      "batch_success": "1/2",
+      "comparison": "equal",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "1/2",
+      "batch_input_per_accepted": "25/14",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "1/2",
+      "batch_input_per_accepted": "25/18",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "1/2",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "5/2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "25/14",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "25/18",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "5/8",
+      "batch_input_per_accepted": "5/2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "5/8",
+      "batch_input_per_accepted": "25/14",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "5/8",
+      "batch_input_per_accepted": "25/18",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "5/8",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "8/25",
+      "batch_input_per_accepted": "4",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "8/25",
+      "batch_input_per_accepted": "20/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "8/25",
+      "batch_input_per_accepted": "20/9",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "8/25",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/25",
+      "batch_input_per_accepted": "4",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/25",
+      "batch_input_per_accepted": "20/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/25",
+      "batch_input_per_accepted": "20/9",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/25",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "2/5",
+      "batch_input_per_accepted": "4",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "2/5",
+      "batch_input_per_accepted": "20/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "2/5",
+      "batch_input_per_accepted": "20/9",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "2/5",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 4,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "4/5",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "5/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "equal",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/10",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "10/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "2",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "10/7",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "10/9",
+      "batch_success": "9/10",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "1",
+      "batch_input_per_accepted": "1",
+      "batch_success": "1",
+      "comparison": "equal",
+      "n": 8,
+      "overhead_per_part_mass": "0",
+      "single_input_per_accepted": "1",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "33/50",
+      "batch_input_per_accepted": "33/16",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "33/50",
+      "batch_input_per_accepted": "165/112",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "33/50",
+      "batch_input_per_accepted": "55/48",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "33/50",
+      "batch_input_per_accepted": "33/32",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/16",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "297/400",
+      "batch_input_per_accepted": "33/16",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "297/400",
+      "batch_input_per_accepted": "165/112",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "297/400",
+      "batch_input_per_accepted": "55/48",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "297/400",
+      "batch_input_per_accepted": "33/32",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "25/18",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "33/40",
+      "batch_input_per_accepted": "33/16",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "33/40",
+      "batch_input_per_accepted": "165/112",
+      "batch_success": "7/10",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "33/40",
+      "batch_input_per_accepted": "55/48",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "33/40",
+      "batch_input_per_accepted": "33/32",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1/4",
+      "single_input_per_accepted": "5/4",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/20",
+      "batch_input_per_accepted": "9/4",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/20",
+      "batch_input_per_accepted": "45/28",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/20",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "9/20",
+      "batch_input_per_accepted": "9/8",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "5/2",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "81/160",
+      "batch_input_per_accepted": "9/4",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "81/160",
+      "batch_input_per_accepted": "45/28",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "81/160",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "81/160",
+      "batch_input_per_accepted": "9/8",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "20/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "9/4",
+      "batch_success": "1/2",
+      "comparison": "single_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "45/28",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "5/4",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "9/16",
+      "batch_input_per_accepted": "9/8",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "1",
+      "single_input_per_accepted": "2",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "6/25",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "6/25",
+      "batch_input_per_accepted": "15/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "6/25",
+      "batch_input_per_accepted": "5/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "6/25",
+      "batch_input_per_accepted": "3/2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "25/4",
+      "single_success": "4/5"
+    },
+    {
+      "batch_break_even_probability": "27/100",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/100",
+      "batch_input_per_accepted": "15/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/100",
+      "batch_input_per_accepted": "5/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "27/100",
+      "batch_input_per_accepted": "3/2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "50/9",
+      "single_success": "9/10"
+    },
+    {
+      "batch_break_even_probability": "3/10",
+      "batch_input_per_accepted": "3",
+      "batch_success": "1/2",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/10",
+      "batch_input_per_accepted": "15/7",
+      "batch_success": "7/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/10",
+      "batch_input_per_accepted": "5/3",
+      "batch_success": "9/10",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    },
+    {
+      "batch_break_even_probability": "3/10",
+      "batch_input_per_accepted": "3/2",
+      "batch_success": "1",
+      "comparison": "batch_lower",
+      "n": 8,
+      "overhead_per_part_mass": "4",
+      "single_input_per_accepted": "5",
+      "single_success": "1"
+    }
+  ]
+}

@@ -76,3 +76,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Materials and additive manufacturing · When a replaceable miniature label saves material: an ideal volume break-even model](materials-additive-manufacturing/mmm-mat-007/)
 - [Materials and additive manufacturing · Thickness uncertainty and ideal elastic compliance in miniaturized decorative material strips](materials-additive-manufacturing/mmm-mat-008/)
 - [Materials and additive manufacturing · Fixed wall thickness erodes ideal hollow-volume savings at miniature scale](materials-additive-manufacturing/mmm-mat-009/)
+- [Materials and additive manufacturing · Modeling fixed material overhead and batch loss in miniature benign print jobs](materials-additive-manufacturing/mmm-mat-010/)
