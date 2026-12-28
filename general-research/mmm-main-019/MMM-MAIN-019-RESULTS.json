@@ -1,0 +1,66 @@
+{
+  "traces": 729,
+  "counts": {
+    "equal_transitions": 500,
+    "extra_asserted_ticks": 547,
+    "fewer_transitions": 229,
+    "missed_high_ticks": 0,
+    "traces_with_extra_asserted_ticks": 352
+  },
+  "max_extra_ticks": 5,
+  "witness": {
+    "input": [
+      82,
+      77,
+      77,
+      77,
+      77,
+      77
+    ],
+    "single": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "band": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "extra_ticks": 5
+  },
+  "baseline_fixture": {
+    "input": [
+      78,
+      82,
+      79,
+      81,
+      77,
+      64
+    ],
+    "single": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "band": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "single_transitions": 4,
+    "band_transitions": 2
+  }
+}

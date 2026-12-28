@@ -49,3 +49,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Nominal growth, Fisher quantity growth and weighting sensitivity: an exact two-good audit](general-research/mmm-main-016/)
 - [General research · An identical majority rule can yield distinct outcomes under different agendas](general-research/mmm-main-017/)
 - [General research · Internalizing a shared-resource externality cannot guarantee unique or globally optimal coordination](general-research/mmm-main-018/)
+- [General research · Hysteresis reduces status changes at the cost of retained assertions: an exhaustive trace audit](general-research/mmm-main-019/)
