@@ -32,3 +32,4 @@ Source-traceable research infrastructure and open intellectual work
 - [Life sciences · Identical steady-state flux need not identify distributed control: an exact two-step synthetic counterexample](life-sciences/mmm-bio-003/)
 - [Life sciences · Equal state occupancy, unequal temporal evidence: a finite cell-state measurement thought experiment](life-sciences/mmm-bio-004/)
 - [Life sciences · Ordering positive molecular measurement summaries depends on the estimand: an exact finite audit](life-sciences/mmm-bio-005/)
+- [Life sciences · Missing bounded marker values can leave group-mean direction unidentified](life-sciences/mmm-bio-006/)

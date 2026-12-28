@@ -1,0 +1,41 @@
+{
+  "cases": 625,
+  "counts": {
+    "negative": 35,
+    "nonzero_observed": 540,
+    "nonzero_observed_strict_reversal_possible": 400,
+    "nonzero_observed_zero_possible": 470,
+    "positive": 35,
+    "zero_possible": 555
+  },
+  "examples": [
+    {
+      "a": [
+        1,
+        2
+      ],
+      "b": [
+        0,
+        1
+      ],
+      "observed_difference": "1",
+      "lower": "-2/3",
+      "upper": "2",
+      "category": "zero_possible"
+    },
+    {
+      "a": [
+        4,
+        4
+      ],
+      "b": [
+        0,
+        1
+      ],
+      "observed_difference": "7/2",
+      "lower": "1",
+      "upper": "11/3",
+      "category": "positive"
+    }
+  ]
+}
