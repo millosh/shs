@@ -44,3 +44,4 @@ Source-traceable research infrastructure and open intellectual work
 - [General research · Progress counts are not resumable checkpoints: an exact six-task external-scaffold counterexample](general-research/mmm-main-011/)
 - [General research · A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit](general-research/mmm-main-012/)
 - [General research · Concealed disagreement under single-tag projection: an exact audit for a provisional identity-evidence codebook](general-research/mmm-main-013/)
+- [General research · Stability and rank-sum efficiency are separate objectives: a finite matching audit](general-research/mmm-main-014/)

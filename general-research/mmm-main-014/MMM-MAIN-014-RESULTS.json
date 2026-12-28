@@ -1,0 +1,208 @@
+{
+  "rows": [
+    {
+      "profile": 0,
+      "instances": 216,
+      "stable_above_unconstrained": 48,
+      "DA_above_best_stable": 0,
+      "multiple_stable": 0,
+      "max_stability_gap": 2,
+      "max_DA_gap": 0,
+      "max_stability_gap_example": {
+        "a": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "b": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "DA": [
+          0,
+          2,
+          1
+        ],
+        "unconstrained": 10,
+        "best_stable": 12,
+        "DA_cost": 12
+      }
+    },
+    {
+      "profile": 1,
+      "instances": 216,
+      "stable_above_unconstrained": 0,
+      "DA_above_best_stable": 28,
+      "multiple_stable": 109,
+      "max_stability_gap": 0,
+      "max_DA_gap": 3,
+      "max_DA_gap_example": {
+        "a": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "b": [
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "DA": [
+          0,
+          1,
+          2
+        ],
+        "unconstrained": 9,
+        "best_stable": 9,
+        "DA_cost": 12
+      }
+    },
+    {
+      "profile": 2,
+      "instances": 216,
+      "stable_above_unconstrained": 45,
+      "DA_above_best_stable": 10,
+      "multiple_stable": 45,
+      "max_stability_gap": 2,
+      "max_DA_gap": 1,
+      "max_stability_gap_example": {
+        "a": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "b": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "DA": [
+          1,
+          0,
+          2
+        ],
+        "unconstrained": 9,
+        "best_stable": 11,
+        "DA_cost": 11
+      },
+      "max_DA_gap_example": {
+        "a": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "b": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "DA": [
+          0,
+          2,
+          1
+        ],
+        "unconstrained": 10,
+        "best_stable": 10,
+        "DA_cost": 11
+      }
+    }
+  ],
+  "instances": 648
+}
