@@ -1,0 +1,71 @@
+{
+  "direct_doctoral_pairs": [
+    [
+      "Church",
+      "Veblen"
+    ],
+    [
+      "Turing",
+      "Church"
+    ]
+  ],
+  "doctoral_ancestry": [
+    [
+      "Church",
+      "Veblen"
+    ],
+    [
+      "Turing",
+      "Church"
+    ],
+    [
+      "Turing",
+      "Veblen"
+    ]
+  ],
+  "edge_subset_count": 16,
+  "subsets_directional_extra": 12,
+  "subsets_undirected_extra": 15,
+  "undirected_distinct_ordered_pairs": 20,
+  "undirected_unsupported": 17,
+  "unsupported_as_doctoral_ancestry": [
+    [
+      "Turing",
+      "Russell"
+    ],
+    [
+      "Turing",
+      "Wittgenstein"
+    ],
+    [
+      "Wittgenstein",
+      "Russell"
+    ]
+  ],
+  "untyped_directional_pairs": [
+    [
+      "Church",
+      "Veblen"
+    ],
+    [
+      "Turing",
+      "Church"
+    ],
+    [
+      "Turing",
+      "Russell"
+    ],
+    [
+      "Turing",
+      "Veblen"
+    ],
+    [
+      "Turing",
+      "Wittgenstein"
+    ],
+    [
+      "Wittgenstein",
+      "Russell"
+    ]
+  ]
+}

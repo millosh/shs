@@ -1,0 +1,19 @@
+test_all_edge_subsets (__main__.Checks.test_all_edge_subsets) ... ok
+test_cardinality (__main__.Checks.test_cardinality) ... ok
+test_known_ancestry_and_attendance (__main__.Checks.test_known_ancestry_and_attendance) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_all_edge_subsets (__main__.Checks.test_all_edge_subsets) ... ok
+test_cardinality (__main__.Checks.test_cardinality) ... ok
+test_known_ancestry_and_attendance (__main__.Checks.test_known_ancestry_and_attendance) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
