@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.016s
+
+OK
+
+SHS independent execution, 2026-12-28 (Python 3.12.16):
+Two deterministic executions matched supplied result JSON; 3 tests passed.
+test_certificate_and_upper_bound (__main__.Test.test_certificate_and_upper_bound) ... ok
+test_reject_overlap (__main__.Test.test_reject_overlap) ... ok
+test_uniform_and_counterexample (__main__.Test.test_uniform_and_counterexample) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.017s
+
+OK
