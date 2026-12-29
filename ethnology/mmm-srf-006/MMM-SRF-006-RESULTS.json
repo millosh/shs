@@ -1,0 +1,206 @@
+{
+  "total": 55,
+  "exhibited": 32,
+  "unseen": 23,
+  "conditional_rows": [
+    {
+      "exhibited_type_count": 0,
+      "min_collection": 0,
+      "max_collection": 23,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 1,
+      "min_collection": 1,
+      "max_collection": 24,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 2,
+      "min_collection": 2,
+      "max_collection": 25,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 3,
+      "min_collection": 3,
+      "max_collection": 26,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 4,
+      "min_collection": 4,
+      "max_collection": 27,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 5,
+      "min_collection": 5,
+      "max_collection": 28,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 6,
+      "min_collection": 6,
+      "max_collection": 29,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 7,
+      "min_collection": 7,
+      "max_collection": 30,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 8,
+      "min_collection": 8,
+      "max_collection": 31,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 9,
+      "min_collection": 9,
+      "max_collection": 32,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 10,
+      "min_collection": 10,
+      "max_collection": 33,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 11,
+      "min_collection": 11,
+      "max_collection": 34,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 12,
+      "min_collection": 12,
+      "max_collection": 35,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 13,
+      "min_collection": 13,
+      "max_collection": 36,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 14,
+      "min_collection": 14,
+      "max_collection": 37,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 15,
+      "min_collection": 15,
+      "max_collection": 38,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 16,
+      "min_collection": 16,
+      "max_collection": 39,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 17,
+      "min_collection": 17,
+      "max_collection": 40,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 18,
+      "min_collection": 18,
+      "max_collection": 41,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 19,
+      "min_collection": 19,
+      "max_collection": 42,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 20,
+      "min_collection": 20,
+      "max_collection": 43,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 21,
+      "min_collection": 21,
+      "max_collection": 44,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 22,
+      "min_collection": 22,
+      "max_collection": 45,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 23,
+      "min_collection": 23,
+      "max_collection": 46,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 24,
+      "min_collection": 24,
+      "max_collection": 47,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 25,
+      "min_collection": 25,
+      "max_collection": 48,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 26,
+      "min_collection": 26,
+      "max_collection": 49,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 27,
+      "min_collection": 27,
+      "max_collection": 50,
+      "majority_identified": false
+    },
+    {
+      "exhibited_type_count": 28,
+      "min_collection": 28,
+      "max_collection": 51,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 29,
+      "min_collection": 29,
+      "max_collection": 52,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 30,
+      "min_collection": 30,
+      "max_collection": 53,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 31,
+      "min_collection": 31,
+      "max_collection": 54,
+      "majority_identified": true
+    },
+    {
+      "exhibited_type_count": 32,
+      "min_collection": 32,
+      "max_collection": 55,
+      "majority_identified": true
+    }
+  ],
+  "ambiguous_majority_rows": 23
+}

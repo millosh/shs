@@ -1,0 +1,290 @@
+[
+  {
+    "n": 4,
+    "missing": 1,
+    "topology": "path",
+    "cases": 4,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 4,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 4,
+    "connected_cases": 4,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 4,
+    "missing": 2,
+    "topology": "path",
+    "cases": 6,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 4,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 6,
+    "connected_cases": 4,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 5,
+    "missing": 1,
+    "topology": "path",
+    "cases": 5,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 5,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 5,
+    "connected_cases": 5,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 5,
+    "missing": 2,
+    "topology": "path",
+    "cases": 10,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 5,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 10,
+    "connected_cases": 5,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 6,
+    "missing": 1,
+    "topology": "path",
+    "cases": 6,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 6,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 6,
+    "connected_cases": 6,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 6,
+    "missing": 2,
+    "topology": "path",
+    "cases": 15,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 6,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 15,
+    "connected_cases": 6,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 7,
+    "missing": 1,
+    "topology": "path",
+    "cases": 7,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 7,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 7,
+    "connected_cases": 7,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 7,
+    "missing": 2,
+    "topology": "path",
+    "cases": 21,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 7,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 21,
+    "connected_cases": 7,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 8,
+    "missing": 1,
+    "topology": "path",
+    "cases": 8,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 8,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 8,
+    "connected_cases": 8,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 8,
+    "missing": 2,
+    "topology": "path",
+    "cases": 28,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 8,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 28,
+    "connected_cases": 8,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 9,
+    "missing": 1,
+    "topology": "path",
+    "cases": 9,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 9,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 9,
+    "connected_cases": 9,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 9,
+    "missing": 2,
+    "topology": "path",
+    "cases": 36,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 9,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 36,
+    "connected_cases": 9,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 10,
+    "missing": 1,
+    "topology": "path",
+    "cases": 10,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 10,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 10,
+    "connected_cases": 10,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 10,
+    "missing": 2,
+    "topology": "path",
+    "cases": 45,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 10,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 45,
+    "connected_cases": 10,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 11,
+    "missing": 1,
+    "topology": "path",
+    "cases": 11,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 11,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 11,
+    "connected_cases": 11,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 11,
+    "missing": 2,
+    "topology": "path",
+    "cases": 55,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 11,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 55,
+    "connected_cases": 11,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 12,
+    "missing": 1,
+    "topology": "path",
+    "cases": 12,
+    "connected_cases": 2,
+    "mean_reachable_pair_fraction": "2/3"
+  },
+  {
+    "n": 12,
+    "missing": 1,
+    "topology": "cycle",
+    "cases": 12,
+    "connected_cases": 12,
+    "mean_reachable_pair_fraction": "1"
+  },
+  {
+    "n": 12,
+    "missing": 2,
+    "topology": "path",
+    "cases": 66,
+    "connected_cases": 3,
+    "mean_reachable_pair_fraction": "1/2"
+  },
+  {
+    "n": 12,
+    "missing": 2,
+    "topology": "cycle",
+    "cases": 66,
+    "connected_cases": 12,
+    "mean_reachable_pair_fraction": "2/3"
+  }
+]

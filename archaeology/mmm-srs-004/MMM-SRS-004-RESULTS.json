@@ -1,0 +1,29 @@
+{
+  "cases": 625,
+  "counts": {
+    "common": {
+      "negative": 293,
+      "positive": 293,
+      "uncertain": 39
+    },
+    "independent": {
+      "negative": 277,
+      "positive": 277,
+      "uncertain": 71
+    }
+  },
+  "loss_under_independent_bounds": 32,
+  "witness": [
+    -350,
+    "1/4",
+    "1",
+    [
+      "25/4",
+      "445/4"
+    ],
+    [
+      "-115/4",
+      "585/4"
+    ]
+  ]
+}

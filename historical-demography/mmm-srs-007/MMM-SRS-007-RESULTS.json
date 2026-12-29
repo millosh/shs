@@ -1,0 +1,37 @@
+{
+  "years": {
+    "2011": {
+      "households": 2487886,
+      "singleton_households": 555467,
+      "mean_reported": "72/25",
+      "implied_member_count_bounds": [
+        7152673,
+        7177551
+      ],
+      "household_singleton_percent": 22.326867,
+      "member_singleton_percent_bounds": [
+        7.738949,
+        7.765866
+      ]
+    },
+    "2022": {
+      "households": 2589344,
+      "singleton_households": 773945,
+      "mean_reported": "51/20",
+      "implied_member_count_bounds": [
+        6589881,
+        6615773
+      ],
+      "household_singleton_percent": 29.889617,
+      "member_singleton_percent_bounds": [
+        11.698482,
+        11.744446
+      ]
+    }
+  },
+  "change_pp_bounds": [
+    3.932616,
+    4.005497
+  ],
+  "positive_change_certified": true
+}

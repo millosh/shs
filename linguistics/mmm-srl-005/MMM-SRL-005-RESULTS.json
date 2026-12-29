@@ -1,0 +1,60 @@
+{
+  "distinct_example_intervals": 11,
+  "example_joint_mismatch": [
+    3,
+    1
+  ],
+  "example_unweighted_bounds": [
+    1,
+    3
+  ],
+  "example_weighted_intervals": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "mixed_weighted_interval_classes": 18,
+  "pairs": 59049,
+  "unweighted_classes": 21
+}

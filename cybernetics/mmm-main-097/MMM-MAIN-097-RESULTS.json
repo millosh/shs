@@ -1,0 +1,36 @@
+{
+  "ambiguous_peak_age": 5,
+  "ambiguous_sum_age": 0,
+  "delay_vectors": 729,
+  "groups": 23,
+  "max_peak_gap": 1,
+  "max_sum_age_gap": 0,
+  "peak_witness_group": [
+    6,
+    2
+  ],
+  "peak_witness_high": [
+    10,
+    3,
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ]
+  ],
+  "peak_witness_low": [
+    10,
+    2,
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  ]
+}

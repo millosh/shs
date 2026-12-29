@@ -1,0 +1,34 @@
+{
+  "all_allocations": 256,
+  "by_elapsed": {
+    "7": {
+      "active_range": [
+        2,
+        5
+      ],
+      "allocations": 20
+    },
+    "8": {
+      "active_range": [
+        2,
+        6
+      ],
+      "allocations": 31
+    },
+    "9": {
+      "active_range": [
+        2,
+        7
+      ],
+      "allocations": 40
+    },
+    "10": {
+      "active_range": [
+        2,
+        8
+      ],
+      "allocations": 44
+    }
+  },
+  "eligible": 135
+}

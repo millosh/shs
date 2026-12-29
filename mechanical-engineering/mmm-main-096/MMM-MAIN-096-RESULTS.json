@@ -1,0 +1,28 @@
+{
+  "coarse_spacing4": {
+    "groups": 25,
+    "max_abs_det_gap": 25,
+    "mixed_sign": 25,
+    "mixed_singularity": 9,
+    "mixed_witness": [
+      [
+        -2,
+        -2
+      ],
+      [
+        -7,
+        0,
+        7
+      ]
+    ]
+  },
+  "configurations": 144,
+  "exact": {
+    "groups": 73,
+    "max_abs_det_gap": 0,
+    "mixed_sign": 60,
+    "mixed_singularity": 0,
+    "mixed_witness": null
+  },
+  "singular": 24
+}

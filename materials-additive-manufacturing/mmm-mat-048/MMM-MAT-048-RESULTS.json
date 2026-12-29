@@ -1,0 +1,57 @@
+{
+  "ambiguous_groups": 2,
+  "groups": {
+    "0": [
+      0
+    ],
+    "1": [
+      1,
+      2,
+      3
+    ],
+    "2": [
+      2,
+      3
+    ],
+    "3": [
+      3
+    ]
+  },
+  "max_connected_void_count_gap": 2,
+  "sets": 41664,
+  "witness_boundary_count": 1,
+  "witness_high": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ]
+  ],
+  "witness_low": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ]
+  ]
+}

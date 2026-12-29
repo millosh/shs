@@ -1,0 +1,44 @@
+{
+  "ambiguous_classes": 2,
+  "assignments": 729,
+  "mentor_count_to_multichannel_counts": {
+    "1": [
+      1
+    ],
+    "2": [
+      1,
+      2
+    ],
+    "3": [
+      1,
+      2,
+      3
+    ]
+  },
+  "three_mentor_witnesses": {
+    "1": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "2": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2
+    ],
+    "3": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      2
+    ]
+  }
+}

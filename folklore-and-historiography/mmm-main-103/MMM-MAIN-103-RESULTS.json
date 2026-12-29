@@ -1,0 +1,20 @@
+{
+  "fixtures": 126,
+  "typed_feasible": 84,
+  "naive_excludes_admissible_origins": 47,
+  "naive_empty_despite_typed_feasible": 30,
+  "witness": {
+    "a": 0,
+    "b": 0,
+    "c": 1,
+    "typed": [
+      -2,
+      -1,
+      0
+    ],
+    "naive": [
+      -1,
+      0
+    ]
+  }
+}

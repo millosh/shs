@@ -1,0 +1,58 @@
+{
+  "disjoint": {
+    "classes": 81,
+    "ambiguous": 65,
+    "max_preimage": 16,
+    "max_transition_gap": 4,
+    "witness": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "overlap": {
+    "classes": 255,
+    "ambiguous": 1,
+    "max_preimage": 2,
+    "max_transition_gap": 0,
+    "witness": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ]
+  }
+}

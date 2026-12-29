@@ -1,0 +1,56 @@
+{
+  "partitions": 77,
+  "N": 12,
+  "1": {
+    "classes": 46,
+    "ambiguous_classes": 20,
+    "max_preimage": 4,
+    "witness": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ]
+    ]
+  },
+  "10": {
+    "classes": 75,
+    "ambiguous_classes": 2,
+    "max_preimage": 2,
+    "witness": [
+      [
+        1,
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        1,
+        5,
+        5
+      ]
+    ]
+  },
+  "100": {
+    "classes": 77,
+    "ambiguous_classes": 0,
+    "max_preimage": 1,
+    "witness": []
+  }
+}

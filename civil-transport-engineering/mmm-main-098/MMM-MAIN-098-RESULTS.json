@@ -1,0 +1,26 @@
+{
+  "high": [
+    4,
+    3,
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "layouts": 84,
+  "low": [
+    3,
+    4,
+    [
+      0,
+      1,
+      4
+    ]
+  ],
+  "max_unserved_gap": 1,
+  "mixed_max_classes": 2,
+  "mixed_unserved_classes": 2,
+  "sum_classes": 9,
+  "witness_sum": 12
+}

@@ -383,6 +383,16 @@
                 "rank metrics",
                 "precision and recall"
               ]
+            },
+            {
+              "id": "MMM-MAIN-099",
+              "title": "Task-family weighting changes what an observable benchmark score establishes",
+              "path": "artificial-intelligence-methods/mmm-main-099/",
+              "secondary_topics": [
+                "observable benchmarks",
+                "weighting",
+                "task mixtures"
+              ]
             }
           ]
         },
@@ -434,6 +444,16 @@
               "secondary_topics": [
                 "reliability",
                 "monotone truth tables"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-097",
+              "title": "Delivery and freshness differ: a bounded cybernetic observer model with a negative result",
+              "path": "cybernetics/mmm-main-097/",
+              "secondary_topics": [
+                "Cybernetic observation",
+                "age of information",
+                "Cybersyn"
               ]
             }
           ]
@@ -685,6 +705,56 @@
                 "planar symmetries",
                 "heritage documentation"
               ]
+            },
+            {
+              "id": "MMM-SRF-003",
+              "title": "Linked participation as a topology, not a measure of cultural transmission",
+              "path": "ethnology/mmm-srf-003/",
+              "secondary_topics": [
+                "heritage documentation",
+                "participation networks",
+                "transmission"
+              ]
+            },
+            {
+              "id": "MMM-SRF-004",
+              "title": "Elapsed time is not hands-on time: documentation of traditional craft knowledge",
+              "path": "ethnology/mmm-srf-004/",
+              "secondary_topics": [
+                "craft documentation",
+                "elapsed time",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRF-005",
+              "title": "Transmission pathways can share contributors: a synthetic heritage documentation method",
+              "path": "ethnology/mmm-srf-005/",
+              "secondary_topics": [
+                "heritage pathways",
+                "contributors",
+                "overlap"
+              ]
+            },
+            {
+              "id": "MMM-SRF-006",
+              "title": "Selection bounds for interpreting exhibits of vernacular architecture",
+              "path": "ethnology/mmm-srf-006/",
+              "secondary_topics": [
+                "vernacular architecture",
+                "exhibit selection",
+                "prevalence bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRF-007",
+              "title": "Adjacent-layer documentation counts versus two-step continuity in a cultural transmission record",
+              "path": "ethnology/mmm-srf-007/",
+              "secondary_topics": [
+                "Slava",
+                "heritage transmission",
+                "network continuity"
+              ]
             }
           ]
         },
@@ -779,6 +849,61 @@
                 "chronology",
                 "marginal dependence"
               ]
+            },
+            {
+              "id": "MMM-SRS-004",
+              "title": "Dependence of reservoir-correction uncertainty can alter interval ordering",
+              "path": "archaeology/mmm-srs-004/",
+              "secondary_topics": [
+                "reservoir correction",
+                "radiocarbon chronology",
+                "uncertainty"
+              ]
+            },
+            {
+              "id": "MMM-SRS-005",
+              "title": "Fragment-count rank need not identify vessel-count rank: a bounded archaeological formation model",
+              "path": "archaeology/mmm-srs-005/",
+              "secondary_topics": [
+                "fragment counts",
+                "vessel counts",
+                "formation processes"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Historical demography",
+          "articles": [
+            {
+              "id": "MMM-SRS-003",
+              "title": "Net population change versus regional redistribution in the 2011 and 2022 Serbian censuses",
+              "path": "historical-demography/mmm-srs-003/",
+              "secondary_topics": [
+                "Serbian census",
+                "redistribution",
+                "regional population"
+              ]
+            },
+            {
+              "id": "MMM-SRS-006",
+              "title": "What five-year age bins identify about an under-18 population share: Serbia, 2002 and 2022",
+              "path": "historical-demography/mmm-srs-006/",
+              "secondary_topics": [
+                "age bins",
+                "under-18 share",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRS-007",
+              "title": "Household prevalence versus resident prevalence of one-person households in Serbia: a rounding-bounded contrast",
+              "path": "historical-demography/mmm-srs-007/",
+              "secondary_topics": [
+                "household structure",
+                "rounding",
+                "denominators"
+              ]
             }
           ]
         }
@@ -836,6 +961,56 @@
                 "Serbian corpus metadata",
                 "token weighting",
                 "Universal Dependencies"
+              ]
+            },
+            {
+              "id": "MMM-SRL-003",
+              "title": "Counts of constructions versus distinctions among functions: a finite case-loss audit",
+              "path": "linguistics/mmm-srl-003/",
+              "secondary_topics": [
+                "case functions",
+                "construction counts",
+                "information loss"
+              ]
+            },
+            {
+              "id": "MMM-SRL-004",
+              "title": "Reporting precision and direction of an acoustic duration comparison: a synthetic Serbian linguistic methods note",
+              "path": "linguistics/mmm-srl-004/",
+              "secondary_topics": [
+                "acoustic duration",
+                "rounding",
+                "measurement precision"
+              ]
+            },
+            {
+              "id": "MMM-SRL-005",
+              "title": "Missing attestations and weighted disagreement bounds in dialect-map comparison",
+              "path": "linguistics/mmm-srl-005/",
+              "secondary_topics": [
+                "dialect maps",
+                "missing attestations",
+                "weighted disagreement"
+              ]
+            },
+            {
+              "id": "MMM-SRL-006",
+              "title": "Possible earliest attestation under interval chronology and a stipulated witness relation",
+              "path": "linguistics/mmm-srl-006/",
+              "secondary_topics": [
+                "Miroslav Gospel",
+                "attestation chronology",
+                "witness relations"
+              ]
+            },
+            {
+              "id": "MMM-SRL-007",
+              "title": "Aggregate dependency length does not determine interleaving arcs: a finite audit motivated by Serbian treebanks",
+              "path": "linguistics/mmm-srl-007/",
+              "secondary_topics": [
+                "dependency trees",
+                "arc interleaving",
+                "aggregate lengths"
               ]
             }
           ]
@@ -916,6 +1091,26 @@
               "secondary_topics": [
                 "oral literature",
                 "ballad scholarship"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-101",
+              "title": "Voluntary cooperation and the fragility of available joint proposals",
+              "path": "literature-and-cooperation/mmm-main-101/",
+              "secondary_topics": [
+                "voluntary cooperation",
+                "joint proposals",
+                "Le Guin"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-103",
+              "title": "Collection dates, derivative publication dates and a conditional bound on an oral origin",
+              "path": "folklore-and-historiography/mmm-main-103/",
+              "secondary_topics": [
+                "oral transmission",
+                "textual chronology",
+                "historical evidence"
               ]
             }
           ]
@@ -1301,6 +1496,26 @@
                 "partial identification",
                 "Lipschitz bounds"
               ]
+            },
+            {
+              "id": "MMM-BIO-026",
+              "title": "Equal binary overlap, unequal object counts: an exhaustive synthetic segmentation note",
+              "path": "cell-biology/mmm-bio-026/",
+              "secondary_topics": [
+                "segmentation",
+                "pixel overlap",
+                "component counts"
+              ]
+            },
+            {
+              "id": "MMM-BIO-027",
+              "title": "Pseudocount location and exact scale invariance in two-component synthetic count data",
+              "path": "cell-biology-methods/mmm-bio-027/",
+              "secondary_topics": [
+                "compositional measurement",
+                "pseudocounts",
+                "scale invariance"
+              ]
             }
           ]
         },
@@ -1550,6 +1765,36 @@
                 "rarefaction",
                 "binomial inversion"
               ]
+            },
+            {
+              "id": "MMM-MICRO-023",
+              "title": "Does rounded rarefaction preserve an anonymous count spectrum?",
+              "path": "life-sciences/mmm-micro-023/",
+              "secondary_topics": [
+                "rarefaction",
+                "count spectra",
+                "rounding"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-024",
+              "title": "Exact finite-sample loss comparison for two diversity concentration estimators",
+              "path": "microbiology/mmm-micro-024/",
+              "secondary_topics": [
+                "Simpson concentration",
+                "finite-sample loss",
+                "estimators"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-025",
+              "title": "Sharp anonymous richness bounds under set-valued observation labels",
+              "path": "microbiology/mmm-micro-025/",
+              "secondary_topics": [
+                "set-valued labels",
+                "richness bounds",
+                "identification"
+              ]
             }
           ]
         },
@@ -1664,6 +1909,26 @@
               "secondary_topics": [
                 "dilation",
                 "margin budget"
+              ]
+            },
+            {
+              "id": "MMM-MAT-049",
+              "title": "Pairwise decorative orientation compatibility is not global cycle closure",
+              "path": "materials-additive-manufacturing/mmm-mat-049/",
+              "secondary_topics": [
+                "orientation",
+                "cycle closure",
+                "synchronization"
+              ]
+            },
+            {
+              "id": "MMM-MAT-051",
+              "title": "Checkerboard balance and tileability of a tiny decorative digital mask",
+              "path": "materials-additive-manufacturing/mmm-mat-051/",
+              "secondary_topics": [
+                "domino tiling",
+                "checkerboard balance",
+                "discrete geometry"
               ]
             }
           ]
@@ -1862,6 +2127,26 @@
                 "symmetric difference",
                 "decorative motifs"
               ]
+            },
+            {
+              "id": "MMM-MAT-048",
+              "title": "Equal removed voxel volume does not identify exterior-connected voids",
+              "path": "materials-additive-manufacturing/mmm-mat-048/",
+              "secondary_topics": [
+                "voxels",
+                "connectivity",
+                "void topology"
+              ]
+            },
+            {
+              "id": "MMM-MAT-050",
+              "title": "Traversal-dependent label transitions in miniature decorative digital markers",
+              "path": "materials-additive-manufacturing/mmm-mat-050/",
+              "secondary_topics": [
+                "traversals",
+                "label transitions",
+                "digital markers"
+              ]
             }
           ]
         },
@@ -1949,6 +2234,16 @@
               "secondary_topics": [
                 "part count",
                 "module sizes"
+              ]
+            },
+            {
+              "id": "MMM-MAT-047",
+              "title": "Rotation-dependent feasibility in paired miniature decorative footprint layouts",
+              "path": "materials-additive-manufacturing/mmm-mat-047/",
+              "secondary_topics": [
+                "nesting",
+                "rotations",
+                "discrete layouts"
               ]
             }
           ]
@@ -2103,6 +2398,102 @@
               "secondary_topics": [
                 "runoff",
                 "storage"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Planetary climate",
+          "articles": [
+            {
+              "id": "MMM-MAIN-095",
+              "title": "Equal periodic mean forcing does not determine one-box response excursions",
+              "path": "earth-planetary-sciences/mmm-main-095/",
+              "secondary_topics": [
+                "periodic forcing",
+                "one-box models",
+                "seasonality"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "engineering-and-applied-sciences",
+      "title": "Engineering and applied sciences",
+      "subsections": [
+        {
+          "title": "Electrical and signal engineering",
+          "articles": [
+            {
+              "id": "MMM-MAIN-094",
+              "title": "Overlapping binary integration windows identify transitions without fully identifying phase",
+              "path": "electrical-engineering/mmm-main-094/",
+              "secondary_topics": [
+                "sampling",
+                "window integration",
+                "partial identification"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mechanical engineering and robotics",
+          "articles": [
+            {
+              "id": "MMM-MAIN-096",
+              "title": "Endpoint quantization can hide singularity in a finite two-link geometry",
+              "path": "mechanical-engineering/mmm-main-096/",
+              "secondary_topics": [
+                "kinematics",
+                "singularities",
+                "quantization"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Civil and transportation engineering",
+          "articles": [
+            {
+              "id": "MMM-MAIN-098",
+              "title": "Equal mean nearest-site distance does not identify threshold accessibility on a finite corridor",
+              "path": "civil-transport-engineering/mmm-main-098/",
+              "secondary_topics": [
+                "accessibility",
+                "distance thresholds",
+                "spatial aggregation"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Chemical and process engineering",
+          "articles": [
+            {
+              "id": "MMM-MAIN-100",
+              "title": "A finite counterexample to order-independent conservative mixing",
+              "path": "chemical-process-engineering/mmm-main-100/",
+              "secondary_topics": [
+                "conservative mixing",
+                "pair averaging",
+                "variance"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Energy systems engineering",
+          "articles": [
+            {
+              "id": "MMM-MAIN-102",
+              "title": "A cyclic storage-capacity counterexample beyond a balance histogram and switch count",
+              "path": "energy-systems-engineering/mmm-main-102/",
+              "secondary_topics": [
+                "storage sizing",
+                "cyclic balances",
+                "aggregation"
               ]
             }
           ]

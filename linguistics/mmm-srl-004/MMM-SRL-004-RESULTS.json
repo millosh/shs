@@ -1,0 +1,13 @@
+{
+  "mixed_direction_bins": 1,
+  "one_bin_less_equal_greater": [
+    5,
+    24,
+    4
+  ],
+  "one_bin_max": "21/20",
+  "one_bin_min": "19/20",
+  "one_bin_pairs": 33,
+  "pairs": 576,
+  "rounded_bins": 82
+}

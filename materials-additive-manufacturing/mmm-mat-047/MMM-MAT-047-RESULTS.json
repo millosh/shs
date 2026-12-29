@@ -1,0 +1,40 @@
+{
+  "rotation_classes": 18,
+  "board": [
+    5,
+    5
+  ],
+  "0": {
+    "translation_only": 18,
+    "quarter_rotation": 18,
+    "rotation_enables": []
+  },
+  "1": {
+    "translation_only": 17,
+    "quarter_rotation": 18,
+    "rotation_enables": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    ]
+  }
+}

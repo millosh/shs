@@ -1,0 +1,27 @@
+{
+  "high": [
+    "2/3",
+    2,
+    [
+      1,
+      2,
+      0
+    ]
+  ],
+  "joint_classes": 30,
+  "joint_mixed_all_pass_families": 0,
+  "low": [
+    "1/4",
+    0,
+    [
+      0,
+      0,
+      3
+    ]
+  ],
+  "max_macro_gap": "5/12",
+  "micro_classes": 8,
+  "mixed_macro_classes": 6,
+  "vectors": 128,
+  "witness_passes": 3
+}
