@@ -1,0 +1,17 @@
+{
+  "ambiguous": 62,
+  "histories": 1220,
+  "max_gap": 8,
+  "observations": 64,
+  "witness": {
+    "observed": [
+      1,
+      1,
+      1
+    ],
+    "total_bounds": [
+      3,
+      11
+    ]
+  }
+}

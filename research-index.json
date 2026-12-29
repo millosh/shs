@@ -464,6 +464,16 @@
                 "optimization",
                 "externalities"
               ]
+            },
+            {
+              "id": "MMM-MAIN-093",
+              "title": "Observed choices under one written menu need not identify effective menus: a finite institutional evidence fixture",
+              "path": "general-research/mmm-main-093/",
+              "secondary_topics": [
+                "institutional evidence",
+                "revealed preference",
+                "effective menus"
+              ]
             }
           ]
         },
@@ -665,6 +675,16 @@
                 "ethnobotany",
                 "taxonomic richness"
               ]
+            },
+            {
+              "id": "MMM-SRF-002",
+              "title": "Distinguishing two-face correspondence from planar symmetry in documenting Pirot kilim knowledge",
+              "path": "ethnology/mmm-srf-002/",
+              "secondary_topics": [
+                "Pirot kilim",
+                "planar symmetries",
+                "heritage documentation"
+              ]
             }
           ]
         },
@@ -749,6 +769,16 @@
                 "site weighting",
                 "archaeogenetic methodology"
               ]
+            },
+            {
+              "id": "MMM-SRS-002",
+              "title": "Marginal chronology uncertainty and event-order inference: an abstract audit inspired by Vinča-Belo Brdo",
+              "path": "archaeology/mmm-srs-002/",
+              "secondary_topics": [
+                "Vinča",
+                "chronology",
+                "marginal dependence"
+              ]
             }
           ]
         }
@@ -796,6 +826,16 @@
                 "Serbian orthography",
                 "transliteration",
                 "computational linguistics"
+              ]
+            },
+            {
+              "id": "MMM-SRL-002",
+              "title": "Corpus weighting and spacing metadata in two contemporary Serbian UD treebanks",
+              "path": "linguistics/mmm-srl-002/",
+              "secondary_topics": [
+                "Serbian corpus metadata",
+                "token weighting",
+                "Universal Dependencies"
               ]
             }
           ]
@@ -897,6 +937,16 @@
                 "graph theory",
                 "metric dimension",
                 "spatial cognition"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-092",
+              "title": "Equal facility centroids and bounding spans do not identify worst-case grid proximity",
+              "path": "general-research/mmm-main-092/",
+              "secondary_topics": [
+                "accessibility",
+                "covering radius",
+                "synthetic geography"
               ]
             }
           ]
@@ -1240,6 +1290,16 @@
               "secondary_topics": [
                 "ordinal assays",
                 "crossings"
+              ]
+            },
+            {
+              "id": "MMM-BIO-025",
+              "title": "Sharp conditional cumulative-signal bounds between sparse observations of a synthetic cellular marker",
+              "path": "life-sciences/mmm-bio-025/",
+              "secondary_topics": [
+                "temporal sampling",
+                "partial identification",
+                "Lipschitz bounds"
               ]
             }
           ]
@@ -1791,6 +1851,16 @@
               "secondary_topics": [
                 "vertex links",
                 "manifoldness"
+              ]
+            },
+            {
+              "id": "MMM-MAT-046",
+              "title": "Nominal shape summaries do not identify best-phase digital coarsening loss in miniature decorative motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-046/",
+              "secondary_topics": [
+                "digital coarsening",
+                "symmetric difference",
+                "decorative motifs"
               ]
             }
           ]

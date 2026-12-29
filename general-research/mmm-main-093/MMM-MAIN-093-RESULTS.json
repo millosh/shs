@@ -1,0 +1,26 @@
+{
+  "ambiguous": 27,
+  "constant_trace_menus": 64,
+  "max_compatible": 64,
+  "models": 2058,
+  "traces": 27,
+  "witness": {
+    "menus": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        3
+      ]
+    ],
+    "trace": [
+      0,
+      0,
+      0
+    ]
+  }
+}

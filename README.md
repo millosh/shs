@@ -2,7 +2,7 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**198 research notes across 17 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**205 research notes across 17 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
@@ -11,16 +11,16 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 13 |
 | [Computing and information science](#computing-and-information-science) | 24 |
 | [Systems science and control theory](#systems-science-and-control-theory) | 3 |
-| [Economics and business](#economics-and-business) | 8 |
+| [Economics and business](#economics-and-business) | 9 |
 | [Operations research](#operations-research) | 6 |
-| [Social sciences](#social-sciences) | 11 |
-| [Humanities and linguistics](#humanities-and-linguistics) | 11 |
-| [Architecture and urban studies](#architecture-and-urban-studies) | 1 |
+| [Social sciences](#social-sciences) | 13 |
+| [Humanities and linguistics](#humanities-and-linguistics) | 12 |
+| [Architecture and urban studies](#architecture-and-urban-studies) | 2 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
 | [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
-| [Molecular and cellular biology](#molecular-and-cellular-biology) | 29 |
+| [Molecular and cellular biology](#molecular-and-cellular-biology) | 30 |
 | [Microbiology](#microbiology) | 22 |
-| [Materials science and engineering](#materials-science-and-engineering) | 45 |
+| [Materials science and engineering](#materials-science-and-engineering) | 46 |
 | [Chemistry](#chemistry) | 1 |
 | [Physics and astronomy](#physics-and-astronomy) | 3 |
 | [Ecology and evolutionary biology](#ecology-and-evolutionary-biology) | 4 |
@@ -116,6 +116,7 @@ Each note appears once, under the discipline of its central research question ra
 
 - [When individually dominant adoption loses joint value: a finite congestion counterexample](general-research/mmm-main-008/)
 - [Internalizing a shared-resource externality cannot guarantee unique or globally optimal coordination](general-research/mmm-main-018/)
+- [Observed choices under one written menu need not identify effective menus: a finite institutional evidence fixture](general-research/mmm-main-093/)
 
 ### Matching markets and mechanism design
 
@@ -160,6 +161,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Counting provenance roots is not counting reports: a bounded diagnostic for oral and local knowledge](general-research/mmm-main-025/)
 - [Spatial exchange and local relabeling need not commute: an abstract evidence-history audit](general-research/mmm-main-077/)
 - [Preserving the structure of Serbian ethnobotanical evidence: exact family-richness bounds from a Zlatibor survey](ethnobotany/mmm-srf-001/)
+- [Distinguishing two-face correspondence from planar symmetry in documenting Pirot kilim knowledge](ethnology/mmm-srf-002/)
 
 ### Identity studies and cultural evolution
 
@@ -179,6 +181,7 @@ Each note appears once, under the discipline of its central research question ra
 ### Archaeology and archaeogenetics
 
 - [Viminacium and the geometry of site weighting: a sensitivity bound for archaeogenetic aggregation](archaeology-archaeogenetics/mmm-srs-001/)
+- [Marginal chronology uncertainty and event-order inference: an abstract audit inspired by Vinča-Belo Brdo](archaeology/mmm-srs-002/)
 
 ## Humanities and linguistics
 
@@ -188,6 +191,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Global mixed evidence need not imply local contradiction: a finite scoped audit](general-research/mmm-main-065/)
 - [Preserving atomic uncertainty need not preserve compound meanings in a qualified statement](general-research/mmm-main-089/)
 - [The reversible layer: grapheme segmentation and information loss in Serbian Latin–Cyrillic conversion](linguistics/mmm-srl-001/)
+- [Corpus weighting and spacing metadata in two contemporary Serbian UD treebanks](linguistics/mmm-srl-002/)
 
 ### History and philosophy of mathematics and technology
 
@@ -210,6 +214,7 @@ Each note appears once, under the discipline of its central research question ra
 ### Spatial cognition and wayfinding
 
 - [Landmark distinguishability and loss tolerance in idealized spatial graphs](general-research/mmm-main-006/)
+- [Equal facility centroids and bounding spans do not identify worst-case grid proximity](general-research/mmm-main-092/)
 
 ## Legal studies and informatics
 
@@ -264,6 +269,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Constraint-sensitive age attribution in a finite synthetic age–period–cohort marker model](life-sciences/mmm-bio-024/)
 - [Equal ideal section count and area need not identify particle number: a finite stereological counterexample](general-research/mmm-main-056/)
 - [Equal integrated ordinal assay summaries can conceal distinct grid-crossing positions](general-research/mmm-main-060/)
+- [Sharp conditional cumulative-signal bounds between sparse observations of a synthetic cellular marker](life-sciences/mmm-bio-025/)
 
 ### Metabolic control, cell dynamics and biochemical kinetics
 
@@ -354,6 +360,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Total vertical adjacency and exact projected footprint can conceal an empty layer interface](materials-additive-manufacturing/mmm-mat-034/)
 - [Identical corner geometry can yield different nominal volumes under alternative triangulations](materials-additive-manufacturing/mmm-mat-039/)
 - [Closed edge counts and connectedness do not certify vertex-manifoldness in ideal triangle meshes](materials-additive-manufacturing/mmm-mat-040/)
+- [Nominal shape summaries do not identify best-phase digital coarsening loss in miniature decorative motifs](materials-additive-manufacturing/mmm-mat-046/)
 
 ### Materials mechanics
 
