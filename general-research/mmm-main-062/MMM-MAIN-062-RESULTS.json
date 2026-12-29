@@ -1,0 +1,61 @@
+{
+  "size_profiles": 18,
+  "total_units": 16,
+  "clusters": 4,
+  "correlation_cases": {
+    "0": {
+      "minimum": "1",
+      "maximum": "1",
+      "minimum_sizes": [
+        1,
+        1,
+        7,
+        7
+      ],
+      "maximum_sizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "gap": "0",
+      "distinct_values": 1
+    },
+    "1/4": {
+      "minimum": "7/4",
+      "maximum": "37/16",
+      "minimum_sizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "maximum_sizes": [
+        1,
+        1,
+        7,
+        7
+      ],
+      "gap": "9/16",
+      "distinct_values": 13
+    },
+    "1/2": {
+      "minimum": "5/2",
+      "maximum": "29/8",
+      "minimum_sizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "maximum_sizes": [
+        1,
+        1,
+        7,
+        7
+      ],
+      "gap": "9/8",
+      "distinct_values": 13
+    }
+  }
+}

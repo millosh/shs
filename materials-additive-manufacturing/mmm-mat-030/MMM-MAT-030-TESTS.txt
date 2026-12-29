@@ -1,0 +1,17 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 4.060s
+
+OK
+Byte-identical replay passed.
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. 3 numbered tests passed.
+test_oracle (__main__.Checks.test_oracle) ... ok
+test_ring (__main__.Checks.test_ring) ... ok
+test_witness (__main__.Checks.test_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.694s
+
+OK

@@ -1,0 +1,77 @@
+{
+  "state_sets": 15,
+  "atomic_summaries": 9,
+  "nonrectangular_sets": 6,
+  "changed_query_count_histogram": {
+    "2": 4,
+    "6": 2
+  },
+  "nonrectangular_by_set_size": {
+    "2": 2,
+    "3": 4
+  },
+  "equivalence_witness": [
+    {
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "summary": [
+        "U",
+        "U"
+      ],
+      "exact_equivalence": "1",
+      "hull_equivalence": "U"
+    },
+    {
+      "states": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "summary": [
+        "U",
+        "U"
+      ],
+      "exact_equivalence": "0",
+      "hull_equivalence": "U"
+    },
+    {
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "summary": [
+        "U",
+        "U"
+      ],
+      "exact_equivalence": "U",
+      "hull_equivalence": "U"
+    }
+  ]
+}

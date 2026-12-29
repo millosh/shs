@@ -1,0 +1,37 @@
+{
+  "profiles": 1286,
+  "signature_cells": 916,
+  "count_ambiguous_cells": 279,
+  "profiles_in_ambiguous_cells": 613,
+  "maximum_count_gap": 4,
+  "witness_signature": [
+    16,
+    256
+  ],
+  "witness_profiles": [
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      1,
+      1,
+      1,
+      4,
+      4,
+      5
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      5
+    ]
+  ]
+}

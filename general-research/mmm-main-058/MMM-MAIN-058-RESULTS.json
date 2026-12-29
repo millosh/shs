@@ -1,0 +1,14 @@
+{
+  "cases": 729,
+  "target_sequences": 27,
+  "ambiguous_sequences": 24,
+  "maximum_gap": "1/2",
+  "witness_target_quarters": [
+    0,
+    2,
+    2
+  ],
+  "witness_cumulative_min": "1/4",
+  "witness_cumulative_max": "3/4",
+  "witness_net": "3/4"
+}

@@ -1,0 +1,33 @@
+{
+  "global_minimum_lens_sets": [
+    [
+      "OC"
+    ],
+    [
+      "OCU"
+    ],
+    [
+      "UIF"
+    ]
+  ],
+  "minimum_local_certificate_size_histograms": [
+    {
+      "1": 24,
+      "2": 8
+    },
+    {
+      "1": 28,
+      "3": 4
+    },
+    {
+      "1": 16,
+      "2": 16
+    }
+  ],
+  "profiles": 32,
+  "queries": [
+    "form_criterion_aligned",
+    "strict_fixture_gate",
+    "interpretive_review_flag"
+  ]
+}

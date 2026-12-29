@@ -1,0 +1,33 @@
+{
+  "extra_edge_histogram": {
+    "0": 355,
+    "1": 636,
+    "2": 738,
+    "3": 740,
+    "4": 681,
+    "5": 540,
+    "6": 316,
+    "7": 84,
+    "8": 6
+  },
+  "extra_edges_total": 12288,
+  "graphs": 4096,
+  "graphs_with_unsupported_inference": 3741,
+  "max_extra_edges": 8,
+  "witness_direct": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "witness_unsupported": [
+    [
+      0,
+      2
+    ]
+  ]
+}

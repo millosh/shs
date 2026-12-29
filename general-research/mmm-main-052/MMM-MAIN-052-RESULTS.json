@@ -1,0 +1,67 @@
+{
+  "ambiguous_cells": 1,
+  "pairs": 325,
+  "profiles_in_ambiguous_cells": 4,
+  "three_point_cells": 295,
+  "two_point_cells": 294,
+  "witness": {
+    "alternatives": [
+      {
+        "components": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "third": "51/14"
+      },
+      {
+        "components": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "third": "18/5"
+      },
+      {
+        "components": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "third": "18/5"
+      },
+      {
+        "components": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "third": "18/5"
+      }
+    ],
+    "observed": [
+      "2",
+      "3"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.067s
+
+OK
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. 3 numbered tests passed.
+test_opposite_and_adjacent (__main__.Checks.test_opposite_and_adjacent) ... ok
+test_pair_collision_linear_equations (__main__.Checks.test_pair_collision_linear_equations) ... ok
+test_three_phase_inversion (__main__.Checks.test_three_phase_inversion) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.098s
+
+OK

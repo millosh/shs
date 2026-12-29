@@ -1,0 +1,39 @@
+{
+  "fixtures": 225,
+  "pool_cells": 45,
+  "ambiguous_cells": 36,
+  "ambiguous_fixtures": 210,
+  "max_gap": "2/3",
+  "witness_pool": [
+    0,
+    4,
+    4
+  ],
+  "low": [
+    [
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    "1"
+  ],
+  "high": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    "5/3"
+  ],
+  "pooled_expectation": "11/7"
+}

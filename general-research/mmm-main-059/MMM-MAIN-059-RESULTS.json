@@ -1,0 +1,15 @@
+{
+  "configurations": 1296,
+  "aggregate_cells": 126,
+  "named_item_ambiguous_cells": 120,
+  "maximum_cell_size": 24,
+  "largest_cell_counts": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "lossless_keyed_records": 1296
+}

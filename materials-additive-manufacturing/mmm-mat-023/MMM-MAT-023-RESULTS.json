@@ -1,0 +1,41 @@
+{
+  "by_margin": {
+    "0": {
+      "no_tested_fit": 269,
+      "orthogonal_fit": 486,
+      "rotation_only_fit": 1
+    },
+    "1/4": {
+      "no_tested_fit": 416,
+      "orthogonal_fit": 336,
+      "rotation_only_fit": 4
+    }
+  },
+  "counts": {
+    "area_pass_no_tested_fit": 179,
+    "no_tested_fit": 685,
+    "orthogonal_fit": 822,
+    "rotation_only_fit": 5
+  },
+  "fixtures": 1512,
+  "witness": {
+    "cos_sin": [
+      "119/169",
+      "120/169"
+    ],
+    "envelope": [
+      5,
+      5
+    ],
+    "quarter_margin_fit": false,
+    "rotated_bbox": [
+      "834/169",
+      "839/169"
+    ],
+    "width_height": [
+      6,
+      1
+    ],
+    "zero_margin_fit": true
+  }
+}

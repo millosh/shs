@@ -1,0 +1,58 @@
+{
+  "compatible": 78,
+  "histogram": [
+    {
+      "count": 6,
+      "observed_labels": 1,
+      "retained_states": 1
+    },
+    {
+      "count": 36,
+      "observed_labels": 1,
+      "retained_states": 2
+    },
+    {
+      "count": 12,
+      "observed_labels": 1,
+      "retained_states": 3
+    },
+    {
+      "count": 12,
+      "observed_labels": 2,
+      "retained_states": 2
+    },
+    {
+      "count": 12,
+      "observed_labels": 2,
+      "retained_states": 3
+    }
+  ],
+  "nonconstant_witness": {
+    "irreversible": {
+      "observation": [
+        0,
+        0,
+        1
+      ],
+      "transformation": [
+        0,
+        0,
+        2
+      ]
+    },
+    "reversible": {
+      "observation": [
+        0,
+        0,
+        1
+      ],
+      "transformation": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "observations": 8,
+  "transformation_space": 27
+}

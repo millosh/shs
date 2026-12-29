@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "reversed": 132,
+    "same_order": 6348,
+    "strict_3d_pairs": 6720,
+    "tied_after": 240
+  },
+  "exponent_vectors": 125,
+  "witness": {
+    "d3_squared": [
+      "0",
+      "2/3"
+    ],
+    "d4_squared": [
+      "3",
+      "11/4"
+    ],
+    "exponents_farther": [
+      -2,
+      -2,
+      -1
+    ],
+    "exponents_nearer": [
+      -2,
+      -2,
+      -2
+    ]
+  }
+}

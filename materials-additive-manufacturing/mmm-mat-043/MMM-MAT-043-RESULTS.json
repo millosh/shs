@@ -1,0 +1,23 @@
+{
+  "total_masks": 8008,
+  "connected_masks": 496,
+  "histogram": {
+    "1,1": 12,
+    "2,2": 120,
+    "2,3": 8,
+    "3,3": 356
+  },
+  "gap_masks": 8,
+  "witness": {
+    "cells": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "cover": 2,
+    "partition": 3
+  }
+}

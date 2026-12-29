@@ -1,0 +1,169 @@
+{
+  "n_connected": 496,
+  "classes": 10,
+  "ambiguous_classes": 8,
+  "max_x_moment_gap_scaled": 25,
+  "witness": {
+    "summary": [
+      14,
+      4,
+      3
+    ],
+    "low": [
+      [
+        32,
+        12
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    ],
+    "high": [
+      [
+        57,
+        12
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    ]
+  },
+  "class_table": [
+    {
+      "summary": [
+        10,
+        2,
+        3
+      ],
+      "count": 6,
+      "distinct_moments": 1
+    },
+    {
+      "summary": [
+        10,
+        3,
+        2
+      ],
+      "count": 6,
+      "distinct_moments": 1
+    },
+    {
+      "summary": [
+        12,
+        2,
+        4
+      ],
+      "count": 24,
+      "distinct_moments": 3
+    },
+    {
+      "summary": [
+        12,
+        3,
+        3
+      ],
+      "count": 96,
+      "distinct_moments": 6
+    },
+    {
+      "summary": [
+        12,
+        4,
+        2
+      ],
+      "count": 24,
+      "distinct_moments": 3
+    },
+    {
+      "summary": [
+        14,
+        2,
+        4
+      ],
+      "count": 30,
+      "distinct_moments": 3
+    },
+    {
+      "summary": [
+        14,
+        3,
+        3
+      ],
+      "count": 80,
+      "distinct_moments": 6
+    },
+    {
+      "summary": [
+        14,
+        3,
+        4
+      ],
+      "count": 100,
+      "distinct_moments": 15
+    },
+    {
+      "summary": [
+        14,
+        4,
+        2
+      ],
+      "count": 30,
+      "distinct_moments": 3
+    },
+    {
+      "summary": [
+        14,
+        4,
+        3
+      ],
+      "count": 100,
+      "distinct_moments": 15
+    }
+  ]
+}

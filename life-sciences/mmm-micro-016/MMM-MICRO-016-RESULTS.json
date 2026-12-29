@@ -1,0 +1,338 @@
+{
+  "total_profiles": 84,
+  "summary_classes": 45,
+  "ambiguous": 24,
+  "denominator": 160000,
+  "max_gap_numerator": 30960,
+  "max_gap": "387/2000",
+  "witness": {
+    "sum_squares": 160,
+    "low_profile": [
+      1,
+      1,
+      1,
+      6,
+      11
+    ],
+    "high_profile": [
+      2,
+      2,
+      2,
+      2,
+      12
+    ],
+    "low_expected": "2253/2000",
+    "high_expected": "33/25"
+  },
+  "classes": [
+    {
+      "sum_squares": 80,
+      "expected_numerators": [
+        327680
+      ]
+    },
+    {
+      "sum_squares": 82,
+      "expected_numerators": [
+        323064
+      ]
+    },
+    {
+      "sum_squares": 84,
+      "expected_numerators": [
+        318448
+      ]
+    },
+    {
+      "sum_squares": 86,
+      "expected_numerators": [
+        312728,
+        314840
+      ]
+    },
+    {
+      "sum_squares": 88,
+      "expected_numerators": [
+        308112,
+        309120,
+        310224
+      ]
+    },
+    {
+      "sum_squares": 90,
+      "expected_numerators": [
+        304504
+      ]
+    },
+    {
+      "sum_squares": 92,
+      "expected_numerators": [
+        295472,
+        303920
+      ]
+    },
+    {
+      "sum_squares": 94,
+      "expected_numerators": [
+        291864,
+        294168,
+        296280,
+        298200
+      ]
+    },
+    {
+      "sum_squares": 96,
+      "expected_numerators": [
+        287248,
+        290560,
+        293584
+      ]
+    },
+    {
+      "sum_squares": 98,
+      "expected_numerators": [
+        283640,
+        285560,
+        287864
+      ]
+    },
+    {
+      "sum_squares": 100,
+      "expected_numerators": [
+        280944,
+        291120
+      ]
+    },
+    {
+      "sum_squares": 102,
+      "expected_numerators": [
+        273304,
+        279640,
+        285400
+      ]
+    },
+    {
+      "sum_squares": 104,
+      "expected_numerators": [
+        270608,
+        272720,
+        279680
+      ]
+    },
+    {
+      "sum_squares": 106,
+      "expected_numerators": [
+        267000,
+        272760,
+        275064
+      ]
+    },
+    {
+      "sum_squares": 108,
+      "expected_numerators": [
+        268144
+      ]
+    },
+    {
+      "sum_squares": 110,
+      "expected_numerators": [
+        252440,
+        262424,
+        263000
+      ]
+    },
+    {
+      "sum_squares": 112,
+      "expected_numerators": [
+        249744,
+        256080,
+        261120,
+        271440
+      ]
+    },
+    {
+      "sum_squares": 114,
+      "expected_numerators": [
+        254200,
+        265720
+      ]
+    },
+    {
+      "sum_squares": 116,
+      "expected_numerators": [
+        243440,
+        245168,
+        258800
+      ]
+    },
+    {
+      "sum_squares": 118,
+      "expected_numerators": [
+        241560,
+        253080,
+        255384
+      ]
+    },
+    {
+      "sum_squares": 120,
+      "expected_numerators": [
+        248464
+      ]
+    },
+    {
+      "sum_squares": 122,
+      "expected_numerators": [
+        237560
+      ]
+    },
+    {
+      "sum_squares": 124,
+      "expected_numerators": [
+        230640,
+        235824
+      ]
+    },
+    {
+      "sum_squares": 126,
+      "expected_numerators": [
+        234520,
+        251224
+      ]
+    },
+    {
+      "sum_squares": 128,
+      "expected_numerators": [
+        227600,
+        244304,
+        245504
+      ]
+    },
+    {
+      "sum_squares": 130,
+      "expected_numerators": [
+        238584
+      ]
+    },
+    {
+      "sum_squares": 134,
+      "expected_numerators": [
+        212120,
+        225944,
+        228248
+      ]
+    },
+    {
+      "sum_squares": 136,
+      "expected_numerators": [
+        210960,
+        221328
+      ]
+    },
+    {
+      "sum_squares": 142,
+      "expected_numerators": [
+        207384,
+        231000
+      ]
+    },
+    {
+      "sum_squares": 144,
+      "expected_numerators": [
+        224080
+      ]
+    },
+    {
+      "sum_squares": 146,
+      "expected_numerators": [
+        218360
+      ]
+    },
+    {
+      "sum_squares": 148,
+      "expected_numerators": [
+        185520,
+        211440
+      ]
+    },
+    {
+      "sum_squares": 152,
+      "expected_numerators": [
+        183824,
+        201104
+      ]
+    },
+    {
+      "sum_squares": 160,
+      "expected_numerators": [
+        180240,
+        211200
+      ]
+    },
+    {
+      "sum_squares": 162,
+      "expected_numerators": [
+        204280
+      ]
+    },
+    {
+      "sum_squares": 164,
+      "expected_numerators": [
+        197360
+      ]
+    },
+    {
+      "sum_squares": 166,
+      "expected_numerators": [
+        191640
+      ]
+    },
+    {
+      "sum_squares": 172,
+      "expected_numerators": [
+        174384
+      ]
+    },
+    {
+      "sum_squares": 182,
+      "expected_numerators": [
+        185240
+      ]
+    },
+    {
+      "sum_squares": 184,
+      "expected_numerators": [
+        178320
+      ]
+    },
+    {
+      "sum_squares": 188,
+      "expected_numerators": [
+        165680
+      ]
+    },
+    {
+      "sum_squares": 206,
+      "expected_numerators": [
+        160280
+      ]
+    },
+    {
+      "sum_squares": 208,
+      "expected_numerators": [
+        153360
+      ]
+    },
+    {
+      "sum_squares": 232,
+      "expected_numerators": [
+        136464
+      ]
+    },
+    {
+      "sum_squares": 260,
+      "expected_numerators": [
+        113840
+      ]
+    }
+  ]
+}

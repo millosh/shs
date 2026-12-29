@@ -19,6 +19,25 @@
                 "temporal representation",
                 "group actions"
               ]
+            },
+            {
+              "id": "MMM-MAIN-069",
+              "title": "Sparse cadence can conceal distinct periodic time scales: an exact finite audit",
+              "path": "general-research/mmm-main-069/",
+              "secondary_topics": [
+                "sampling",
+                "periodicity",
+                "orbital cycles"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-078",
+              "title": "Degree sequence and triangle count do not identify spanning-tree multiplicity: an exhaustive six-vertex audit",
+              "path": "general-research/mmm-main-078/",
+              "secondary_topics": [
+                "spanning trees",
+                "graph invariants"
+              ]
             }
           ]
         },
@@ -52,6 +71,15 @@
                 "dependence",
                 "risk metrics"
               ]
+            },
+            {
+              "id": "MMM-MAIN-046",
+              "title": "Equal aggregate decision rates do not identify paired consistency: exact finite bounds",
+              "path": "general-research/mmm-main-046/",
+              "secondary_topics": [
+                "fairness",
+                "paired consistency"
+              ]
             }
           ]
         },
@@ -66,6 +94,56 @@
                 "robust decision-making",
                 "group testing",
                 "scenario analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Statistical inference and experimental design",
+          "articles": [
+            {
+              "id": "MMM-MAIN-058",
+              "title": "Equal target-event hazards do not identify cumulative incidence in a finite competing-risk model",
+              "path": "general-research/mmm-main-058/",
+              "secondary_topics": [
+                "competing risks",
+                "cumulative incidence"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-062",
+              "title": "Equal mean cluster size does not identify variance of an unweighted aggregate under a stipulated correlation model",
+              "path": "general-research/mmm-main-062/",
+              "secondary_topics": [
+                "intracluster correlation",
+                "variance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-064",
+              "title": "When pairwise summaries do not identify three-way overlap: an exact finite reporting audit",
+              "path": "general-research/mmm-main-064/",
+              "secondary_topics": [
+                "contingency tables",
+                "higher-order overlap"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-070",
+              "title": "Fixed treatment margins do not identify a blocked randomization reference distribution",
+              "path": "general-research/mmm-main-070/",
+              "secondary_topics": [
+                "blocked randomization",
+                "agricultural study design"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-080",
+              "title": "Exact finite coverage audit of a percentile-bootstrap interval on a Bernoulli grid",
+              "path": "general-research/mmm-main-080/",
+              "secondary_topics": [
+                "bootstrap",
+                "coverage"
               ]
             }
           ]
@@ -152,6 +230,24 @@
                 "distributed recovery",
                 "persistent state"
               ]
+            },
+            {
+              "id": "MMM-MAIN-053",
+              "title": "Connectivity, local choice and reachable evidence are separate: a finite post-hub federation stress fixture",
+              "path": "general-research/mmm-main-053/",
+              "secondary_topics": [
+                "federation",
+                "science fiction"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-073",
+              "title": "Shared gates and conditionally dependent routes: when marginal redundancy does not order abstract availability",
+              "path": "general-research/mmm-main-073/",
+              "secondary_topics": [
+                "redundancy",
+                "conditional dependence"
+              ]
             }
           ]
         },
@@ -212,6 +308,15 @@
                 "information architecture",
                 "graph theory"
               ]
+            },
+            {
+              "id": "MMM-MAIN-059",
+              "title": "Legible state reporting: a finite losslessness test for aggregate and keyed representations",
+              "path": "general-research/mmm-main-059/",
+              "secondary_topics": [
+                "reporting",
+                "lossless state"
+              ]
             }
           ]
         },
@@ -227,6 +332,25 @@
                 "ontology engineering",
                 "classification theory"
               ]
+            },
+            {
+              "id": "MMM-MAIN-061",
+              "title": "Local type checks do not guarantee an explicitly binary coupling contract",
+              "path": "general-research/mmm-main-061/",
+              "secondary_topics": [
+                "type systems",
+                "incidence contracts"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-067",
+              "title": "A boundary exchange diagram can overstate port-to-port reachability",
+              "path": "general-research/mmm-main-067/",
+              "secondary_topics": [
+                "quotient graphs",
+                "reachability",
+                "compartments"
+              ]
             }
           ]
         },
@@ -240,6 +364,38 @@
               "secondary_topics": [
                 "formal verification",
                 "workload classification"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-051",
+              "title": "Pooled coverage and answered accuracy do not identify unsupported-answer behaviour on unresolved tasks",
+              "path": "general-research/mmm-main-051/",
+              "secondary_topics": [
+                "abstention",
+                "selective classification"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-068",
+              "title": "Fixed prevalence and AUROC do not identify average precision in finite ranked results",
+              "path": "general-research/mmm-main-068/",
+              "secondary_topics": [
+                "rank metrics",
+                "precision and recall"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Authorization, access and provenance",
+          "articles": [
+            {
+              "id": "MMM-MAIN-049",
+              "title": "Observation memory does not confer authority: an inert finite observer–permit model",
+              "path": "general-research/mmm-main-049/",
+              "secondary_topics": [
+                "observer state",
+                "permissions"
               ]
             }
           ]
@@ -260,6 +416,24 @@
               "secondary_topics": [
                 "distributed monitoring",
                 "finite-state models"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-075",
+              "title": "Zero net disturbance does not identify transient deviation in a stable first-order response",
+              "path": "general-research/mmm-main-075/",
+              "secondary_topics": [
+                "transient response",
+                "disturbance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-079",
+              "title": "Single-loss agreement does not identify double-loss output in monotone four-input truth tables",
+              "path": "general-research/mmm-main-079/",
+              "secondary_topics": [
+                "reliability",
+                "monotone truth tables"
               ]
             }
           ]
@@ -423,6 +597,24 @@
                 "optimization",
                 "reliability theory"
               ]
+            },
+            {
+              "id": "MMM-MAIN-044",
+              "title": "A cumulative resource budget cannot determine feasibility under capped replenishment",
+              "path": "general-research/mmm-main-044/",
+              "secondary_topics": [
+                "resource constraints",
+                "renewal"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-083",
+              "title": "Local alternative partners do not certify a feasible simultaneous reassignment",
+              "path": "general-research/mmm-main-083/",
+              "secondary_topics": [
+                "bipartite matching",
+                "mutualistic networks"
+              ]
             }
           ]
         }
@@ -453,6 +645,16 @@
                 "traditional ecological knowledge",
                 "provenance"
               ]
+            },
+            {
+              "id": "MMM-MAIN-077",
+              "title": "Spatial exchange and local relabeling need not commute: an abstract evidence-history audit",
+              "path": "general-research/mmm-main-077/",
+              "secondary_topics": [
+                "population history",
+                "language",
+                "noncommuting operations"
+              ]
             }
           ]
         },
@@ -476,6 +678,15 @@
                 "multiobjective optimization",
                 "cultural selection"
               ]
+            },
+            {
+              "id": "MMM-MAIN-043",
+              "title": "A reference-relative profile statistic may change while a focal value remains fixed",
+              "path": "general-research/mmm-main-043/",
+              "secondary_topics": [
+                "profilicity",
+                "relative rank"
+              ]
             }
           ]
         },
@@ -489,6 +700,29 @@
               "secondary_topics": [
                 "social choice theory",
                 "institutional design"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-047",
+              "title": "Mandate coverage does not establish separation-of-duties feasibility",
+              "path": "general-research/mmm-main-047/",
+              "secondary_topics": [
+                "separation of duties",
+                "assignment"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Psychology and cognitive science",
+          "articles": [
+            {
+              "id": "MMM-MAIN-066",
+              "title": "Complete timing marginals and outcome-specific means need not determine early conditional accuracy",
+              "path": "general-research/mmm-main-066/",
+              "secondary_topics": [
+                "response time",
+                "conditional accuracy"
               ]
             }
           ]
@@ -509,6 +743,24 @@
               "secondary_topics": [
                 "mathematical logic",
                 "evidence representation"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-065",
+              "title": "Global mixed evidence need not imply local contradiction: a finite scoped audit",
+              "path": "general-research/mmm-main-065/",
+              "secondary_topics": [
+                "scope",
+                "logical evidence"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-089",
+              "title": "Preserving atomic uncertainty need not preserve compound meanings in a qualified statement",
+              "path": "general-research/mmm-main-089/",
+              "secondary_topics": [
+                "uncertainty",
+                "compound meaning"
               ]
             }
           ]
@@ -535,6 +787,15 @@
                 "physics",
                 "measurement"
               ]
+            },
+            {
+              "id": "MMM-MAIN-085",
+              "title": "Observation-preserving transformations need not preserve the distinctions being observed",
+              "path": "general-research/mmm-main-085/",
+              "secondary_topics": [
+                "comparative philosophy",
+                "information loss"
+              ]
             }
           ]
         },
@@ -548,6 +809,38 @@
               "secondary_topics": [
                 "aesthetics",
                 "multicriteria decision analysis"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-057",
+              "title": "Comparative ensemble metadata without erasing source scope: two UNESCO heritage descriptions",
+              "path": "general-research/mmm-main-057/",
+              "secondary_topics": [
+                "UNESCO",
+                "ensemble metadata"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Literary theory and comparative interpretation",
+          "articles": [
+            {
+              "id": "MMM-MAIN-045",
+              "title": "Query-specific evidence certificates in a constructed five-lens reading audit",
+              "path": "general-research/mmm-main-045/",
+              "secondary_topics": [
+                "evidence certificates",
+                "interpretive lenses"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-055",
+              "title": "Witness-level role-lens uncertainty in comparative oral-ballad scholarship",
+              "path": "general-research/mmm-main-055/",
+              "secondary_topics": [
+                "oral literature",
+                "ballad scholarship"
               ]
             }
           ]
@@ -610,6 +903,24 @@
                 "rights provenance",
                 "formal logic"
               ]
+            },
+            {
+              "id": "MMM-MAIN-040",
+              "title": "Evidence of procedural events is not evidence of their required ordering",
+              "path": "general-research/mmm-main-040/",
+              "secondary_topics": [
+                "procedure",
+                "temporal evidence"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-042",
+              "title": "Directed recognition evidence does not automatically establish transitive recognition",
+              "path": "general-research/mmm-main-042/",
+              "secondary_topics": [
+                "directed graphs",
+                "recognition"
+              ]
             }
           ]
         }
@@ -650,6 +961,42 @@
                 "statistics",
                 "annotation reliability"
               ]
+            },
+            {
+              "id": "MMM-MAIN-041",
+              "title": "A missing subjective report is not an observed negative response",
+              "path": "general-research/mmm-main-041/",
+              "secondary_topics": [
+                "subjective experience",
+                "missing data"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-074",
+              "title": "Position balance alone does not certify first-order predecessor balance: a four-label exact sensory-methods audit",
+              "path": "general-research/mmm-main-074/",
+              "secondary_topics": [
+                "sensory methods",
+                "Latin squares"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-076",
+              "title": "Temporal coupling tightens a bracketed measurement-drift contrast: an exact finite audit",
+              "path": "general-research/mmm-main-076/",
+              "secondary_topics": [
+                "measurement drift",
+                "temporal coupling"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-081",
+              "title": "Observed consequences and unobserved alternatives: an exact finite counterfactual score audit",
+              "path": "general-research/mmm-main-081/",
+              "secondary_topics": [
+                "counterfactuals",
+                "regret"
+              ]
             }
           ]
         },
@@ -673,6 +1020,15 @@
               "secondary_topics": [
                 "research provenance",
                 "communication protocols"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-063",
+              "title": "Flag counts and final discrepancies do not identify an abstract correction history",
+              "path": "general-research/mmm-main-063/",
+              "secondary_topics": [
+                "correction history",
+                "provenance"
               ]
             }
           ]
@@ -733,6 +1089,123 @@
               "title": "Baseline-selected synthetic molecular-marker change without latent change",
               "path": "life-sciences/mmm-bio-011/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-012",
+              "title": "A common observation horizon identifies restricted mean latency without identifying full mean latency",
+              "path": "life-sciences/mmm-bio-012/",
+              "secondary_topics": [
+                "restricted mean latency",
+                "censoring"
+              ]
+            },
+            {
+              "id": "MMM-BIO-013",
+              "title": "Exact phase-selection ambiguity in a synthetic rhythmic molecular-marker model",
+              "path": "life-sciences/mmm-bio-013/",
+              "secondary_topics": [
+                "rhythmic markers",
+                "phase"
+              ]
+            },
+            {
+              "id": "MMM-BIO-014",
+              "title": "Identical marginal null-flag probabilities do not determine family-wise risk in a synthetic molecular-marker panel",
+              "path": "life-sciences/mmm-bio-014/",
+              "secondary_topics": [
+                "multiple testing",
+                "family-wise error"
+              ]
+            },
+            {
+              "id": "MMM-BIO-015",
+              "title": "An unchanged reference and total normalization answer different questions: an exact compositional fixture",
+              "path": "life-sciences/mmm-bio-015/",
+              "secondary_topics": [
+                "normalization",
+                "reference marker"
+              ]
+            },
+            {
+              "id": "MMM-BIO-017",
+              "title": "Unlinked longitudinal marginals fail to identify within-unit squared changes",
+              "path": "life-sciences/mmm-bio-017/",
+              "secondary_topics": [
+                "longitudinal linkage",
+                "change"
+              ]
+            },
+            {
+              "id": "MMM-BIO-018",
+              "title": "Paired unit ratios and pooled totals can disagree in direction",
+              "path": "life-sciences/mmm-bio-018/",
+              "secondary_topics": [
+                "paired ratios",
+                "aggregation"
+              ]
+            },
+            {
+              "id": "MMM-BIO-019",
+              "title": "Equal standard error need not determine Welch degrees of freedom",
+              "path": "life-sciences/mmm-bio-019/",
+              "secondary_topics": [
+                "Welch inference",
+                "degrees of freedom"
+              ]
+            },
+            {
+              "id": "MMM-BIO-020",
+              "title": "Family membership matters: finite Benjamini–Hochberg reporting audit for anonymous molecular hypotheses",
+              "path": "life-sciences/mmm-bio-020/",
+              "secondary_topics": [
+                "multiple testing",
+                "Benjamini–Hochberg"
+              ]
+            },
+            {
+              "id": "MMM-BIO-021",
+              "title": "Common low-value censoring can leave anonymous molecular rank concordance unidentified",
+              "path": "life-sciences/mmm-bio-021/",
+              "secondary_topics": [
+                "censoring",
+                "rank concordance"
+              ]
+            },
+            {
+              "id": "MMM-BIO-023",
+              "title": "Equal mean section area does not identify count-weighted mean sphere volume",
+              "path": "life-sciences/mmm-bio-023/",
+              "secondary_topics": [
+                "stereology",
+                "sphere volume"
+              ]
+            },
+            {
+              "id": "MMM-BIO-024",
+              "title": "Constraint-sensitive age attribution in a finite synthetic age–period–cohort marker model",
+              "path": "life-sciences/mmm-bio-024/",
+              "secondary_topics": [
+                "age–period–cohort",
+                "identifiability"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-056",
+              "title": "Equal ideal section count and area need not identify particle number: a finite stereological counterexample",
+              "path": "general-research/mmm-main-056/",
+              "secondary_topics": [
+                "stereology",
+                "particle counts"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-060",
+              "title": "Equal integrated ordinal assay summaries can conceal distinct grid-crossing positions",
+              "path": "general-research/mmm-main-060/",
+              "secondary_topics": [
+                "ordinal assays",
+                "crossings"
+              ]
             }
           ]
         },
@@ -756,6 +1229,51 @@
               "title": "Nonlinear averaging in synthetic saturating-response measurements",
               "path": "life-sciences/mmm-bio-009/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-BIO-016",
+              "title": "Equal one-step retention does not identify two-step retention in a synthetic heterogeneous renewal model",
+              "path": "life-sciences/mmm-bio-016/",
+              "secondary_topics": [
+                "retention",
+                "renewal"
+              ]
+            },
+            {
+              "id": "MMM-BIO-022",
+              "title": "Two-step return probabilities do not identify stationary circulation in a finite stochastic-state model",
+              "path": "life-sciences/mmm-bio-022/",
+              "secondary_topics": [
+                "stationary circulation",
+                "stochastic states"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-052",
+              "title": "Two saturation observations need not determine a two-component prediction: an exact finite D38 fixture",
+              "path": "general-research/mmm-main-052/",
+              "secondary_topics": [
+                "saturation kinetics",
+                "identifiability"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-054",
+              "title": "Equal partition variance can mask unequal segregation-tail risk in a finite cell-division model",
+              "path": "general-research/mmm-main-054/",
+              "secondary_topics": [
+                "segregation",
+                "partition variance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-071",
+              "title": "Pooled positional labels conceal history-specific thresholds in a finite abstract system",
+              "path": "general-research/mmm-main-071/",
+              "secondary_topics": [
+                "developmental thresholds",
+                "positional labels"
+              ]
             }
           ]
         }
@@ -820,6 +1338,123 @@
               "title": "Exact finite-depth null dissimilarity under anonymous multinomial sampling",
               "path": "life-sciences/mmm-micro-008/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-MICRO-010",
+              "title": "Pooled compositional stability can conceal matched local turnover",
+              "path": "life-sciences/mmm-micro-010/",
+              "secondary_topics": [
+                "local turnover",
+                "composition"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-011",
+              "title": "Equal pair-match probability can conceal unequal three-draw clustering in finite anonymous communities",
+              "path": "life-sciences/mmm-micro-011/",
+              "secondary_topics": [
+                "sample clustering",
+                "pair matches"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-012",
+              "title": "Directional ambiguity under uncertain relative observation efficiency: an exact anonymous two-component microbiome-methods fixture",
+              "path": "life-sciences/mmm-micro-012/",
+              "secondary_topics": [
+                "observation efficiency",
+                "ratio uncertainty"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-013",
+              "title": "Equal pooled counts can conceal different expected local rarefied richness",
+              "path": "life-sciences/mmm-micro-013/",
+              "secondary_topics": [
+                "rarefied richness",
+                "pooling"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-014",
+              "title": "Exchangeability units change exact permutation tails: a finite microbiome-methodology illustration",
+              "path": "life-sciences/mmm-micro-014/",
+              "secondary_topics": [
+                "exchangeability",
+                "permutation tests"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-015",
+              "title": "Identical richness and occurrence margins may conceal different descriptive co-presence graph topology",
+              "path": "life-sciences/mmm-micro-015/",
+              "secondary_topics": [
+                "co-presence",
+                "network topology"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-016",
+              "title": "Fixed richness and pair-match concentration do not identify expected singleton counts",
+              "path": "life-sciences/mmm-micro-016/",
+              "secondary_topics": [
+                "concentration",
+                "singletons"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-017",
+              "title": "Raw-count pseudocount choice can reverse anonymous two-category log-ratio ordering",
+              "path": "life-sciences/mmm-micro-017/",
+              "secondary_topics": [
+                "pseudocounts",
+                "log ratios"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-018",
+              "title": "Subcomposition dominance does not preserve distance rankings: an exact anonymous microbiome-methods illustration",
+              "path": "microbiology/mmm-micro-018/",
+              "secondary_topics": [
+                "subcomposition",
+                "distance rankings"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-019",
+              "title": "Equal leaf-level composition distance can conceal different internal tree-branch displacement",
+              "path": "microbiology/mmm-micro-019/",
+              "secondary_topics": [
+                "phylogenetic distance",
+                "branch displacement"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-020",
+              "title": "Equal raw Bray–Curtis dissimilarity and richness can conceal abundance-total differences",
+              "path": "microbiology/mmm-micro-020/",
+              "secondary_topics": [
+                "Bray–Curtis",
+                "abundance totals"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-021",
+              "title": "Equal expected rarefied richness does not guarantee equal subsampling uncertainty",
+              "path": "microbiology/mmm-micro-021/",
+              "secondary_topics": [
+                "rarefaction",
+                "sampling uncertainty"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-022",
+              "title": "Exact finite rarefaction curves identify anonymous abundance spectra, but short prefixes need not",
+              "path": "life-sciences/mmm-micro-022/",
+              "secondary_topics": [
+                "rarefaction",
+                "binomial inversion"
+              ]
             }
           ]
         },
@@ -872,6 +1507,69 @@
               "title": "Fixed corner rounding imposes a scale-dependent nominal area penalty on miniature labels",
               "path": "materials-additive-manufacturing/mmm-mat-019/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-022",
+              "title": "Nominal connectedness can fail under a digital erosion allowance for miniature decorative motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-022/",
+              "secondary_topics": [
+                "erosion",
+                "connectivity"
+              ]
+            },
+            {
+              "id": "MMM-MAT-030",
+              "title": "Equal area and perimeter do not identify enclosed voids in miniature digital motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-030/",
+              "secondary_topics": [
+                "enclosed voids",
+                "digital topology"
+              ]
+            },
+            {
+              "id": "MMM-MAT-033",
+              "title": "Equal digital area, perimeter and bounding spans can conceal balanced connected decomposition",
+              "path": "materials-additive-manufacturing/mmm-mat-033/",
+              "secondary_topics": [
+                "balanced decomposition",
+                "connectivity"
+              ]
+            },
+            {
+              "id": "MMM-MAT-038",
+              "title": "Four-cell occupancy and single-cell-loss orientation distinguishability in miniature decorative grids",
+              "path": "materials-additive-manufacturing/mmm-mat-038/",
+              "secondary_topics": [
+                "orientation identification",
+                "cell loss"
+              ]
+            },
+            {
+              "id": "MMM-MAT-041",
+              "title": "Equal bounding spans and perimeter do not identify the number of critical cells in a miniature planar mask",
+              "path": "materials-additive-manufacturing/mmm-mat-041/",
+              "secondary_topics": [
+                "articulation points",
+                "connectivity"
+              ]
+            },
+            {
+              "id": "MMM-MAT-042",
+              "title": "Corner-connected decorative masks can require additional material for edge connectivity",
+              "path": "materials-additive-manufacturing/mmm-mat-042/",
+              "secondary_topics": [
+                "edge connectivity",
+                "added material"
+              ]
+            },
+            {
+              "id": "MMM-MAT-045",
+              "title": "Equal nominal area, perimeter and spans do not identify a digital outer-margin budget for miniature decorative motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-045/",
+              "secondary_topics": [
+                "dilation",
+                "margin budget"
+              ]
             }
           ]
         },
@@ -901,6 +1599,69 @@
               "title": "A single dimensional reference can conceal scale and offset error in miniature features",
               "path": "materials-additive-manufacturing/mmm-mat-017/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-020",
+              "title": "Common versus independent center errors change the geometric separation budget of miniature decorative cutouts",
+              "path": "materials-additive-manufacturing/mmm-mat-020/",
+              "secondary_topics": [
+                "error propagation",
+                "clearance"
+              ]
+            },
+            {
+              "id": "MMM-MAT-021",
+              "title": "Fixed translational and angular alignment errors have different miniaturization scaling",
+              "path": "materials-additive-manufacturing/mmm-mat-021/",
+              "secondary_topics": [
+                "rotation",
+                "alignment"
+              ]
+            },
+            {
+              "id": "MMM-MAT-023",
+              "title": "In-plane rotation and clearance change a dimensioned envelope-fit screen for miniature decorative rectangles",
+              "path": "materials-additive-manufacturing/mmm-mat-023/",
+              "secondary_topics": [
+                "envelope fit",
+                "rotation"
+              ]
+            },
+            {
+              "id": "MMM-MAT-025",
+              "title": "Local adjacency does not determine straight-path access to a central decorative tile: an exact abstract grid fixture",
+              "path": "materials-additive-manufacturing/mmm-mat-025/",
+              "secondary_topics": [
+                "straight path access",
+                "disassembly"
+              ]
+            },
+            {
+              "id": "MMM-MAT-027",
+              "title": "Two diagonal measurements are insufficient to identify an ideal planar calibration metric",
+              "path": "materials-additive-manufacturing/mmm-mat-027/",
+              "secondary_topics": [
+                "calibration",
+                "identifiability"
+              ]
+            },
+            {
+              "id": "MMM-MAT-029",
+              "title": "Coordinate-phase effects on ideal digital clearance in miniature benign geometry",
+              "path": "materials-additive-manufacturing/mmm-mat-029/",
+              "secondary_topics": [
+                "phase",
+                "grid clearance"
+              ]
+            },
+            {
+              "id": "MMM-MAT-036",
+              "title": "Intermediate grid rounding changes nominal miniature interval geometry",
+              "path": "materials-additive-manufacturing/mmm-mat-036/",
+              "secondary_topics": [
+                "rounding",
+                "intervals"
+              ]
             }
           ]
         },
@@ -942,6 +1703,60 @@
               "title": "Refining an orthogonal digital grid need not improve an edge-count length estimate",
               "path": "materials-additive-manufacturing/mmm-mat-018/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-024",
+              "title": "Orientation-sensitive vertical-adjacency proxy for connected miniature decorative pixel motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-024/",
+              "secondary_topics": [
+                "orientation",
+                "vertical adjacency"
+              ]
+            },
+            {
+              "id": "MMM-MAT-028",
+              "title": "Area and perimeter do not determine minimum orthogonal raster-run fragmentation in a digital miniature motif",
+              "path": "materials-additive-manufacturing/mmm-mat-028/",
+              "secondary_topics": [
+                "raster runs",
+                "fragmentation"
+              ]
+            },
+            {
+              "id": "MMM-MAT-031",
+              "title": "Three ideal orthographic silhouette masks need not identify voxel volume of a connected miniature motif",
+              "path": "materials-additive-manufacturing/mmm-mat-031/",
+              "secondary_topics": [
+                "silhouettes",
+                "voxel volume"
+              ]
+            },
+            {
+              "id": "MMM-MAT-034",
+              "title": "Total vertical adjacency and exact projected footprint can conceal an empty layer interface",
+              "path": "materials-additive-manufacturing/mmm-mat-034/",
+              "secondary_topics": [
+                "layer interfaces",
+                "adjacency"
+              ]
+            },
+            {
+              "id": "MMM-MAT-039",
+              "title": "Identical corner geometry can yield different nominal volumes under alternative triangulations",
+              "path": "materials-additive-manufacturing/mmm-mat-039/",
+              "secondary_topics": [
+                "triangulation",
+                "volume"
+              ]
+            },
+            {
+              "id": "MMM-MAT-040",
+              "title": "Closed edge counts and connectedness do not certify vertex-manifoldness in ideal triangle meshes",
+              "path": "materials-additive-manufacturing/mmm-mat-040/",
+              "secondary_topics": [
+                "vertex links",
+                "manifoldness"
+              ]
             }
           ]
         },
@@ -953,6 +1768,15 @@
               "title": "Thickness uncertainty and ideal elastic compliance in miniaturized decorative material strips",
               "path": "materials-additive-manufacturing/mmm-mat-008/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-035",
+              "title": "Equal digital area, perimeter and bounding spans can conceal planar second moments",
+              "path": "materials-additive-manufacturing/mmm-mat-035/",
+              "secondary_topics": [
+                "second moments",
+                "planar geometry"
+              ]
             }
           ]
         },
@@ -976,6 +1800,205 @@
               "title": "Modeling fixed material overhead and batch loss in miniature benign print jobs",
               "path": "materials-additive-manufacturing/mmm-mat-010/",
               "secondary_topics": []
+            },
+            {
+              "id": "MMM-MAT-026",
+              "title": "Local layer travel minimization can miss a global endpoint tie-break: a finite miniature decorative-grid fixture",
+              "path": "materials-additive-manufacturing/mmm-mat-026/",
+              "secondary_topics": [
+                "toolpath proxy",
+                "global optimization"
+              ]
+            },
+            {
+              "id": "MMM-MAT-032",
+              "title": "Equal partial-layer counts can hide unequal nominal material waste",
+              "path": "materials-additive-manufacturing/mmm-mat-032/",
+              "secondary_topics": [
+                "interrupted builds",
+                "material waste"
+              ]
+            },
+            {
+              "id": "MMM-MAT-037",
+              "title": "Module orientation and nominal replacement area in miniature decorative tile layouts",
+              "path": "materials-additive-manufacturing/mmm-mat-037/",
+              "secondary_topics": [
+                "modularity",
+                "replacement area"
+              ]
+            },
+            {
+              "id": "MMM-MAT-043",
+              "title": "An overlapping rectangle cover can underestimate the number of nonoverlapping modules in miniature decorative masks",
+              "path": "materials-additive-manufacturing/mmm-mat-043/",
+              "secondary_topics": [
+                "rectangular decomposition",
+                "modules"
+              ]
+            },
+            {
+              "id": "MMM-MAT-044",
+              "title": "The trade-off between part count and distinct module sizes in miniature decorative masks",
+              "path": "materials-additive-manufacturing/mmm-mat-044/",
+              "secondary_topics": [
+                "part count",
+                "module sizes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chemistry",
+      "title": "Chemistry",
+      "subsections": [
+        {
+          "title": "Stoichiometry and reaction-network models",
+          "articles": [
+            {
+              "id": "MMM-MAIN-048",
+              "title": "Net composition change does not identify gross transformation extent: an exact finite stoichiometric example",
+              "path": "general-research/mmm-main-048/",
+              "secondary_topics": [
+                "identifiability",
+                "conservation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "physics-and-astronomy",
+      "title": "Physics and astronomy",
+      "subsections": [
+        {
+          "title": "Statistical mechanics and thermodynamics",
+          "articles": [
+            {
+              "id": "MMM-MAIN-050",
+              "title": "Minimum energy and canonical macrostate weight can rank differently: an exact finite threshold fixture",
+              "path": "general-research/mmm-main-050/",
+              "secondary_topics": [
+                "canonical ensemble",
+                "energy"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-082",
+              "title": "Equal steady thermal resistance and total capacitance do not identify transient outlet delay",
+              "path": "general-research/mmm-main-082/",
+              "secondary_topics": [
+                "heat transfer",
+                "thermal networks"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Astronomical inference",
+          "articles": [
+            {
+              "id": "MMM-MAIN-084",
+              "title": "Equal transit depth and total duration do not identify a straight-chord transit geometry",
+              "path": "general-research/mmm-main-084/",
+              "secondary_topics": [
+                "transit geometry",
+                "identifiability"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ecology-and-evolutionary-biology",
+      "title": "Ecology and evolutionary biology",
+      "subsections": [
+        {
+          "title": "Ecological sampling and resource assessment",
+          "articles": [
+            {
+              "id": "MMM-MAIN-072",
+              "title": "Unequal inclusion weights: exact bias–variance tradeoffs in a four-unit fisheries survey fixture",
+              "path": "general-research/mmm-main-072/",
+              "secondary_topics": [
+                "fisheries",
+                "survey estimation"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Behavior, population dynamics and persistence",
+          "articles": [
+            {
+              "id": "MMM-MAIN-087",
+              "title": "Population prevalence trajectories do not identify individual turnover: a Tinbergen-inspired distinction of evidence questions",
+              "path": "general-research/mmm-main-087/",
+              "secondary_topics": [
+                "ethology",
+                "turnover"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-091",
+              "title": "Identical local return dynamics do not identify the basin of persistence: finite-map certificates",
+              "path": "general-research/mmm-main-091/",
+              "secondary_topics": [
+                "resilience",
+                "basin of attraction"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Conservation planning",
+          "articles": [
+            {
+              "id": "MMM-MAIN-090",
+              "title": "Equal local and regional representation margins do not identify minimum reserve count: an exact six-feature fixture",
+              "path": "general-research/mmm-main-090/",
+              "secondary_topics": [
+                "complementarity",
+                "edge covers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "earth-and-environmental-sciences",
+      "title": "Earth and environmental sciences",
+      "subsections": [
+        {
+          "title": "Geophysics and seismology",
+          "articles": [
+            {
+              "id": "MMM-MAIN-086",
+              "title": "Equal reflector depth and zero-offset travel time need not identify small-offset moveout curvature",
+              "path": "general-research/mmm-main-086/",
+              "secondary_topics": [
+                "travel time",
+                "moveout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Hydrology and water balance",
+          "articles": [
+            {
+              "id": "MMM-MAIN-088",
+              "title": "Equal rainfall multisets and terminal storage need not identify runoff in a capped water-balance model",
+              "path": "general-research/mmm-main-088/",
+              "secondary_topics": [
+                "runoff",
+                "storage"
+              ]
             }
           ]
         }

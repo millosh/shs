@@ -1,0 +1,53 @@
+{
+  "cos_angle_bound": "199/200",
+  "minimum_nominal_length_for_criterion_mm": "2",
+  "relative_criterion": "3/20",
+  "results": [
+    {
+      "combined_bound_mm": "9/10",
+      "illustrative_criterion_mm": "6/5",
+      "lever_mm": "8",
+      "passes_assumed_geometric_criterion": true,
+      "relative_bound": "9/80",
+      "rotation_displacement_mm": "4/5",
+      "translation_bound_mm": "1/10"
+    },
+    {
+      "combined_bound_mm": "1/2",
+      "illustrative_criterion_mm": "3/5",
+      "lever_mm": "4",
+      "passes_assumed_geometric_criterion": true,
+      "relative_bound": "1/8",
+      "rotation_displacement_mm": "2/5",
+      "translation_bound_mm": "1/10"
+    },
+    {
+      "combined_bound_mm": "3/10",
+      "illustrative_criterion_mm": "3/10",
+      "lever_mm": "2",
+      "passes_assumed_geometric_criterion": true,
+      "relative_bound": "3/20",
+      "rotation_displacement_mm": "1/5",
+      "translation_bound_mm": "1/10"
+    },
+    {
+      "combined_bound_mm": "1/5",
+      "illustrative_criterion_mm": "3/20",
+      "lever_mm": "1",
+      "passes_assumed_geometric_criterion": false,
+      "relative_bound": "1/5",
+      "rotation_displacement_mm": "1/10",
+      "translation_bound_mm": "1/10"
+    },
+    {
+      "combined_bound_mm": "3/20",
+      "illustrative_criterion_mm": "3/40",
+      "lever_mm": "1/2",
+      "passes_assumed_geometric_criterion": false,
+      "relative_bound": "3/10",
+      "rotation_displacement_mm": "1/20",
+      "translation_bound_mm": "1/10"
+    }
+  ],
+  "translation_bound_mm": "1/10"
+}

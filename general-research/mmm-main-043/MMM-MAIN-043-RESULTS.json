@@ -1,0 +1,34 @@
+{
+  "cohorts": 81,
+  "ordered_cohort_pairs": 6561,
+  "pairs_different_rank": 5454,
+  "pairs_opposite_sides_of_half": 1922,
+  "rank_histogram": {
+    "0": 1,
+    "1": 1,
+    "1/2": 19,
+    "1/4": 10,
+    "1/8": 4,
+    "3/4": 10,
+    "3/8": 16,
+    "5/8": 16,
+    "7/8": 4
+  },
+  "witness": {
+    "fixed_focal_value": 1,
+    "high_peer_cohort": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "low_peer_cohort": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rank_high_peers": "0",
+    "rank_low_peers": "1"
+  }
+}

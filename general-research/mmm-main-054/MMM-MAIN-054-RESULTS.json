@@ -1,0 +1,29 @@
+{
+  "profiles": 270,
+  "moment_cells": 178,
+  "tail_ambiguous_cells": 59,
+  "ambiguous_profiles": 145,
+  "max_gap": "3/8",
+  "witness_cell": [
+    10,
+    52
+  ],
+  "witness": [
+    [
+      [
+        1,
+        1,
+        1,
+        7
+      ],
+      "7/8"
+    ],
+    [
+      [
+        4,
+        6
+      ],
+      "1/2"
+    ]
+  ]
+}

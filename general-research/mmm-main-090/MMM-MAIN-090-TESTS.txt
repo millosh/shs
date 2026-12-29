@@ -1,0 +1,5 @@
+PASS: all eligible graphs checked against independent maximum-matching formula; class census and maximum gap verified.
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. Standalone assertion program completed successfully; no numbered test count was reported.
+PASS: all eligible graphs checked against independent maximum-matching formula; class census and maximum gap verified.

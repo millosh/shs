@@ -1,0 +1,29 @@
+{
+  "profiles": 70,
+  "area_cells": 17,
+  "ambiguous_area_cells": 12,
+  "maximum_index_gap": 2,
+  "witness_twice_area": 12,
+  "witness_early": [
+    3,
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      4
+    ]
+  ],
+  "witness_late": [
+    5,
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      4
+    ]
+  ]
+}

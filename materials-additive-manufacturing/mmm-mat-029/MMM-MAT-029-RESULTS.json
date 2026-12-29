@@ -1,0 +1,43 @@
+{
+  "cases": 1040,
+  "by_nominal_gap_quarter_grid": {
+    "1": {
+      "total": 208,
+      "independent_reversals": 12,
+      "shared_reversals": 0,
+      "independent_zero": 132
+    },
+    "2": {
+      "total": 208,
+      "independent_reversals": 3,
+      "shared_reversals": 0,
+      "independent_zero": 101
+    },
+    "3": {
+      "total": 208,
+      "independent_reversals": 0,
+      "shared_reversals": 0,
+      "independent_zero": 64
+    },
+    "4": {
+      "total": 208,
+      "independent_reversals": 0,
+      "shared_reversals": 0,
+      "independent_zero": 30
+    },
+    "5": {
+      "total": 208,
+      "independent_reversals": 0,
+      "shared_reversals": 0,
+      "independent_zero": 12
+    }
+  },
+  "first_reversal": {
+    "length_quarter_grid": 5,
+    "gap_quarter_grid": 1,
+    "phase_token": 3,
+    "phase_slot": 0,
+    "digital_token": 2,
+    "digital_slot": 1
+  }
+}

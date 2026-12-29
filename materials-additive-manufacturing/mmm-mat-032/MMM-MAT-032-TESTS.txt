@@ -1,0 +1,17 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Byte-identical replay passed
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. 3 numbered tests passed.
+test_profile_count (__main__.QC.test_profile_count) ... ok
+test_stage_oracle (__main__.QC.test_stage_oracle) ... ok
+test_statistics (__main__.QC.test_statistics) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK

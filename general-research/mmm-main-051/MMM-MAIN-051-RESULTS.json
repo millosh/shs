@@ -1,0 +1,184 @@
+{
+  "ambiguous_cells": 14,
+  "max_unsupported_spread": 2,
+  "pooled_count_cells": 25,
+  "profiles": 324,
+  "profiles_in_ambiguous_cells": 290,
+  "rows": [
+    {
+      "answered": 0,
+      "correct": 0,
+      "profiles": 1,
+      "unsupported_max": 0,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 1,
+      "correct": 0,
+      "profiles": 6,
+      "unsupported_max": 1,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 1,
+      "correct": 1,
+      "profiles": 4,
+      "unsupported_max": 0,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 2,
+      "correct": 0,
+      "profiles": 15,
+      "unsupported_max": 2,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 2,
+      "correct": 1,
+      "profiles": 20,
+      "unsupported_max": 1,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 2,
+      "correct": 2,
+      "profiles": 6,
+      "unsupported_max": 0,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 3,
+      "correct": 0,
+      "profiles": 20,
+      "unsupported_max": 2,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 3,
+      "correct": 1,
+      "profiles": 40,
+      "unsupported_max": 2,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 3,
+      "correct": 2,
+      "profiles": 24,
+      "unsupported_max": 1,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 3,
+      "correct": 3,
+      "profiles": 4,
+      "unsupported_max": 0,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 4,
+      "correct": 0,
+      "profiles": 15,
+      "unsupported_max": 2,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 4,
+      "correct": 1,
+      "profiles": 40,
+      "unsupported_max": 2,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 4,
+      "correct": 2,
+      "profiles": 36,
+      "unsupported_max": 2,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 4,
+      "correct": 3,
+      "profiles": 12,
+      "unsupported_max": 1,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 4,
+      "correct": 4,
+      "profiles": 1,
+      "unsupported_max": 0,
+      "unsupported_min": 0
+    },
+    {
+      "answered": 5,
+      "correct": 0,
+      "profiles": 6,
+      "unsupported_max": 2,
+      "unsupported_min": 1
+    },
+    {
+      "answered": 5,
+      "correct": 1,
+      "profiles": 20,
+      "unsupported_max": 2,
+      "unsupported_min": 1
+    },
+    {
+      "answered": 5,
+      "correct": 2,
+      "profiles": 24,
+      "unsupported_max": 2,
+      "unsupported_min": 1
+    },
+    {
+      "answered": 5,
+      "correct": 3,
+      "profiles": 12,
+      "unsupported_max": 2,
+      "unsupported_min": 1
+    },
+    {
+      "answered": 5,
+      "correct": 4,
+      "profiles": 2,
+      "unsupported_max": 1,
+      "unsupported_min": 1
+    },
+    {
+      "answered": 6,
+      "correct": 0,
+      "profiles": 1,
+      "unsupported_max": 2,
+      "unsupported_min": 2
+    },
+    {
+      "answered": 6,
+      "correct": 1,
+      "profiles": 4,
+      "unsupported_max": 2,
+      "unsupported_min": 2
+    },
+    {
+      "answered": 6,
+      "correct": 2,
+      "profiles": 6,
+      "unsupported_max": 2,
+      "unsupported_min": 2
+    },
+    {
+      "answered": 6,
+      "correct": 3,
+      "profiles": 4,
+      "unsupported_max": 2,
+      "unsupported_min": 2
+    },
+    {
+      "answered": 6,
+      "correct": 4,
+      "profiles": 1,
+      "unsupported_max": 2,
+      "unsupported_min": 2
+    }
+  ]
+}

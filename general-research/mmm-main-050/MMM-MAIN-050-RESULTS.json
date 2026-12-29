@@ -1,0 +1,39 @@
+{
+  "ordered_pairs": 1225,
+  "profiles": 35,
+  "rows": [
+    {
+      "equal_min": 371,
+      "equal_min_unequal_weight": 336,
+      "q": "1/2",
+      "reversal": 18,
+      "strict_min": 854,
+      "weight_tie_with_strict_min": 12,
+      "witness": {
+        "a": [
+          0,
+          2,
+          3
+        ],
+        "b": [
+          1,
+          1,
+          1
+        ],
+        "weights": [
+          "11/8",
+          "3/2"
+        ]
+      }
+    },
+    {
+      "equal_min": 371,
+      "equal_min_unequal_weight": 336,
+      "q": "1/3",
+      "reversal": 0,
+      "strict_min": 854,
+      "weight_tie_with_strict_min": 0,
+      "witness": null
+    }
+  ]
+}

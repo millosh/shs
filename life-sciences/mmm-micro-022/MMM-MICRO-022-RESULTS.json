@@ -1,0 +1,174 @@
+{
+  "N": 18,
+  "partitions": 385,
+  "prefix": [
+    {
+      "ambiguous": 15,
+      "classes": 18,
+      "depth": 1,
+      "largest": 58
+    },
+    {
+      "ambiguous": 93,
+      "classes": 265,
+      "depth": 2,
+      "largest": 4
+    },
+    {
+      "ambiguous": 1,
+      "classes": 384,
+      "depth": 3,
+      "largest": 2
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 4,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 5,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 6,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 7,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 8,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 9,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 10,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 11,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 12,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 13,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 14,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 15,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 16,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 17,
+      "largest": 1
+    },
+    {
+      "ambiguous": 0,
+      "classes": 385,
+      "depth": 18,
+      "largest": 1
+    }
+  ],
+  "witness": [
+    {
+      "counts": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "expected": [
+        "0",
+        "1",
+        "262/153",
+        "907/408",
+        "3967/1530",
+        "2727/952",
+        "56951/18564",
+        "25645/7956",
+        "8611/2574",
+        "167443/48620",
+        "8572/2431",
+        "259/72",
+        "1307/357",
+        "31877/8568",
+        "3853/1020",
+        "23/6",
+        "35/9",
+        "71/18",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        2,
+        2,
+        7,
+        7
+      ],
+      "expected": [
+        "0",
+        "1",
+        "262/153",
+        "907/408",
+        "397/153",
+        "293/102",
+        "2047/663",
+        "25939/7956",
+        "2257/663",
+        "1559/442",
+        "803/221",
+        "3487/936",
+        "194/51",
+        "592/153",
+        "200/51",
+        "202/51",
+        "610/153",
+        "4",
+        "4"
+      ]
+    }
+  ]
+}

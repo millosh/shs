@@ -1,0 +1,23 @@
+{
+  "profiles": 1225,
+  "observation_tail_smaller": 613,
+  "equal": 183,
+  "observation_tail_larger": 429,
+  "maximum_absolute_gap": "73/161",
+  "witness_group_a": [
+    4,
+    4,
+    4
+  ],
+  "witness_group_b": [
+    0,
+    4,
+    4
+  ],
+  "site_tail": "1/2",
+  "observation_tail": "15/322",
+  "homogeneous_witness": [
+    "1/20",
+    "1/2704156"
+  ]
+}

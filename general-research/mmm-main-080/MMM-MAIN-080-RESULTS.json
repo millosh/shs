@@ -1,0 +1,470 @@
+{
+  "below_nominal": 49,
+  "intervals_count_scale": {
+    "12": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        12,
+        12
+      ]
+    ],
+    "4": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "8": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        8,
+        8
+      ]
+    ]
+  },
+  "minimum_by_n": {
+    "12": "901266739896747/2048000000000000",
+    "4": "14801/80000",
+    "8": "423412929/1280000000"
+  },
+  "nominal": "9/10",
+  "quantile_definition": "first cumulative mass >= q; inclusive endpoints",
+  "rows": [
+    {
+      "bootstrap_coverage": "14801/80000",
+      "equal_tail_membership_coverage": "157757/160000",
+      "n": 4,
+      "p": "1/20"
+    },
+    {
+      "bootstrap_coverage": "1701/5000",
+      "equal_tail_membership_coverage": "9963/10000",
+      "n": 4,
+      "p": "1/10"
+    },
+    {
+      "bootstrap_coverage": "37281/80000",
+      "equal_tail_membership_coverage": "158083/160000",
+      "n": 4,
+      "p": "3/20"
+    },
+    {
+      "bootstrap_coverage": "352/625",
+      "equal_tail_membership_coverage": "608/625",
+      "n": 4,
+      "p": "1/5"
+    },
+    {
+      "bootstrap_coverage": "87/128",
+      "equal_tail_membership_coverage": "255/256",
+      "n": 4,
+      "p": "1/4"
+    },
+    {
+      "bootstrap_coverage": "3759/5000",
+      "equal_tail_membership_coverage": "9919/10000",
+      "n": 4,
+      "p": "3/10"
+    },
+    {
+      "bootstrap_coverage": "64519/80000",
+      "equal_tail_membership_coverage": "157599/160000",
+      "n": 4,
+      "p": "7/20"
+    },
+    {
+      "bootstrap_coverage": "528/625",
+      "equal_tail_membership_coverage": "609/625",
+      "n": 4,
+      "p": "2/5"
+    },
+    {
+      "bootstrap_coverage": "69399/80000",
+      "equal_tail_membership_coverage": "153439/160000",
+      "n": 4,
+      "p": "9/20"
+    },
+    {
+      "bootstrap_coverage": "7/8",
+      "equal_tail_membership_coverage": "1",
+      "n": 4,
+      "p": "1/2"
+    },
+    {
+      "bootstrap_coverage": "69399/80000",
+      "equal_tail_membership_coverage": "153439/160000",
+      "n": 4,
+      "p": "11/20"
+    },
+    {
+      "bootstrap_coverage": "528/625",
+      "equal_tail_membership_coverage": "609/625",
+      "n": 4,
+      "p": "3/5"
+    },
+    {
+      "bootstrap_coverage": "64519/80000",
+      "equal_tail_membership_coverage": "157599/160000",
+      "n": 4,
+      "p": "13/20"
+    },
+    {
+      "bootstrap_coverage": "3759/5000",
+      "equal_tail_membership_coverage": "9919/10000",
+      "n": 4,
+      "p": "7/10"
+    },
+    {
+      "bootstrap_coverage": "87/128",
+      "equal_tail_membership_coverage": "255/256",
+      "n": 4,
+      "p": "3/4"
+    },
+    {
+      "bootstrap_coverage": "352/625",
+      "equal_tail_membership_coverage": "608/625",
+      "n": 4,
+      "p": "4/5"
+    },
+    {
+      "bootstrap_coverage": "37281/80000",
+      "equal_tail_membership_coverage": "158083/160000",
+      "n": 4,
+      "p": "17/20"
+    },
+    {
+      "bootstrap_coverage": "1701/5000",
+      "equal_tail_membership_coverage": "9963/10000",
+      "n": 4,
+      "p": "9/10"
+    },
+    {
+      "bootstrap_coverage": "14801/80000",
+      "equal_tail_membership_coverage": "157757/160000",
+      "n": 4,
+      "p": "19/20"
+    },
+    {
+      "bootstrap_coverage": "423412929/1280000000",
+      "equal_tail_membership_coverage": "25451821621/25600000000",
+      "n": 8,
+      "p": "1/20"
+    },
+    {
+      "bootstrap_coverage": "531441/1000000",
+      "equal_tail_membership_coverage": "96190821/100000000",
+      "n": 8,
+      "p": "1/10"
+    },
+    {
+      "bootstrap_coverage": "4519404831/6400000000",
+      "equal_tail_membership_coverage": "5010675353/5120000000",
+      "n": 8,
+      "p": "3/20"
+    },
+    {
+      "bootstrap_coverage": "303104/390625",
+      "equal_tail_membership_coverage": "77312/78125",
+      "n": 8,
+      "p": "1/5"
+    },
+    {
+      "bootstrap_coverage": "28593/32768",
+      "equal_tail_membership_coverage": "63747/65536",
+      "n": 8,
+      "p": "1/4"
+    },
+    {
+      "bootstrap_coverage": "44219217/50000000",
+      "equal_tail_membership_coverage": "98870779/100000000",
+      "n": 8,
+      "p": "3/10"
+    },
+    {
+      "bootstrap_coverage": "11034171057/12800000000",
+      "equal_tail_membership_coverage": "12068070469/12800000000",
+      "n": 8,
+      "p": "7/20"
+    },
+    {
+      "bootstrap_coverage": "329616/390625",
+      "equal_tail_membership_coverage": "364608/390625",
+      "n": 8,
+      "p": "2/5"
+    },
+    {
+      "bootstrap_coverage": "10859047353/12800000000",
+      "equal_tail_membership_coverage": "12460846563/12800000000",
+      "n": 8,
+      "p": "9/20"
+    },
+    {
+      "bootstrap_coverage": "119/128",
+      "equal_tail_membership_coverage": "119/128",
+      "n": 8,
+      "p": "1/2"
+    },
+    {
+      "bootstrap_coverage": "10859047353/12800000000",
+      "equal_tail_membership_coverage": "12460846563/12800000000",
+      "n": 8,
+      "p": "11/20"
+    },
+    {
+      "bootstrap_coverage": "329616/390625",
+      "equal_tail_membership_coverage": "364608/390625",
+      "n": 8,
+      "p": "3/5"
+    },
+    {
+      "bootstrap_coverage": "11034171057/12800000000",
+      "equal_tail_membership_coverage": "12068070469/12800000000",
+      "n": 8,
+      "p": "13/20"
+    },
+    {
+      "bootstrap_coverage": "44219217/50000000",
+      "equal_tail_membership_coverage": "98870779/100000000",
+      "n": 8,
+      "p": "7/10"
+    },
+    {
+      "bootstrap_coverage": "28593/32768",
+      "equal_tail_membership_coverage": "63747/65536",
+      "n": 8,
+      "p": "3/4"
+    },
+    {
+      "bootstrap_coverage": "303104/390625",
+      "equal_tail_membership_coverage": "77312/78125",
+      "n": 8,
+      "p": "4/5"
+    },
+    {
+      "bootstrap_coverage": "4519404831/6400000000",
+      "equal_tail_membership_coverage": "5010675353/5120000000",
+      "n": 8,
+      "p": "17/20"
+    },
+    {
+      "bootstrap_coverage": "531441/1000000",
+      "equal_tail_membership_coverage": "96190821/100000000",
+      "n": 8,
+      "p": "9/10"
+    },
+    {
+      "bootstrap_coverage": "423412929/1280000000",
+      "equal_tail_membership_coverage": "25451821621/25600000000",
+      "n": 8,
+      "p": "19/20"
+    },
+    {
+      "bootstrap_coverage": "901266739896747/2048000000000000",
+      "equal_tail_membership_coverage": "803169679771931/819200000000000",
+      "n": 12,
+      "p": "1/20"
+    },
+    {
+      "bootstrap_coverage": "713241120249/1000000000000",
+      "equal_tail_membership_coverage": "194872505967/200000000000",
+      "n": 12,
+      "p": "1/10"
+    },
+    {
+      "bootstrap_coverage": "3415393624930569/4096000000000000",
+      "equal_tail_membership_coverage": "399801586216033/409600000000000",
+      "n": 12,
+      "p": "3/20"
+    },
+    {
+      "bootstrap_coverage": "222625792/244140625",
+      "equal_tail_membership_coverage": "239403008/244140625",
+      "n": 12,
+      "p": "1/5"
+    },
+    {
+      "bootstrap_coverage": "16006653/16777216",
+      "equal_tail_membership_coverage": "16006653/16777216",
+      "n": 12,
+      "p": "1/4"
+    },
+    {
+      "bootstrap_coverage": "876374106993/1000000000000",
+      "equal_tail_membership_coverage": "947557869741/1000000000000",
+      "n": 12,
+      "p": "3/10"
+    },
+    {
+      "bootstrap_coverage": "674369507054243/819200000000000",
+      "equal_tail_membership_coverage": "3817681897910881/4096000000000000",
+      "n": 12,
+      "p": "7/20"
+    },
+    {
+      "bootstrap_coverage": "41955408/48828125",
+      "equal_tail_membership_coverage": "235630296/244140625",
+      "n": 12,
+      "p": "2/5"
+    },
+    {
+      "bootstrap_coverage": "377767178206011/409600000000000",
+      "equal_tail_membership_coverage": "377767178206011/409600000000000",
+      "n": 12,
+      "p": "9/20"
+    },
+    {
+      "bootstrap_coverage": "1969/2048",
+      "equal_tail_membership_coverage": "1969/2048",
+      "n": 12,
+      "p": "1/2"
+    },
+    {
+      "bootstrap_coverage": "377767178206011/409600000000000",
+      "equal_tail_membership_coverage": "377767178206011/409600000000000",
+      "n": 12,
+      "p": "11/20"
+    },
+    {
+      "bootstrap_coverage": "41955408/48828125",
+      "equal_tail_membership_coverage": "235630296/244140625",
+      "n": 12,
+      "p": "3/5"
+    },
+    {
+      "bootstrap_coverage": "674369507054243/819200000000000",
+      "equal_tail_membership_coverage": "3817681897910881/4096000000000000",
+      "n": 12,
+      "p": "13/20"
+    },
+    {
+      "bootstrap_coverage": "876374106993/1000000000000",
+      "equal_tail_membership_coverage": "947557869741/1000000000000",
+      "n": 12,
+      "p": "7/10"
+    },
+    {
+      "bootstrap_coverage": "16006653/16777216",
+      "equal_tail_membership_coverage": "16006653/16777216",
+      "n": 12,
+      "p": "3/4"
+    },
+    {
+      "bootstrap_coverage": "222625792/244140625",
+      "equal_tail_membership_coverage": "239403008/244140625",
+      "n": 12,
+      "p": "4/5"
+    },
+    {
+      "bootstrap_coverage": "3415393624930569/4096000000000000",
+      "equal_tail_membership_coverage": "399801586216033/409600000000000",
+      "n": 12,
+      "p": "17/20"
+    },
+    {
+      "bootstrap_coverage": "713241120249/1000000000000",
+      "equal_tail_membership_coverage": "194872505967/200000000000",
+      "n": 12,
+      "p": "9/10"
+    },
+    {
+      "bootstrap_coverage": "901266739896747/2048000000000000",
+      "equal_tail_membership_coverage": "803169679771931/819200000000000",
+      "n": 12,
+      "p": "19/20"
+    }
+  ]
+}

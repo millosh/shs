@@ -1,0 +1,38 @@
+{
+  "N": 8,
+  "histories": 3333,
+  "count_trajectories": 729,
+  "turnover_ambiguous": 539,
+  "witness_trajectory": [
+    4,
+    4,
+    4
+  ],
+  "witness_turnover_histogram": {
+    "0": 1,
+    "2": 2,
+    "4": 3,
+    "6": 4,
+    "8": 5,
+    "10": 4,
+    "12": 3,
+    "14": 2,
+    "16": 1
+  },
+  "examples": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      16
+    ]
+  ]
+}

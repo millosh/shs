@@ -1,0 +1,39 @@
+{
+  "total_masks": 12870,
+  "connected_masks": 1474,
+  "histogram": {
+    "1,1": 6,
+    "2,2": 8,
+    "2,4": 80,
+    "3,4": 380,
+    "3,8": 236,
+    "4,4": 350,
+    "4,8": 414
+  },
+  "penalty_masks": 1110,
+  "max_extra_parts": 5,
+  "witness": {
+    "cells": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "min_parts": 3,
+    "one_type_parts": 8,
+    "pareto": [
+      [
+        3,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ]
+  }
+}

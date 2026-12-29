@@ -1,0 +1,41 @@
+{
+  "inputs": 4096,
+  "groups": 160,
+  "runoff_ambiguous_groups": 63,
+  "max_runoff_gap": 3,
+  "witness": {
+    "rain_multiset": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      3
+    ],
+    "final_storage": 2,
+    "low": [
+      [
+        2,
+        0,
+        3,
+        0,
+        0,
+        3
+      ],
+      0,
+      6
+    ],
+    "high": [
+      [
+        0,
+        0,
+        0,
+        2,
+        3,
+        3
+      ],
+      3,
+      3
+    ]
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "ambiguous_direction": 11,
+  "observed_ratios": 57,
+  "profiles": 225,
+  "reversal_possible": 18,
+  "rows": [
+    {
+      "observed": "1/15",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "1/12",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "1/10",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "1/9",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "1/8",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "2/15",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "1/6",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "1/5",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "2/9",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "1/4",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "4/15",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "3/10",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "1/3",
+      "reversal_possible": false,
+      "signs": [
+        -1,
+        0
+      ],
+      "strictly_identified": false,
+      "true_ratios": 4
+    },
+    {
+      "observed": "3/8",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "2/5",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 4
+    },
+    {
+      "observed": "5/12",
+      "reversal_possible": true,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "4/9",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 2
+    },
+    {
+      "observed": "1/2",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        0,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 6
+    },
+    {
+      "observed": "8/15",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "5/9",
+      "reversal_possible": true,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "3/5",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "5/8",
+      "reversal_possible": true,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "2/3",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        0,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 5
+    },
+    {
+      "observed": "3/4",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 4
+    },
+    {
+      "observed": "4/5",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "5/6",
+      "reversal_possible": true,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "8/9",
+      "reversal_possible": true,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "9/10",
+      "reversal_possible": false,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "1",
+      "reversal_possible": false,
+      "signs": [
+        -1,
+        0,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 7
+    },
+    {
+      "observed": "10/9",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "9/8",
+      "reversal_possible": true,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "6/5",
+      "reversal_possible": true,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "5/4",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "4/3",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 4
+    },
+    {
+      "observed": "3/2",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        0,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 5
+    },
+    {
+      "observed": "8/5",
+      "reversal_possible": true,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "5/3",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "9/5",
+      "reversal_possible": true,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "15/8",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "2",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        0,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 6
+    },
+    {
+      "observed": "9/4",
+      "reversal_possible": true,
+      "signs": [
+        -1,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 2
+    },
+    {
+      "observed": "12/5",
+      "reversal_possible": true,
+      "signs": [
+        -1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "5/2",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 4
+    },
+    {
+      "observed": "8/3",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "3",
+      "reversal_possible": false,
+      "signs": [
+        0,
+        1
+      ],
+      "strictly_identified": false,
+      "true_ratios": 4
+    },
+    {
+      "observed": "10/3",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "15/4",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "4",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "9/2",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "5",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "6",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 3
+    },
+    {
+      "observed": "15/2",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 2
+    },
+    {
+      "observed": "8",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "9",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "10",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "12",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    },
+    {
+      "observed": "15",
+      "reversal_possible": false,
+      "signs": [
+        1
+      ],
+      "strictly_identified": true,
+      "true_ratios": 1
+    }
+  ],
+  "strict_direction_identified": 46
+}

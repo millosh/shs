@@ -1,0 +1,42 @@
+{
+  "at_least_one_zero_proxy": 152,
+  "connected_masks": 218,
+  "histogram": {
+    "0,0": 36,
+    "0,1": 48,
+    "0,2": 68,
+    "1,1": 11,
+    "1,2": 54,
+    "2,2": 1
+  },
+  "max_spread": 2,
+  "nonempty_masks": 511,
+  "orientation_sensitive": 170,
+  "witness": {
+    "mask": 15,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "scores": [
+      0,
+      0,
+      2,
+      1
+    ]
+  }
+}

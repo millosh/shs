@@ -1,0 +1,16 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.273s
+
+OK
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. 3 numbered tests passed.
+test_all_reachability (__main__.Oracle.test_all_reachability) ... ok
+test_cycle (__main__.Oracle.test_cycle) ... ok
+test_witness (__main__.Oracle.test_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.327s
+
+OK

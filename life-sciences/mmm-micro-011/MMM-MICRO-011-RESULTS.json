@@ -1,0 +1,35 @@
+{
+  "classes_with_multiple_triple_distributions": [
+    7
+  ],
+  "distinct_triple_histograms": 15,
+  "labeled_population_vectors": 165,
+  "pair_match_classes": 14,
+  "witness": {
+    "a_triple_histogram_0_1_3": [
+      22,
+      30,
+      4
+    ],
+    "b_triple_histogram_0_1_3": [
+      18,
+      36,
+      2
+    ],
+    "pair_matches_each": 7,
+    "pair_subsets": 28,
+    "population_a": [
+      4,
+      2,
+      1,
+      1
+    ],
+    "population_b": [
+      3,
+      3,
+      2,
+      0
+    ],
+    "triple_subsets": 56
+  }
+}

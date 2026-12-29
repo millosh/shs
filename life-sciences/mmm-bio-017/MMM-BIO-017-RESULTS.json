@@ -1,0 +1,32 @@
+{
+  "marginal_pairs": 1225,
+  "index_pairings": 29400,
+  "ambiguous_marginal_pairs": 961,
+  "maximum_mse_gap": "9",
+  "witness_baseline": [
+    0,
+    0,
+    3,
+    3
+  ],
+  "witness_followup_multiset": [
+    0,
+    0,
+    3,
+    3
+  ],
+  "witness_min": "0",
+  "witness_max": "9",
+  "witness_min_pairing": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "witness_max_pairing": [
+    3,
+    2,
+    1,
+    0
+  ]
+}

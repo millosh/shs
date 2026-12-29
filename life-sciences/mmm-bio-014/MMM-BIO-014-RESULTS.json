@@ -1,0 +1,15 @@
+{
+  "above_independent": 360,
+  "below_independent": 936,
+  "family_risk_max": "2/3",
+  "family_risk_min": "1/6",
+  "histogram": {
+    "1": 6,
+    "2": 210,
+    "3": 720,
+    "4": 360
+  },
+  "independent_reference": "671/1296",
+  "marginal_flag_rate": "1/6",
+  "profiles": 1296
+}

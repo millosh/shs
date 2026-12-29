@@ -1,0 +1,33 @@
+{
+  "joint_histogram": [
+    {
+      "count": 36,
+      "strictly_better_contexts": 0,
+      "total_regret": 0
+    },
+    {
+      "count": 153,
+      "strictly_better_contexts": 1,
+      "total_regret": 1
+    },
+    {
+      "count": 180,
+      "strictly_better_contexts": 1,
+      "total_regret": 2
+    },
+    {
+      "count": 135,
+      "strictly_better_contexts": 2,
+      "total_regret": 2
+    },
+    {
+      "count": 225,
+      "strictly_better_contexts": 2,
+      "total_regret": 3
+    }
+  ],
+  "locally_maximal_everywhere": 36,
+  "max_regret": 3,
+  "min_regret": 0,
+  "tables": 729
+}

@@ -1,0 +1,62 @@
+{
+  "false_local_certificate": 12,
+  "histogram": [
+    {
+      "count": 12,
+      "global_rematching": false,
+      "left_option": false,
+      "right_option": false
+    },
+    {
+      "count": 36,
+      "global_rematching": false,
+      "left_option": false,
+      "right_option": true
+    },
+    {
+      "count": 36,
+      "global_rematching": false,
+      "left_option": true,
+      "right_option": false
+    },
+    {
+      "count": 12,
+      "global_rematching": false,
+      "left_option": true,
+      "right_option": true
+    },
+    {
+      "count": 96,
+      "global_rematching": true,
+      "left_option": true,
+      "right_option": true
+    }
+  ],
+  "incumbent_cases": 192,
+  "networks": 64,
+  "witness": {
+    "edges": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "incumbent": 2
+  }
+}

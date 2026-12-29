@@ -1,0 +1,38 @@
+{
+  "edge_and_connected_but_bad_link": 560,
+  "pairs": 2415,
+  "rows": [
+    {
+      "connected": false,
+      "count": 35,
+      "edge_twice": true,
+      "overlap": 0,
+      "unique_faces": true,
+      "vertex_links_cycles": true
+    },
+    {
+      "connected": true,
+      "count": 560,
+      "edge_twice": true,
+      "overlap": 1,
+      "unique_faces": true,
+      "vertex_links_cycles": false
+    },
+    {
+      "connected": true,
+      "count": 1260,
+      "edge_twice": false,
+      "overlap": 2,
+      "unique_faces": true,
+      "vertex_links_cycles": false
+    },
+    {
+      "connected": true,
+      "count": 560,
+      "edge_twice": false,
+      "overlap": 3,
+      "unique_faces": false,
+      "vertex_links_cycles": false
+    }
+  ]
+}

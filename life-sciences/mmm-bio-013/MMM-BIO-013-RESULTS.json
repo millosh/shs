@@ -1,0 +1,178 @@
+{
+  "parameter_vectors": 75,
+  "phase_sets": 15,
+  "rows": [
+    {
+      "ambiguous_vectors": 7,
+      "distinct_observation_vectors": 7,
+      "max_equivalence_class": 15,
+      "phases": [
+        0
+      ],
+      "vectors_with_ambiguous_baseline": 5
+    },
+    {
+      "ambiguous_vectors": 7,
+      "distinct_observation_vectors": 7,
+      "max_equivalence_class": 15,
+      "phases": [
+        1
+      ],
+      "vectors_with_ambiguous_baseline": 5
+    },
+    {
+      "ambiguous_vectors": 7,
+      "distinct_observation_vectors": 7,
+      "max_equivalence_class": 15,
+      "phases": [
+        2
+      ],
+      "vectors_with_ambiguous_baseline": 5
+    },
+    {
+      "ambiguous_vectors": 7,
+      "distinct_observation_vectors": 7,
+      "max_equivalence_class": 15,
+      "phases": [
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 5
+    },
+    {
+      "ambiguous_vectors": 23,
+      "distinct_observation_vectors": 43,
+      "max_equivalence_class": 3,
+      "phases": [
+        0,
+        1
+      ],
+      "vectors_with_ambiguous_baseline": 23
+    },
+    {
+      "ambiguous_vectors": 15,
+      "distinct_observation_vectors": 15,
+      "max_equivalence_class": 5,
+      "phases": [
+        0,
+        2
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    },
+    {
+      "ambiguous_vectors": 23,
+      "distinct_observation_vectors": 43,
+      "max_equivalence_class": 3,
+      "phases": [
+        0,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 23
+    },
+    {
+      "ambiguous_vectors": 23,
+      "distinct_observation_vectors": 43,
+      "max_equivalence_class": 3,
+      "phases": [
+        1,
+        2
+      ],
+      "vectors_with_ambiguous_baseline": 23
+    },
+    {
+      "ambiguous_vectors": 15,
+      "distinct_observation_vectors": 15,
+      "max_equivalence_class": 5,
+      "phases": [
+        1,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    },
+    {
+      "ambiguous_vectors": 23,
+      "distinct_observation_vectors": 43,
+      "max_equivalence_class": 3,
+      "phases": [
+        2,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 23
+    },
+    {
+      "ambiguous_vectors": 0,
+      "distinct_observation_vectors": 75,
+      "max_equivalence_class": 1,
+      "phases": [
+        0,
+        1,
+        2
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    },
+    {
+      "ambiguous_vectors": 0,
+      "distinct_observation_vectors": 75,
+      "max_equivalence_class": 1,
+      "phases": [
+        0,
+        1,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    },
+    {
+      "ambiguous_vectors": 0,
+      "distinct_observation_vectors": 75,
+      "max_equivalence_class": 1,
+      "phases": [
+        0,
+        2,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    },
+    {
+      "ambiguous_vectors": 0,
+      "distinct_observation_vectors": 75,
+      "max_equivalence_class": 1,
+      "phases": [
+        1,
+        2,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    },
+    {
+      "ambiguous_vectors": 0,
+      "distinct_observation_vectors": 75,
+      "max_equivalence_class": 1,
+      "phases": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vectors_with_ambiguous_baseline": 0
+    }
+  ],
+  "witness": {
+    "A": [
+      4,
+      1,
+      0
+    ],
+    "B": [
+      4,
+      1,
+      2
+    ],
+    "observations": [
+      5,
+      3
+    ],
+    "phases": [
+      0,
+      2
+    ]
+  }
+}

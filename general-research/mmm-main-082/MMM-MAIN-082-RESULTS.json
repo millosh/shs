@@ -1,0 +1,174 @@
+{
+  "maximum_delay": "34/7",
+  "minimum_delay": "22/7",
+  "rows": [
+    {
+      "C": [
+        1,
+        2
+      ],
+      "R": [
+        1,
+        2,
+        4
+      ],
+      "integrated_deficit": "30/49",
+      "normalized_delay": "30/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        2,
+        1
+      ],
+      "R": [
+        1,
+        2,
+        4
+      ],
+      "integrated_deficit": "24/49",
+      "normalized_delay": "24/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        1,
+        2
+      ],
+      "R": [
+        1,
+        4,
+        2
+      ],
+      "integrated_deficit": "26/49",
+      "normalized_delay": "26/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        2,
+        1
+      ],
+      "R": [
+        1,
+        4,
+        2
+      ],
+      "integrated_deficit": "22/49",
+      "normalized_delay": "22/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        1,
+        2
+      ],
+      "R": [
+        2,
+        1,
+        4
+      ],
+      "integrated_deficit": "34/49",
+      "normalized_delay": "34/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        2,
+        1
+      ],
+      "R": [
+        2,
+        1,
+        4
+      ],
+      "integrated_deficit": "32/49",
+      "normalized_delay": "32/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        1,
+        2
+      ],
+      "R": [
+        2,
+        4,
+        1
+      ],
+      "integrated_deficit": "22/49",
+      "normalized_delay": "22/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        2,
+        1
+      ],
+      "R": [
+        2,
+        4,
+        1
+      ],
+      "integrated_deficit": "26/49",
+      "normalized_delay": "26/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        1,
+        2
+      ],
+      "R": [
+        4,
+        1,
+        2
+      ],
+      "integrated_deficit": "32/49",
+      "normalized_delay": "32/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        2,
+        1
+      ],
+      "R": [
+        4,
+        1,
+        2
+      ],
+      "integrated_deficit": "34/49",
+      "normalized_delay": "34/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        1,
+        2
+      ],
+      "R": [
+        4,
+        2,
+        1
+      ],
+      "integrated_deficit": "24/49",
+      "normalized_delay": "24/7",
+      "steady": "1/7"
+    },
+    {
+      "C": [
+        2,
+        1
+      ],
+      "R": [
+        4,
+        2,
+        1
+      ],
+      "integrated_deficit": "30/49",
+      "normalized_delay": "30/7",
+      "steady": "1/7"
+    }
+  ]
+}

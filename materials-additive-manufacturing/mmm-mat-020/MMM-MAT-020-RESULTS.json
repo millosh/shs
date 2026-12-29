@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "common_center_shift_lower_mm": "9/10",
+      "distance_mm": "4",
+      "independent_geometric_separation_guaranteed": true,
+      "independent_shift_lower_mm": "7/10",
+      "nominal_gap_mm": "1",
+      "radius_mm": "3/2",
+      "scale": "1"
+    },
+    {
+      "common_center_shift_lower_mm": "2/5",
+      "distance_mm": "2",
+      "independent_geometric_separation_guaranteed": true,
+      "independent_shift_lower_mm": "1/5",
+      "nominal_gap_mm": "1/2",
+      "radius_mm": "3/4",
+      "scale": "1/2"
+    },
+    {
+      "common_center_shift_lower_mm": "3/20",
+      "distance_mm": "1",
+      "independent_geometric_separation_guaranteed": false,
+      "independent_shift_lower_mm": "-1/20",
+      "nominal_gap_mm": "1/4",
+      "radius_mm": "3/8",
+      "scale": "1/4"
+    },
+    {
+      "common_center_shift_lower_mm": "1/40",
+      "distance_mm": "1/2",
+      "independent_geometric_separation_guaranteed": false,
+      "independent_shift_lower_mm": "-7/40",
+      "nominal_gap_mm": "1/8",
+      "radius_mm": "3/16",
+      "scale": "1/8"
+    }
+  ],
+  "position_bound_mm": "1/10",
+  "radius_increase_bound_mm": "1/20"
+}

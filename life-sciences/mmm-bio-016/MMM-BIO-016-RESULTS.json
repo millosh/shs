@@ -1,0 +1,26 @@
+{
+  "profiles": 210,
+  "first_moment_cells": 25,
+  "second_step_ambiguous_cells": 21,
+  "ambiguous_profiles": 206,
+  "max_second_step_gap": "9/64",
+  "witness_first_step": "1/2",
+  "low": [
+    [
+      4,
+      4,
+      4,
+      4
+    ],
+    "1/4"
+  ],
+  "high": [
+    [
+      1,
+      1,
+      7,
+      7
+    ],
+    "25/64"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "noncommuting": 576,
+    "noncommuting_equal_global_count": 288,
+    "noncommuting_equal_global_different_zone": 288,
+    "total": 1728
+  },
+  "witness": {
+    "flip": 0,
+    "flip_then_swap": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "initial": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "swap": [
+      0,
+      3
+    ],
+    "swap_then_flip": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

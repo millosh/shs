@@ -1,0 +1,31 @@
+{
+  "cases": 625,
+  "max_gap": "1",
+  "strict_gap": 200,
+  "witness": {
+    "after": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "before": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "mean_local_tv": "1",
+    "pooled_tv": "0"
+  },
+  "zero_pooled": 85,
+  "zero_pooled_positive_local": 60
+}

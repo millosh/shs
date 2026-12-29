@@ -1,0 +1,29 @@
+{
+  "full_mean_nonidentified_patterns": 175,
+  "largest_gap": "3/2",
+  "latent_fixtures": 625,
+  "observed_only_below_restricted_fixtures": 464,
+  "observed_only_mean_undefined_fixtures": 16,
+  "observed_patterns": 256,
+  "restricted_mean_identified_patterns": 256,
+  "witness": {
+    "event_flags": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "full_mean_range": [
+      "13/4",
+      "4"
+    ],
+    "observed_event_mean": "1",
+    "observed_times": [
+      1,
+      3,
+      3,
+      3
+    ],
+    "restricted_mean": "5/2"
+  }
+}

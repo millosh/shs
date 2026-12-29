@@ -1,0 +1,186 @@
+{
+  "area_per_module": 4,
+  "direction_mixture": {
+    "0": {
+      "means": {
+        "horizontal": "8",
+        "square": "40/7",
+        "vertical": "32/7"
+      },
+      "winners": [
+        "vertical"
+      ]
+    },
+    "1": {
+      "means": {
+        "horizontal": "32/7",
+        "square": "40/7",
+        "vertical": "8"
+      },
+      "winners": [
+        "horizontal"
+      ]
+    },
+    "1/12": {
+      "means": {
+        "horizontal": "54/7",
+        "square": "40/7",
+        "vertical": "34/7"
+      },
+      "winners": [
+        "vertical"
+      ]
+    },
+    "1/2": {
+      "means": {
+        "horizontal": "44/7",
+        "square": "40/7",
+        "vertical": "44/7"
+      },
+      "winners": [
+        "square"
+      ]
+    },
+    "1/3": {
+      "means": {
+        "horizontal": "48/7",
+        "square": "40/7",
+        "vertical": "40/7"
+      },
+      "winners": [
+        "square",
+        "vertical"
+      ]
+    },
+    "1/4": {
+      "means": {
+        "horizontal": "50/7",
+        "square": "40/7",
+        "vertical": "38/7"
+      },
+      "winners": [
+        "vertical"
+      ]
+    },
+    "1/6": {
+      "means": {
+        "horizontal": "52/7",
+        "square": "40/7",
+        "vertical": "36/7"
+      },
+      "winners": [
+        "vertical"
+      ]
+    },
+    "11/12": {
+      "means": {
+        "horizontal": "34/7",
+        "square": "40/7",
+        "vertical": "54/7"
+      },
+      "winners": [
+        "horizontal"
+      ]
+    },
+    "2/3": {
+      "means": {
+        "horizontal": "40/7",
+        "square": "40/7",
+        "vertical": "48/7"
+      },
+      "winners": [
+        "square",
+        "horizontal"
+      ]
+    },
+    "3/4": {
+      "means": {
+        "horizontal": "38/7",
+        "square": "40/7",
+        "vertical": "50/7"
+      },
+      "winners": [
+        "horizontal"
+      ]
+    },
+    "5/12": {
+      "means": {
+        "horizontal": "46/7",
+        "square": "40/7",
+        "vertical": "6"
+      },
+      "winners": [
+        "square"
+      ]
+    },
+    "5/6": {
+      "means": {
+        "horizontal": "36/7",
+        "square": "40/7",
+        "vertical": "52/7"
+      },
+      "winners": [
+        "horizontal"
+      ]
+    },
+    "7/12": {
+      "means": {
+        "horizontal": "6",
+        "square": "40/7",
+        "vertical": "46/7"
+      },
+      "winners": [
+        "square"
+      ]
+    }
+  },
+  "grid": 8,
+  "layout_directions": {
+    "horizontal": {
+      "horizontal": {
+        "footprint_histogram": {
+          "4": 48,
+          "8": 8
+        },
+        "mean_area_cells": "32/7"
+      },
+      "vertical": {
+        "footprint_histogram": {
+          "8": 56
+        },
+        "mean_area_cells": "8"
+      }
+    },
+    "square": {
+      "horizontal": {
+        "footprint_histogram": {
+          "4": 32,
+          "8": 24
+        },
+        "mean_area_cells": "40/7"
+      },
+      "vertical": {
+        "footprint_histogram": {
+          "4": 32,
+          "8": 24
+        },
+        "mean_area_cells": "40/7"
+      }
+    },
+    "vertical": {
+      "horizontal": {
+        "footprint_histogram": {
+          "8": 56
+        },
+        "mean_area_cells": "8"
+      },
+      "vertical": {
+        "footprint_histogram": {
+          "4": 48,
+          "8": 8
+        },
+        "mean_area_cells": "32/7"
+      }
+    }
+  }
+}

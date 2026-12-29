@@ -1,0 +1,36 @@
+{
+  "connected_masks": 11506,
+  "area_perimeter_cells": 55,
+  "orientation_unequal_masks": 7672,
+  "minimum_run_ambiguous_cells": 27,
+  "masks_in_ambiguous_cells": 9419,
+  "max_gap": 2,
+  "witness_area_perimeter": [
+    9,
+    20
+  ],
+  "low": {
+    "mask": 3871,
+    "row_runs": 3,
+    "column_runs": 7,
+    "minimum": 3,
+    "grid": [
+      "####",
+      "#...",
+      "####",
+      "...."
+    ]
+  },
+  "high": {
+    "mask": 64200,
+    "row_runs": 5,
+    "column_runs": 5,
+    "minimum": 5,
+    "grid": [
+      "...#",
+      "..##",
+      ".#.#",
+      "####"
+    ]
+  }
+}

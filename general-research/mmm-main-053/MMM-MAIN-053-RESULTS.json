@@ -1,0 +1,31 @@
+{
+  "ambiguous_cells": 10,
+  "fixtures": 512,
+  "fixtures_in_ambiguous_cells": 162,
+  "histogram": {
+    "0": 150,
+    "1": 186,
+    "2": 138,
+    "3": 38
+  },
+  "summary_cells": 64,
+  "witness": {
+    "max": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "min": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "summary": [
+      0,
+      1,
+      1
+    ]
+  }
+}

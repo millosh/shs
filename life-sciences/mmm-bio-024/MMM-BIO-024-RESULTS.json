@@ -1,0 +1,70 @@
+{
+  "unrestricted_integer_grid": {
+    "parameter_triples": 343,
+    "prediction_groups": 127,
+    "age_ambiguous": 91,
+    "opposite_age_signs": 25
+  },
+  "restricted_period_grid": {
+    "parameter_triples": 147,
+    "prediction_groups": 75,
+    "age_ambiguous": 47,
+    "opposite_age_signs": 5
+  },
+  "witness": {
+    "prediction": "A+C",
+    "unrestricted": [
+      [
+        -2,
+        3,
+        -2
+      ],
+      [
+        -1,
+        2,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        -1,
+        2
+      ],
+      [
+        3,
+        -2,
+        3
+      ]
+    ],
+    "restricted": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        -1,
+        2
+      ]
+    ],
+    "combined_slopes": [
+      1,
+      1
+    ]
+  }
+}

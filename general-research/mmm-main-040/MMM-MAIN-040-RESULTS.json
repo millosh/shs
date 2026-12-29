@@ -1,0 +1,12 @@
+{
+  "cases": 1764,
+  "disposition": {
+    "fail": 972,
+    "hold-late": 756,
+    "pass": 36
+  },
+  "naive_accepts": 1332,
+  "naive_nonpass_accepts": 1296,
+  "witness_bad": "fail",
+  "witness_good": "pass"
+}

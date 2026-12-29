@@ -1,0 +1,156 @@
+{
+  "classes": 13,
+  "connected": 1474,
+  "mixed_robust_classes": 0,
+  "rows": [
+    {
+      "cut_histogram": {
+        "0": 3
+      },
+      "height": 2,
+      "perimeter": 12,
+      "width": 4
+    },
+    {
+      "cut_histogram": {
+        "0": 16
+      },
+      "height": 3,
+      "perimeter": 12,
+      "width": 3
+    },
+    {
+      "cut_histogram": {
+        "0": 3
+      },
+      "height": 4,
+      "perimeter": 12,
+      "width": 2
+    },
+    {
+      "cut_histogram": {
+        "2": 16
+      },
+      "height": 3,
+      "perimeter": 14,
+      "width": 3
+    },
+    {
+      "cut_histogram": {
+        "1": 8,
+        "2": 106
+      },
+      "height": 3,
+      "perimeter": 14,
+      "width": 4
+    },
+    {
+      "cut_histogram": {
+        "1": 8,
+        "2": 106
+      },
+      "height": 4,
+      "perimeter": 14,
+      "width": 3
+    },
+    {
+      "cut_histogram": {
+        "0": 4
+      },
+      "height": 3,
+      "perimeter": 16,
+      "width": 3
+    },
+    {
+      "cut_histogram": {
+        "3": 48,
+        "4": 108
+      },
+      "height": 3,
+      "perimeter": 16,
+      "width": 4
+    },
+    {
+      "cut_histogram": {
+        "3": 48,
+        "4": 108
+      },
+      "height": 4,
+      "perimeter": 16,
+      "width": 3
+    },
+    {
+      "cut_histogram": {
+        "2": 2,
+        "3": 72,
+        "4": 134
+      },
+      "height": 4,
+      "perimeter": 16,
+      "width": 4
+    },
+    {
+      "cut_histogram": {
+        "3": 4,
+        "4": 30,
+        "5": 76,
+        "6": 44
+      },
+      "height": 3,
+      "perimeter": 18,
+      "width": 4
+    },
+    {
+      "cut_histogram": {
+        "3": 4,
+        "4": 30,
+        "5": 76,
+        "6": 44
+      },
+      "height": 4,
+      "perimeter": 18,
+      "width": 3
+    },
+    {
+      "cut_histogram": {
+        "4": 104,
+        "5": 232,
+        "6": 40
+      },
+      "height": 4,
+      "perimeter": 18,
+      "width": 4
+    }
+  ],
+  "total_masks": 12870,
+  "variable_cut_classes": 8,
+  "witness": {
+    "high_cut_count": 2,
+    "high_cut_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "key": [
+      14,
+      3,
+      4
+    ],
+    "low_cut_count": 1,
+    "low_cut_mask": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      10
+    ]
+  }
+}

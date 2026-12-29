@@ -1,0 +1,5 @@
+PASS: independent DFS low-link articulation counts; all connected mask classes
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. Standalone assertion program completed successfully; no numbered test count was reported.
+PASS: independent DFS low-link articulation counts; all connected mask classes

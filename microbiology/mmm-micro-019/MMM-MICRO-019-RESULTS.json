@@ -1,0 +1,75 @@
+{
+  "leaf_classes": 4,
+  "nonidentifying_leaf_classes": 4,
+  "pair_count": 595,
+  "profiles": 35,
+  "rows": [
+    {
+      "internal_L1_count_histogram": {
+        "0": 40,
+        "2": 80
+      },
+      "leaf_L1_counts": 2
+    },
+    {
+      "internal_L1_count_histogram": {
+        "0": 40,
+        "2": 80,
+        "4": 90
+      },
+      "leaf_L1_counts": 4
+    },
+    {
+      "internal_L1_count_histogram": {
+        "0": 24,
+        "2": 48,
+        "4": 48,
+        "6": 64
+      },
+      "leaf_L1_counts": 6
+    },
+    {
+      "internal_L1_count_histogram": {
+        "0": 8,
+        "2": 16,
+        "4": 16,
+        "6": 16,
+        "8": 25
+      },
+      "leaf_L1_counts": 8
+    }
+  ],
+  "witness": {
+    "internal_max": 2,
+    "internal_min": 0,
+    "leaf_L1_counts": 2,
+    "max_pair": [
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ]
+    ],
+    "min_pair": [
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ]
+    ]
+  }
+}

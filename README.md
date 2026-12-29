@@ -2,25 +2,29 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**91 research notes across 13 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**195 research notes across 17 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
 | Research field | Notes |
 | :--- | ---: |
-| [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 5 |
-| [Computing and information science](#computing-and-information-science) | 16 |
-| [Systems science and control theory](#systems-science-and-control-theory) | 1 |
+| [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 13 |
+| [Computing and information science](#computing-and-information-science) | 24 |
+| [Systems science and control theory](#systems-science-and-control-theory) | 3 |
 | [Economics and business](#economics-and-business) | 8 |
-| [Operations research](#operations-research) | 4 |
-| [Social sciences](#social-sciences) | 5 |
-| [Humanities and linguistics](#humanities-and-linguistics) | 4 |
+| [Operations research](#operations-research) | 6 |
+| [Social sciences](#social-sciences) | 9 |
+| [Humanities and linguistics](#humanities-and-linguistics) | 10 |
 | [Architecture and urban studies](#architecture-and-urban-studies) | 1 |
-| [Legal studies and informatics](#legal-studies-and-informatics) | 3 |
-| [Research methodology and epistemology](#research-methodology-and-epistemology) | 5 |
-| [Molecular and cellular biology](#molecular-and-cellular-biology) | 11 |
-| [Microbiology](#microbiology) | 9 |
-| [Materials science and engineering](#materials-science-and-engineering) | 19 |
+| [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
+| [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
+| [Molecular and cellular biology](#molecular-and-cellular-biology) | 29 |
+| [Microbiology](#microbiology) | 22 |
+| [Materials science and engineering](#materials-science-and-engineering) | 45 |
+| [Chemistry](#chemistry) | 1 |
+| [Physics and astronomy](#physics-and-astronomy) | 3 |
+| [Ecology and evolutionary biology](#ecology-and-evolutionary-biology) | 4 |
+| [Earth and environmental sciences](#earth-and-environmental-sciences) | 2 |
 
 Each note appears once, under the discipline of its central research question rather than its originating project or computational method. Cross-disciplinary topics are recorded in the [machine-readable research catalog](research-index.json).
 
@@ -35,16 +39,27 @@ Each note appears once, under the discipline of its central research question ra
 ### Discrete mathematics and symmetry
 
 - [Preserving relative timing under abstraction: a finite orbit-counting reference](general-research/mmm-main-004/)
+- [Sparse cadence can conceal distinct periodic time scales: an exact finite audit](general-research/mmm-main-069/)
+- [Degree sequence and triangle count do not identify spanning-tree multiplicity: an exhaustive six-vertex audit](general-research/mmm-main-078/)
 
 ### Decision theory and uncertainty
 
 - [When context-sensitive switching fails to improve a fixed strategy](general-research/mmm-main-007/)
 - [When is a staged exploration worth its cost? An exact finite innovation-decision fixture](general-research/mmm-main-010/)
 - [Equal marginal losses, opposite risk rankings: a finite joint-table study](general-research/mmm-main-022/)
+- [Equal aggregate decision rates do not identify paired consistency: exact finite bounds](general-research/mmm-main-046/)
 
 ### Combinatorics and diagnostic design
 
 - [A scenario stress-test can detect a failure without distinguishing its source](general-research/mmm-main-023/)
+
+### Statistical inference and experimental design
+
+- [Equal target-event hazards do not identify cumulative incidence in a finite competing-risk model](general-research/mmm-main-058/)
+- [Equal mean cluster size does not identify variance of an unweighted aggregate under a stipulated correlation model](general-research/mmm-main-062/)
+- [When pairwise summaries do not identify three-way overlap: an exact finite reporting audit](general-research/mmm-main-064/)
+- [Fixed treatment margins do not identify a blocked randomization reference distribution](general-research/mmm-main-070/)
+- [Exact finite coverage audit of a percentile-bootstrap interval on a Bernoulli grid](general-research/mmm-main-080/)
 
 ## Computing and information science
 
@@ -58,6 +73,8 @@ Each note appears once, under the discipline of its central research question ra
 - [When a signed handoff can outlive its voters](systems/mad-portable-decisions.md)
 - [When spreading replicas makes some outages worse](systems/mad-correlated-placement.md)
 - [What survives when the last worker stops?](systems/mad-worker-extinction.md)
+- [Connectivity, local choice and reachable evidence are separate: a finite post-hub federation stress fixture](general-research/mmm-main-053/)
+- [Shared gates and conditionally dependent routes: when marginal redundancy does not order abstract availability](general-research/mmm-main-073/)
 
 ### Human–computer interaction and cognitive scaffolding
 
@@ -67,20 +84,31 @@ Each note appears once, under the discipline of its central research question ra
 - [Which decisions should receive scarce attention first?](systems/mad-attention-allocation.md)
 - [Progress counts are not resumable checkpoints: an exact six-task external-scaffold counterexample](general-research/mmm-main-011/)
 - [Optional discussion adjacency versus mandatory discussion transit in a constructed workspace graph](general-research/mmm-main-029/)
+- [Legible state reporting: a finite losslessness test for aggregate and keyed representations](general-research/mmm-main-059/)
 
 ### Knowledge organization and classification
 
 - [Non-equivalent taxonomies: retaining alternatives in a finite crosswalk](systems/mmm-main-002/)
+- [Local type checks do not guarantee an explicitly binary coupling contract](general-research/mmm-main-061/)
+- [A boundary exchange diagram can overstate port-to-port reachability](general-research/mmm-main-067/)
 
 ### Artificial intelligence and computational routing
 
 - [Workload-specific computational routing: a finite decision-table qualification note](general-research/mmm-main-021/)
+- [Pooled coverage and answered accuracy do not identify unsupported-answer behaviour on unresolved tasks](general-research/mmm-main-051/)
+- [Fixed prevalence and AUROC do not identify average precision in finite ranked results](general-research/mmm-main-068/)
+
+### Authorization, access and provenance
+
+- [Observation memory does not confer authority: an inert finite observer–permit model](general-research/mmm-main-049/)
 
 ## Systems science and control theory
 
 ### Feedback, hysteresis and monitoring
 
 - [Hysteresis reduces status changes at the cost of retained assertions: an exhaustive trace audit](general-research/mmm-main-019/)
+- [Zero net disturbance does not identify transient deviation in a stable first-order response](general-research/mmm-main-075/)
+- [Single-loss agreement does not identify double-loss output in monotone four-input truth tables](general-research/mmm-main-079/)
 
 ## Economics and business
 
@@ -121,6 +149,8 @@ Each note appears once, under the discipline of its central research question ra
 
 - [Local redundancy versus shared capacity: a finite flow counterexample](general-research/mmm-main-030/)
 - [How much does a surviving service cost?](systems/mad-resilient-lease-cost.md)
+- [A cumulative resource budget cannot determine feasibility under capped replenishment](general-research/mmm-main-044/)
+- [Local alternative partners do not certify a feasible simultaneous reassignment](general-research/mmm-main-083/)
 
 ## Social sciences
 
@@ -128,30 +158,46 @@ Each note appears once, under the discipline of its central research question ra
 
 - [Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](general-research/mmm-main-009/)
 - [Counting provenance roots is not counting reports: a bounded diagnostic for oral and local knowledge](general-research/mmm-main-025/)
+- [Spatial exchange and local relabeling need not commute: an abstract evidence-history audit](general-research/mmm-main-077/)
 
 ### Identity studies and cultural evolution
 
 - [Concealed disagreement under single-tag projection: an exact audit for a provisional identity-evidence codebook](general-research/mmm-main-013/)
 - [Visibility and utility as separate criteria: unsupported nondominated alternatives in a finite cultural-selection analogy](general-research/mmm-main-037/)
+- [A reference-relative profile statistic may change while a focal value remains fixed](general-research/mmm-main-043/)
 
 ### Political science and social choice
 
 - [An identical majority rule can yield distinct outcomes under different agendas](general-research/mmm-main-017/)
+- [Mandate coverage does not establish separation-of-duties feasibility](general-research/mmm-main-047/)
+
+### Psychology and cognitive science
+
+- [Complete timing marginals and outcome-specific means need not determine early conditional accuracy](general-research/mmm-main-066/)
 
 ## Humanities and linguistics
 
 ### Linguistics, formal semantics and pragmatics
 
 - [Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit](general-research/mmm-main-015/)
+- [Global mixed evidence need not imply local contradiction: a finite scoped audit](general-research/mmm-main-065/)
+- [Preserving atomic uncertainty need not preserve compound meanings in a qualified statement](general-research/mmm-main-089/)
 
 ### History and philosophy of mathematics and technology
 
 - [Doctoral genealogy is not philosophical contact: a bounded source-typed Turing case study](general-research/mmm-main-033/)
 - [A historical energy-transmission patent is documentary evidence, not an efficiency measurement](general-research/mmm-main-035/)
+- [Observation-preserving transformations need not preserve the distinctions being observed](general-research/mmm-main-085/)
 
 ### Musicology and listening evaluation
 
 - [Aggregate acceptance and criterion floors in a constructed listening rubric](general-research/mmm-main-027/)
+- [Comparative ensemble metadata without erasing source scope: two UNESCO heritage descriptions](general-research/mmm-main-057/)
+
+### Literary theory and comparative interpretation
+
+- [Query-specific evidence certificates in a constructed five-lens reading audit](general-research/mmm-main-045/)
+- [Witness-level role-lens uncertainty in comparative oral-ballad scholarship](general-research/mmm-main-055/)
 
 ## Architecture and urban studies
 
@@ -166,6 +212,8 @@ Each note appears once, under the discipline of its central research question ra
 - [Latest document is not necessarily the applicable evidence: a finite jurisdiction-and-version audit](general-research/mmm-main-034/)
 - [Termination is not equivalent to a completed record: a finite agreement-state counterexample](general-research/mmm-main-036/)
 - [Possession and permission are distinct: a finite purpose-specific rights-chain audit](general-research/mmm-main-038/)
+- [Evidence of procedural events is not evidence of their required ordering](general-research/mmm-main-040/)
+- [Directed recognition evidence does not automatically establish transitive recognition](general-research/mmm-main-042/)
 
 ## Research methodology and epistemology
 
@@ -174,11 +222,16 @@ Each note appears once, under the discipline of its central research question ra
 - [A three-outcome evidence gate for research completion: exhaustive finite qualification](systems/mmm-main-003/)
 - [When can two idealized decay models be distinguished? An exact absolute-error reference](general-research/mmm-main-005/)
 - [Perfect annotator agreement does not certify an interpretation: a finite reference-accuracy audit](general-research/mmm-main-039/)
+- [A missing subjective report is not an observed negative response](general-research/mmm-main-041/)
+- [Position balance alone does not certify first-order predecessor balance: a four-label exact sensory-methods audit](general-research/mmm-main-074/)
+- [Temporal coupling tightens a bracketed measurement-drift contrast: an exact finite audit](general-research/mmm-main-076/)
+- [Observed consequences and unobserved alternatives: an exact finite counterfactual score audit](general-research/mmm-main-081/)
 
 ### Research governance and communication
 
 - [Independent adoption and shared consent: a finite-state reference for research transfer](systems/mmm-main-001/)
 - [Recipient- and revision-specific evidence for research handoff milestones](general-research/mmm-main-031/)
+- [Flag counts and final discrepancies do not identify an abstract correction history](general-research/mmm-main-063/)
 
 ## Molecular and cellular biology
 
@@ -192,12 +245,30 @@ Each note appears once, under the discipline of its central research question ra
 - [Unequal covariate reliability can reverse synthetic molecular-marker slope rankings](life-sciences/mmm-bio-008/)
 - [A two-component tissue mixture can conceal concordant within-component marker changes](life-sciences/mmm-bio-010/)
 - [Baseline-selected synthetic molecular-marker change without latent change](life-sciences/mmm-bio-011/)
+- [A common observation horizon identifies restricted mean latency without identifying full mean latency](life-sciences/mmm-bio-012/)
+- [Exact phase-selection ambiguity in a synthetic rhythmic molecular-marker model](life-sciences/mmm-bio-013/)
+- [Identical marginal null-flag probabilities do not determine family-wise risk in a synthetic molecular-marker panel](life-sciences/mmm-bio-014/)
+- [An unchanged reference and total normalization answer different questions: an exact compositional fixture](life-sciences/mmm-bio-015/)
+- [Unlinked longitudinal marginals fail to identify within-unit squared changes](life-sciences/mmm-bio-017/)
+- [Paired unit ratios and pooled totals can disagree in direction](life-sciences/mmm-bio-018/)
+- [Equal standard error need not determine Welch degrees of freedom](life-sciences/mmm-bio-019/)
+- [Family membership matters: finite Benjamini–Hochberg reporting audit for anonymous molecular hypotheses](life-sciences/mmm-bio-020/)
+- [Common low-value censoring can leave anonymous molecular rank concordance unidentified](life-sciences/mmm-bio-021/)
+- [Equal mean section area does not identify count-weighted mean sphere volume](life-sciences/mmm-bio-023/)
+- [Constraint-sensitive age attribution in a finite synthetic age–period–cohort marker model](life-sciences/mmm-bio-024/)
+- [Equal ideal section count and area need not identify particle number: a finite stereological counterexample](general-research/mmm-main-056/)
+- [Equal integrated ordinal assay summaries can conceal distinct grid-crossing positions](general-research/mmm-main-060/)
 
 ### Metabolic control, cell dynamics and biochemical kinetics
 
 - [Identical steady-state flux need not identify distributed control: an exact two-step synthetic counterexample](life-sciences/mmm-bio-003/)
 - [Equal state occupancy, unequal temporal evidence: a finite cell-state measurement thought experiment](life-sciences/mmm-bio-004/)
 - [Nonlinear averaging in synthetic saturating-response measurements](life-sciences/mmm-bio-009/)
+- [Equal one-step retention does not identify two-step retention in a synthetic heterogeneous renewal model](life-sciences/mmm-bio-016/)
+- [Two-step return probabilities do not identify stationary circulation in a finite stochastic-state model](life-sciences/mmm-bio-022/)
+- [Two saturation observations need not determine a two-component prediction: an exact finite D38 fixture](general-research/mmm-main-052/)
+- [Equal partition variance can mask unequal segregation-tail risk in a finite cell-division model](general-research/mmm-main-054/)
+- [Pooled positional labels conceal history-specific thresholds in a finite abstract system](general-research/mmm-main-071/)
 
 ## Microbiology
 
@@ -214,6 +285,19 @@ Each note appears once, under the discipline of its central research question ra
 - [Aggregation can reverse synthetic relative-composition contrasts across two strata](life-sciences/mmm-micro-006/)
 - [Fixed taxonomic aggregation can hide anonymous community composition differences](life-sciences/mmm-micro-007/)
 - [Exact finite-depth null dissimilarity under anonymous multinomial sampling](life-sciences/mmm-micro-008/)
+- [Pooled compositional stability can conceal matched local turnover](life-sciences/mmm-micro-010/)
+- [Equal pair-match probability can conceal unequal three-draw clustering in finite anonymous communities](life-sciences/mmm-micro-011/)
+- [Directional ambiguity under uncertain relative observation efficiency: an exact anonymous two-component microbiome-methods fixture](life-sciences/mmm-micro-012/)
+- [Equal pooled counts can conceal different expected local rarefied richness](life-sciences/mmm-micro-013/)
+- [Exchangeability units change exact permutation tails: a finite microbiome-methodology illustration](life-sciences/mmm-micro-014/)
+- [Identical richness and occurrence margins may conceal different descriptive co-presence graph topology](life-sciences/mmm-micro-015/)
+- [Fixed richness and pair-match concentration do not identify expected singleton counts](life-sciences/mmm-micro-016/)
+- [Raw-count pseudocount choice can reverse anonymous two-category log-ratio ordering](life-sciences/mmm-micro-017/)
+- [Subcomposition dominance does not preserve distance rankings: an exact anonymous microbiome-methods illustration](microbiology/mmm-micro-018/)
+- [Equal leaf-level composition distance can conceal different internal tree-branch displacement](microbiology/mmm-micro-019/)
+- [Equal raw Bray–Curtis dissimilarity and richness can conceal abundance-total differences](microbiology/mmm-micro-020/)
+- [Equal expected rarefied richness does not guarantee equal subsampling uncertainty](microbiology/mmm-micro-021/)
+- [Exact finite rarefaction curves identify anonymous abundance spectra, but short prefixes need not](life-sciences/mmm-micro-022/)
 
 ### Ecological occupancy and detection
 
@@ -228,6 +312,13 @@ Each note appears once, under the discipline of its central research question ra
 - [Separate footprint and layer budgets may be jointly infeasible for a miniature cuboid](materials-additive-manufacturing/mmm-mat-011/)
 - [Equal planar area, unequal geometric boundary: a digital pre-screen for miniaturized labels](materials-additive-manufacturing/mmm-mat-015/)
 - [Fixed corner rounding imposes a scale-dependent nominal area penalty on miniature labels](materials-additive-manufacturing/mmm-mat-019/)
+- [Nominal connectedness can fail under a digital erosion allowance for miniature decorative motifs](materials-additive-manufacturing/mmm-mat-022/)
+- [Equal area and perimeter do not identify enclosed voids in miniature digital motifs](materials-additive-manufacturing/mmm-mat-030/)
+- [Equal digital area, perimeter and bounding spans can conceal balanced connected decomposition](materials-additive-manufacturing/mmm-mat-033/)
+- [Four-cell occupancy and single-cell-loss orientation distinguishability in miniature decorative grids](materials-additive-manufacturing/mmm-mat-038/)
+- [Equal bounding spans and perimeter do not identify the number of critical cells in a miniature planar mask](materials-additive-manufacturing/mmm-mat-041/)
+- [Corner-connected decorative masks can require additional material for edge connectivity](materials-additive-manufacturing/mmm-mat-042/)
+- [Equal nominal area, perimeter and spans do not identify a digital outer-margin budget for miniature decorative motifs](materials-additive-manufacturing/mmm-mat-045/)
 
 ### Dimensional metrology, tolerances and assembly
 
@@ -235,6 +326,13 @@ Each note appears once, under the discipline of its central research question ra
 - [Serial versus common-datum dimensional errors in a miniature modular layout: exact modeled bounds](materials-additive-manufacturing/mmm-mat-005/)
 - [Pairwise fit feasibility does not guarantee batch interchangeability](materials-additive-manufacturing/mmm-mat-013/)
 - [A single dimensional reference can conceal scale and offset error in miniature features](materials-additive-manufacturing/mmm-mat-017/)
+- [Common versus independent center errors change the geometric separation budget of miniature decorative cutouts](materials-additive-manufacturing/mmm-mat-020/)
+- [Fixed translational and angular alignment errors have different miniaturization scaling](materials-additive-manufacturing/mmm-mat-021/)
+- [In-plane rotation and clearance change a dimensioned envelope-fit screen for miniature decorative rectangles](materials-additive-manufacturing/mmm-mat-023/)
+- [Local adjacency does not determine straight-path access to a central decorative tile: an exact abstract grid fixture](materials-additive-manufacturing/mmm-mat-025/)
+- [Two diagonal measurements are insufficient to identify an ideal planar calibration metric](materials-additive-manufacturing/mmm-mat-027/)
+- [Coordinate-phase effects on ideal digital clearance in miniature benign geometry](materials-additive-manufacturing/mmm-mat-029/)
+- [Intermediate grid rounding changes nominal miniature interval geometry](materials-additive-manufacturing/mmm-mat-036/)
 
 ### Digital geometry, mesh representations and slicing
 
@@ -244,16 +342,70 @@ Each note appears once, under the discipline of its central research question ra
 - [Individual digital feature visibility does not guarantee joint visibility on a fixed grid](materials-additive-manufacturing/mmm-mat-014/)
 - [Zero signed mean does not imply small local error in an ideal stepped ramp](materials-additive-manufacturing/mmm-mat-016/)
 - [Refining an orthogonal digital grid need not improve an edge-count length estimate](materials-additive-manufacturing/mmm-mat-018/)
+- [Orientation-sensitive vertical-adjacency proxy for connected miniature decorative pixel motifs](materials-additive-manufacturing/mmm-mat-024/)
+- [Area and perimeter do not determine minimum orthogonal raster-run fragmentation in a digital miniature motif](materials-additive-manufacturing/mmm-mat-028/)
+- [Three ideal orthographic silhouette masks need not identify voxel volume of a connected miniature motif](materials-additive-manufacturing/mmm-mat-031/)
+- [Total vertical adjacency and exact projected footprint can conceal an empty layer interface](materials-additive-manufacturing/mmm-mat-034/)
+- [Identical corner geometry can yield different nominal volumes under alternative triangulations](materials-additive-manufacturing/mmm-mat-039/)
+- [Closed edge counts and connectedness do not certify vertex-manifoldness in ideal triangle meshes](materials-additive-manufacturing/mmm-mat-040/)
 
 ### Materials mechanics
 
 - [Thickness uncertainty and ideal elastic compliance in miniaturized decorative material strips](materials-additive-manufacturing/mmm-mat-008/)
+- [Equal digital area, perimeter and bounding spans can conceal planar second moments](materials-additive-manufacturing/mmm-mat-035/)
 
 ### Manufacturing layout and resource efficiency
 
 - [Mixing in-plane orientations improves ideal miniature token layout: six exact grid certificates](materials-additive-manufacturing/mmm-mat-006/)
 - [When a replaceable miniature label saves material: an ideal volume break-even model](materials-additive-manufacturing/mmm-mat-007/)
 - [Modeling fixed material overhead and batch loss in miniature benign print jobs](materials-additive-manufacturing/mmm-mat-010/)
+- [Local layer travel minimization can miss a global endpoint tie-break: a finite miniature decorative-grid fixture](materials-additive-manufacturing/mmm-mat-026/)
+- [Equal partial-layer counts can hide unequal nominal material waste](materials-additive-manufacturing/mmm-mat-032/)
+- [Module orientation and nominal replacement area in miniature decorative tile layouts](materials-additive-manufacturing/mmm-mat-037/)
+- [An overlapping rectangle cover can underestimate the number of nonoverlapping modules in miniature decorative masks](materials-additive-manufacturing/mmm-mat-043/)
+- [The trade-off between part count and distinct module sizes in miniature decorative masks](materials-additive-manufacturing/mmm-mat-044/)
+
+## Chemistry
+
+### Stoichiometry and reaction-network models
+
+- [Net composition change does not identify gross transformation extent: an exact finite stoichiometric example](general-research/mmm-main-048/)
+
+## Physics and astronomy
+
+### Statistical mechanics and thermodynamics
+
+- [Minimum energy and canonical macrostate weight can rank differently: an exact finite threshold fixture](general-research/mmm-main-050/)
+- [Equal steady thermal resistance and total capacitance do not identify transient outlet delay](general-research/mmm-main-082/)
+
+### Astronomical inference
+
+- [Equal transit depth and total duration do not identify a straight-chord transit geometry](general-research/mmm-main-084/)
+
+## Ecology and evolutionary biology
+
+### Ecological sampling and resource assessment
+
+- [Unequal inclusion weights: exact bias–variance tradeoffs in a four-unit fisheries survey fixture](general-research/mmm-main-072/)
+
+### Behavior, population dynamics and persistence
+
+- [Population prevalence trajectories do not identify individual turnover: a Tinbergen-inspired distinction of evidence questions](general-research/mmm-main-087/)
+- [Identical local return dynamics do not identify the basin of persistence: finite-map certificates](general-research/mmm-main-091/)
+
+### Conservation planning
+
+- [Equal local and regional representation margins do not identify minimum reserve count: an exact six-feature fixture](general-research/mmm-main-090/)
+
+## Earth and environmental sciences
+
+### Geophysics and seismology
+
+- [Equal reflector depth and zero-offset travel time need not identify small-offset moveout curvature](general-research/mmm-main-086/)
+
+### Hydrology and water balance
+
+- [Equal rainfall multisets and terminal storage need not identify runoff in a capped water-balance model](general-research/mmm-main-088/)
 
 ---
 

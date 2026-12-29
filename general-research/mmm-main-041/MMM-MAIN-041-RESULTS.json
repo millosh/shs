@@ -1,0 +1,18 @@
+{
+  "both_signs_possible": 21,
+  "example_completions": 4,
+  "example_possible_contrasts": [
+    "-1/2",
+    "0",
+    "1/2"
+  ],
+  "example_report": [
+    0,
+    null,
+    0,
+    null
+  ],
+  "example_zero_imputation_contrast": "0",
+  "point_identified": 16,
+  "report_patterns": 81
+}

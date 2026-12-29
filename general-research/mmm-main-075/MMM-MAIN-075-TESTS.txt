@@ -1,0 +1,5 @@
+PASS: closed-form traces; both histograms; sign symmetry
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Two deterministic executions matched the supplied result JSON. Standalone assertion program completed successfully; no numbered test count was reported.
+PASS: closed-form traces; both histograms; sign symmetry

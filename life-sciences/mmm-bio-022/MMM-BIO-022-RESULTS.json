@@ -1,0 +1,126 @@
+{
+  "classes": 10,
+  "different_current_classes": 1,
+  "matrices": 42,
+  "reversible_and_nonreversible_classes": 1,
+  "rows": [
+    {
+      "current_numerator_histogram": {
+        "8": 6
+      },
+      "diag2_numerator": "(4, 4, 4, 4)"
+    },
+    {
+      "current_numerator_histogram": {
+        "6": 2
+      },
+      "diag2_numerator": "(4, 4, 5, 5)"
+    },
+    {
+      "current_numerator_histogram": {
+        "6": 2
+      },
+      "diag2_numerator": "(4, 5, 4, 5)"
+    },
+    {
+      "current_numerator_histogram": {
+        "6": 2
+      },
+      "diag2_numerator": "(4, 5, 5, 4)"
+    },
+    {
+      "current_numerator_histogram": {
+        "6": 2
+      },
+      "diag2_numerator": "(5, 4, 4, 5)"
+    },
+    {
+      "current_numerator_histogram": {
+        "6": 2
+      },
+      "diag2_numerator": "(5, 4, 5, 4)"
+    },
+    {
+      "current_numerator_histogram": {
+        "6": 2
+      },
+      "diag2_numerator": "(5, 5, 4, 4)"
+    },
+    {
+      "current_numerator_histogram": {
+        "4": 6
+      },
+      "diag2_numerator": "(5, 5, 5, 5)"
+    },
+    {
+      "current_numerator_histogram": {
+        "0": 3,
+        "4": 12
+      },
+      "diag2_numerator": "(6, 6, 6, 6)"
+    },
+    {
+      "current_numerator_histogram": {
+        "0": 3
+      },
+      "diag2_numerator": "(8, 8, 8, 8)"
+    }
+  ],
+  "witness": {
+    "high_current": 4,
+    "high_matrix": [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ]
+    ],
+    "key": "(6, 6, 6, 6)",
+    "low_current": 0,
+    "low_matrix": [
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        2
+      ]
+    ]
+  }
+}

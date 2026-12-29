@@ -1,0 +1,12 @@
+{
+  "connected_masks": 11506,
+  "area_perimeter_cells": 55,
+  "ambiguous_hole_cells": 15,
+  "maximum_hole_gap": 1,
+  "witness_area": 8,
+  "witness_perimeter": 16,
+  "witness_masks_by_hole_count": {
+    "0": 447,
+    "1": 1879
+  }
+}

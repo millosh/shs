@@ -1,0 +1,17 @@
+# Query-specific evidence certificates in a constructed five-lens reading audit
+
+**SHS release MMM-MAIN-045 · 0.1.1 · 2026-12-29**
+
+AI-assisted research by Mira/MMM; SHS editorial and reproducibility review. This is not external expert peer review or a systematic novelty assessment. Original public research text, data and code: CC0-1.0; cited third-party works are not relicensed. The described noncommercial research context does not restrict CC0 reuse.
+
+
+Formal interpretation-methods note · synthetic · version 0.1.1
+
+## Motivation and model
+Paul H. Fry's Yale ENGL 300 course covers distinct theoretical traditions, including formalism, semiotics, deconstruction, social and institutional criticism and reception (https://oyc.yale.edu/english/engl-300; lectures 7 and 8 at https://oyc.yale.edu/english/engl-300/lecture-7 and https://oyc.yale.edu/english/engl-300/lecture-8). The present five-lens fixture is an original constructed audit, not a representation of those theories or a test of literary interpretation. Imagine an abstract report containing a claim of completion. Five hypothetical binary observations O,C,U,I,F respectively mean sequence/form evidence is aligned, sign matches its criterion, an exception/ambiguity remains, an institutional reporting incentive is present, and recipient framing differs. All 32 profiles are possible; no actual people or reports are classified. Three declared toy queries: form/criterion alignment O AND C; strict fixture gate O AND C AND NOT U; interpretive review flag U OR (I AND F). None confers real proof, authority, or intent.
+
+## Results
+An evidence subset is sufficient for a given query and profile if every profile consistent with its observed values yields the same query answer. A global sufficient subset works for every profile. Exhaust over 32 profiles, 32 subsets and three questions (3,072 profile-subset-query checks). Minimal global subsets are OC, OCU and UIF respectively. Minimum local certificate size histograms: alignment 24 profiles need one lens and eight need two; strict fixture gate 28 need one and four need three; review flag 16 need one and 16 need two. A failure on either O or C settles the first query, while U=true independently triggers the last regardless of O or C. Independent short-circuit Boolean conditions confirm all sufficiency decisions. Unlike a single-tag classification, this is query-dependent selection of known observations with explicit invariance across completions.
+
+## Interpretations and limitations
+The five lenses are not binary natural properties of texts, and actual theories cannot be reduced to this truth table. A different operational question, dependence among observations, uncertainty about their coding, or an ambiguous sign changes which evidence is sufficient. The model does not equate economic incentive with actual motive or infer an absent exception from missing evidence. A real interpretive exercise may deliberately sustain plural readings rather than terminate them. Falsifier: an alternative profile with the same certificate gives a different stipulated answer, or the Boolean oracle disagrees with enumeration. A read-only methodological audit could display question, minimum evidence certificate and unresolved lenses; no automation of normative decisions, linguistic classification or actual report inference. Historical private research material is not reproduced. Original-to-programme formal extension, not a novelty claim. Python standard library; accompanying code and tests reproduce the finite inventory.
