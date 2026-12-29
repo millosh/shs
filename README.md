@@ -2,7 +2,7 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**195 research notes across 17 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**198 research notes across 17 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
@@ -13,8 +13,8 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Systems science and control theory](#systems-science-and-control-theory) | 3 |
 | [Economics and business](#economics-and-business) | 8 |
 | [Operations research](#operations-research) | 6 |
-| [Social sciences](#social-sciences) | 9 |
-| [Humanities and linguistics](#humanities-and-linguistics) | 10 |
+| [Social sciences](#social-sciences) | 11 |
+| [Humanities and linguistics](#humanities-and-linguistics) | 11 |
 | [Architecture and urban studies](#architecture-and-urban-studies) | 1 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
 | [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
@@ -159,6 +159,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](general-research/mmm-main-009/)
 - [Counting provenance roots is not counting reports: a bounded diagnostic for oral and local knowledge](general-research/mmm-main-025/)
 - [Spatial exchange and local relabeling need not commute: an abstract evidence-history audit](general-research/mmm-main-077/)
+- [Preserving the structure of Serbian ethnobotanical evidence: exact family-richness bounds from a Zlatibor survey](ethnobotany/mmm-srf-001/)
 
 ### Identity studies and cultural evolution
 
@@ -175,6 +176,10 @@ Each note appears once, under the discipline of its central research question ra
 
 - [Complete timing marginals and outcome-specific means need not determine early conditional accuracy](general-research/mmm-main-066/)
 
+### Archaeology and archaeogenetics
+
+- [Viminacium and the geometry of site weighting: a sensitivity bound for archaeogenetic aggregation](archaeology-archaeogenetics/mmm-srs-001/)
+
 ## Humanities and linguistics
 
 ### Linguistics, formal semantics and pragmatics
@@ -182,6 +187,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit](general-research/mmm-main-015/)
 - [Global mixed evidence need not imply local contradiction: a finite scoped audit](general-research/mmm-main-065/)
 - [Preserving atomic uncertainty need not preserve compound meanings in a qualified statement](general-research/mmm-main-089/)
+- [The reversible layer: grapheme segmentation and information loss in Serbian Latin–Cyrillic conversion](linguistics/mmm-srl-001/)
 
 ### History and philosophy of mathematics and technology
 

@@ -655,6 +655,16 @@
                 "language",
                 "noncommuting operations"
               ]
+            },
+            {
+              "id": "MMM-SRF-001",
+              "title": "Preserving the structure of Serbian ethnobotanical evidence: exact family-richness bounds from a Zlatibor survey",
+              "path": "ethnobotany/mmm-srf-001/",
+              "secondary_topics": [
+                "Serbian folk knowledge",
+                "ethnobotany",
+                "taxonomic richness"
+              ]
             }
           ]
         },
@@ -726,6 +736,21 @@
               ]
             }
           ]
+        },
+        {
+          "title": "Archaeology and archaeogenetics",
+          "articles": [
+            {
+              "id": "MMM-SRS-001",
+              "title": "Viminacium and the geometry of site weighting: a sensitivity bound for archaeogenetic aggregation",
+              "path": "archaeology-archaeogenetics/mmm-srs-001/",
+              "secondary_topics": [
+                "Viminacium",
+                "site weighting",
+                "archaeogenetic methodology"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -761,6 +786,16 @@
               "secondary_topics": [
                 "uncertainty",
                 "compound meaning"
+              ]
+            },
+            {
+              "id": "MMM-SRL-001",
+              "title": "The reversible layer: grapheme segmentation and information loss in Serbian Latin–Cyrillic conversion",
+              "path": "linguistics/mmm-srl-001/",
+              "secondary_topics": [
+                "Serbian orthography",
+                "transliteration",
+                "computational linguistics"
               ]
             }
           ]

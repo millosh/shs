@@ -1,0 +1,18 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.056s
+
+OK
+
+Exact output reproduced twice.
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Both executions produced byte-identical declared result JSON. 3 numbered tests passed; separate SHS arithmetic cross-check passed.
+test_analytical_extrema (__main__.Checks.test_analytical_extrema) ... ok
+test_partition_count_independent (__main__.Checks.test_partition_count_independent) ... ok
+test_witnesses (__main__.Checks.test_witnesses) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.052s
+
+OK

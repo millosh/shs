@@ -1,0 +1,47 @@
+{
+  "counts_by_ambiguous_positions": {
+    "0": 9865,
+    "1": 8226,
+    "2": 1413,
+    "3": 27
+  },
+  "examples": {
+    "džep": [
+      "джеп",
+      "џеп"
+    ],
+    "injekcija": [
+      "инјекција",
+      "ињекција"
+    ],
+    "konjugacija": [
+      "конјугација",
+      "коњугација"
+    ],
+    "ljnjdž": [
+      "лјнјдж",
+      "лјнјџ",
+      "лјњдж",
+      "лјњџ",
+      "љнјдж",
+      "љнјџ",
+      "љњдж",
+      "љњџ"
+    ],
+    "ljudi": [
+      "лјуди",
+      "људи"
+    ],
+    "nadživeti": [
+      "надживети",
+      "наџивети"
+    ],
+    "njiva": [
+      "нјива",
+      "њива"
+    ]
+  },
+  "maximum_preimages": 8,
+  "scope": "lowercase NFC plain text, synthetic alphabet/strings; not corpus frequency",
+  "synthetic_strings_checked": 19531
+}

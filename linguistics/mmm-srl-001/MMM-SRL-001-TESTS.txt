@@ -1,0 +1,20 @@
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.011s
+
+OK
+
+Exact output reproduced twice.
+
+SHS independent execution, 2026-12-29 (Python 3.12.16):
+Both executions produced byte-identical declared result JSON. 5 numbered tests passed; separate SHS arithmetic cross-check passed.
+test_alphabet (__main__.Checks.test_alphabet) ... ok
+test_bit_selection (__main__.Checks.test_bit_selection) ... ok
+test_disjointness (__main__.Checks.test_disjointness) ... ok
+test_independent_forward_enumeration (__main__.Checks.test_independent_forward_enumeration) ... ok
+test_known_forms (__main__.Checks.test_known_forms) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
