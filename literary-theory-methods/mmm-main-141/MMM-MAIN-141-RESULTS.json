@@ -1,0 +1,14 @@
+{
+  "formal_repeated_subject": [
+    true,
+    false
+  ],
+  "assignments": 18,
+  "strict_prior_eligibility": {
+    "00": 8,
+    "01": 1,
+    "10": 7,
+    "11": 2
+  },
+  "no_causal_attribution": true
+}

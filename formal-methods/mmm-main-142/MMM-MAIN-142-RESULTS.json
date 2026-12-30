@@ -1,0 +1,82 @@
+{
+  "scope": "exact full three-bit cube, uniform distribution, unit queries, known Boolean target",
+  "functions": 256,
+  "histogram": [
+    {
+      "fixed": 0,
+      "adaptive_worst": 0,
+      "adaptive_expected": "0",
+      "count": 2
+    },
+    {
+      "fixed": 1,
+      "adaptive_worst": 1,
+      "adaptive_expected": "1",
+      "count": 6
+    },
+    {
+      "fixed": 2,
+      "adaptive_worst": 2,
+      "adaptive_expected": "3/2",
+      "count": 24
+    },
+    {
+      "fixed": 2,
+      "adaptive_worst": 2,
+      "adaptive_expected": "2",
+      "count": 6
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 2,
+      "adaptive_expected": "2",
+      "count": 24
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 3,
+      "adaptive_expected": "7/4",
+      "count": 64
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 3,
+      "adaptive_expected": "2",
+      "count": 24
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 3,
+      "adaptive_expected": "9/4",
+      "count": 48
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 3,
+      "adaptive_expected": "5/2",
+      "count": 40
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 3,
+      "adaptive_expected": "11/4",
+      "count": 16
+    },
+    {
+      "fixed": 3,
+      "adaptive_worst": 3,
+      "adaptive_expected": "3",
+      "count": 2
+    }
+  ],
+  "worst_improved": 24,
+  "expected_improved": 240,
+  "multiplexer": {
+    "truth_table": 216,
+    "fixed_worst_total": [
+      3,
+      2,
+      16
+    ]
+  }
+}

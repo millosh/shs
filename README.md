@@ -2,22 +2,22 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**316 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**348 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
 | Research field | Notes |
 | :--- | ---: |
-| [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 14 |
-| [Computing and information science](#computing-and-information-science) | 28 |
-| [Systems science and control theory](#systems-science-and-control-theory) | 5 |
+| [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 15 |
+| [Computing and information science](#computing-and-information-science) | 31 |
+| [Systems science and control theory](#systems-science-and-control-theory) | 14 |
 | [Economics and business](#economics-and-business) | 9 |
-| [Operations research](#operations-research) | 6 |
-| [Social sciences](#social-sciences) | 31 |
-| [Humanities and linguistics](#humanities-and-linguistics) | 41 |
-| [Architecture and urban studies](#architecture-and-urban-studies) | 2 |
+| [Operations research](#operations-research) | 9 |
+| [Social sciences](#social-sciences) | 39 |
+| [Humanities and linguistics](#humanities-and-linguistics) | 46 |
+| [Architecture and urban studies](#architecture-and-urban-studies) | 3 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
-| [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
+| [Research methodology and epistemology](#research-methodology-and-epistemology) | 11 |
 | [Molecular and cellular biology](#molecular-and-cellular-biology) | 42 |
 | [Microbiology](#microbiology) | 35 |
 | [Materials science and engineering](#materials-science-and-engineering) | 71 |
@@ -25,7 +25,7 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Physics and astronomy](#physics-and-astronomy) | 3 |
 | [Ecology and evolutionary biology](#ecology-and-evolutionary-biology) | 4 |
 | [Earth and environmental sciences](#earth-and-environmental-sciences) | 4 |
-| [Engineering and applied sciences](#engineering-and-applied-sciences) | 5 |
+| [Engineering and applied sciences](#engineering-and-applied-sciences) | 6 |
 
 Each note appears once, under the discipline of its central research question rather than its originating project or computational method. Cross-disciplinary topics are recorded in the [machine-readable research catalog](research-index.json).
 
@@ -42,6 +42,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Preserving relative timing under abstraction: a finite orbit-counting reference](general-research/mmm-main-004/)
 - [Sparse cadence can conceal distinct periodic time scales: an exact finite audit](general-research/mmm-main-069/)
 - [Degree sequence and triangle count do not identify spanning-tree multiplicity: an exhaustive six-vertex audit](general-research/mmm-main-078/)
+- [Equal total variation does not determine squared increments in finite movement traces](exercise-movement-methods/mmm-main-126/)
 
 ### Decision theory and uncertainty
 
@@ -106,10 +107,13 @@ Each note appears once, under the discipline of its central research question ra
 
 - [Observation memory does not confer authority: an inert finite observer–permit model](general-research/mmm-main-049/)
 - [Nominal-time eligibility and interval-robust eligibility under an abstract scoped federation](distributed-systems/mmm-main-109/)
+- [Scope-preserving refusal in an abstract consent model](systems-science/mmm-main-127/)
 
 ### Algorithms and incremental computation
 
 - [Static dependency reachability versus value-sensitive incremental evaluation](computer-science/mmm-main-106/)
+- [Final success does not certify a chosen intermediate contract: finite map audit](formal-methods/mmm-main-129/)
+- [Fixed evidence sets versus adaptive exact certification on the three-bit cube](formal-methods/mmm-main-142/)
 
 ## Systems science and control theory
 
@@ -120,6 +124,18 @@ Each note appears once, under the discipline of its central research question ra
 - [Single-loss agreement does not identify double-loss output in monotone four-input truth tables](general-research/mmm-main-079/)
 - [Delivery and freshness differ: a bounded cybernetic observer model with a negative result](cybernetics/mmm-main-097/)
 - [Order-invariant terminal residual versus order-sensitive transient summary](systems-science/mmm-main-111/)
+
+### Aggregation and joint structure
+
+- [Fixed second moments of paired components can conceal a high-output tail](systems-science/mmm-main-113/)
+- [Reciprocal local maintenance and the boundary of abstract closure: a five-vertex permutation fixture](systems-science/mmm-main-115/)
+- [Pooled role coverage versus local autonomy in a finite incidence model](systems-science/mmm-main-117/)
+- [Fixed local relation counts do not locate conflict within a cooperative grouping](systems-science/mmm-main-119/)
+- [Member-weighted and group-weighted prevalence in finite partitions](systems-science/mmm-main-121/)
+- [Equal task redundancy does not identify contextual substitute differentiation](systems-science/mmm-main-123/)
+- [The ideal context-maximum advantage does not identify the variance of a fixed mixture](systems-science/mmm-main-125/)
+- [A fixed whole-system gross flow and local balances need not determine a subsystem's gross crossing](systems-science/mmm-main-131/)
+- [Marginal function maintenance counts do not identify contextual signature diversity](systems-science/mmm-main-133/)
 
 ## Economics and business
 
@@ -156,6 +172,8 @@ Each note appears once, under the discipline of its central research question ra
 
 - [A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit](general-research/mmm-main-012/)
 - [Minimum aggregate task time need not minimize peak assigned load](general-research/mmm-main-026/)
+- [Availability margins do not determine minimum continuity breaks](care-access-methods/mmm-main-130/)
+- [Equal job workloads and station totals do not identify minimum two-stage makespan](industrial-engineering/mmm-main-138/)
 
 ### Network flows, resilience and resource planning
 
@@ -163,6 +181,7 @@ Each note appears once, under the discipline of its central research question ra
 - [How much does a surviving service cost?](systems/mad-resilient-lease-cost.md)
 - [A cumulative resource budget cannot determine feasibility under capped replenishment](general-research/mmm-main-044/)
 - [Local alternative partners do not certify a feasible simultaneous reassignment](general-research/mmm-main-083/)
+- [Equal interruption counts and total interruption time do not identify the longest interruption](resilience-methods/mmm-main-134/)
 
 ## Social sciences
 
@@ -182,6 +201,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Year-level documentation chronology for three Serbian intangible-heritage entries](ethnology/mmm-srf-009/)
 - [Document role and language labels in three Serbian intangible-heritage nomination listings](ethnology/mmm-srf-010/)
 - [Reported ethnobotanical richness alone cannot identify cross-survey taxonomic overlap](ethnobotany/mmm-srf-011/)
+- [Similarity and undirected contact-component summaries do not determine minimum origin count in an abstract history model](anthropology-methods/mmm-main-135/)
 
 ### Identity studies and cultural evolution
 
@@ -193,10 +213,14 @@ Each note appears once, under the discipline of its central research question ra
 
 - [An identical majority rule can yield distinct outcomes under different agendas](general-research/mmm-main-017/)
 - [Mandate coverage does not establish separation-of-duties feasibility](general-research/mmm-main-047/)
+- [Winning-coalition size distributions do not identify individual swing power: a finite weighted-voting example](political-science/mmm-main-116/)
+- [Collective declared scope and independently retained implementation authority](political-institutional-methods/mmm-main-143/)
 
 ### Psychology and cognitive science
 
 - [Complete timing marginals and outcome-specific means need not determine early conditional accuracy](general-research/mmm-main-066/)
+- [Equal study counts, divergent objective and retention-horizon schedules](education-learning-sciences/mmm-main-112/)
+- [Computational equivalence versus algorithmic evaluation burden in a finite conjunction fixture](cognitive-science-methods/mmm-main-137/)
 
 ### Archaeology and archaeogenetics
 
@@ -207,6 +231,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Recovery sensitivity and direction ambiguity in archaeological assemblage comparison](archaeology/mmm-srs-009/)
 - [Pooled chronological bin counts can conceal shared temporal occupancy across archaeological contexts](archaeology/mmm-srs-010/)
 - [Equal abstract spatial coverage does not identify intersection of contextual observation windows](archaeology/mmm-srs-011/)
+- [Stratigraphic rank envelopes need not identify the number of compatible relative sequences](archaeology/mmm-main-118/)
 
 ### Historical demography
 
@@ -214,6 +239,11 @@ Each note appears once, under the discipline of its central research question ra
 - [What five-year age bins identify about an under-18 population share: Serbia, 2002 and 2022](historical-demography/mmm-srs-006/)
 - [Household prevalence versus resident prevalence of one-person households in Serbia: a rounding-bounded contrast](historical-demography/mmm-srs-007/)
 - [Population-size and reported literacy-rate components of aggregate count change, Serbia 2011–2022](historical-demography/mmm-srs-008/)
+- [Fixed margins and immobility do not determine long-range mobility: an exact contingency-table fixture](sociology-demography/mmm-main-114/)
+
+### Media and communication methods
+
+- [Equal outlet and topic margins do not identify within-outlet topic diversity](communication-media-studies/mmm-main-122/)
 
 ## Humanities and linguistics
 
@@ -249,12 +279,14 @@ Each note appears once, under the discipline of its central research question ra
 - [Person and ordinary Number among Serbian SET possessive-number annotations: sharp margin-only contrast bounds](linguistics/mmm-srl-025/)
 - [Serbian SET Voice annotation: passive-label share depends on part-of-speech eligibility](linguistics/mmm-srl-026/)
 - [Marginal Definite, Number and Degree counts do not certify conditional feature association in Serbian SET](linguistics/mmm-srl-027/)
+- [Minimum unit edit distance need not identify a speech-recognition error decomposition](speech-language-technologies/mmm-main-128/)
 
 ### History and philosophy of mathematics and technology
 
 - [Doctoral genealogy is not philosophical contact: a bounded source-typed Turing case study](general-research/mmm-main-033/)
 - [A historical energy-transmission patent is documentary evidence, not an efficiency measurement](general-research/mmm-main-035/)
 - [Observation-preserving transformations need not preserve the distinctions being observed](general-research/mmm-main-085/)
+- [Century transitions defeat a year-constant Julian–Gregorian date offset](religious-studies/mmm-main-120/)
 
 ### Musicology and listening evaluation
 
@@ -268,10 +300,13 @@ Each note appears once, under the discipline of its central research question ra
 - [Witness-level role-lens uncertainty in comparative oral-ballad scholarship](general-research/mmm-main-055/)
 - [Voluntary cooperation and the fragility of available joint proposals](literature-and-cooperation/mmm-main-101/)
 - [Collection dates, derivative publication dates and a conditional bound on an oral origin](folklore-and-historiography/mmm-main-103/)
+- [Transformation traces versus reachable alternatives: a finite audit inspired by technologies of the self](philosophy-methods/mmm-main-139/)
+- [Dual reading of a constructed satire: formal recurrence and temporal eligibility are separate evidence](literary-theory-methods/mmm-main-141/)
 
 ### Art history and computational art
 
 - [When transition tallies identify maximum dwell length: an abstract temporal-annotation boundary](computational-art/mmm-main-107/)
+- [Local contrast does not identify bilateral symmetry in a finite visual layout](design-visual-methods/mmm-main-124/)
 
 ## Architecture and urban studies
 
@@ -279,6 +314,7 @@ Each note appears once, under the discipline of its central research question ra
 
 - [Landmark distinguishability and loss tolerance in idealized spatial graphs](general-research/mmm-main-006/)
 - [Equal facility centroids and bounding spans do not identify worst-case grid proximity](general-research/mmm-main-092/)
+- [Two-radius proximity coverage is not determined by first-radius coverage and interface size](urban-regional-planning/mmm-main-132/)
 
 ## Legal studies and informatics
 
@@ -301,6 +337,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Position balance alone does not certify first-order predecessor balance: a four-label exact sensory-methods audit](general-research/mmm-main-074/)
 - [Temporal coupling tightens a bracketed measurement-drift contrast: an exact finite audit](general-research/mmm-main-076/)
 - [Observed consequences and unobserved alternatives: an exact finite counterfactual score audit](general-research/mmm-main-081/)
+- [Equal verification margins versus paired cross-check redundancy: a four-by-four cycle census](research-methods/mmm-main-136/)
 
 ### Research governance and communication
 
@@ -556,6 +593,7 @@ Each note appears once, under the discipline of its central research question ra
 ### Chemical and process engineering
 
 - [A finite counterexample to order-independent conservative mixing](chemical-process-engineering/mmm-main-100/)
+- [Equal feed grade and bulk yield do not identify component recovery across heterogeneous packets](mineral-processing-methods/mmm-main-140/)
 
 ### Energy systems engineering
 

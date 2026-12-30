@@ -1,0 +1,25 @@
+{
+  "objectives_by_delay": {
+    "0": {
+      "min_optimum": "277/512",
+      "min_schedules": [
+        "AABBBAAB"
+      ],
+      "sum_optimum": "18083/16384",
+      "sum_schedules": [
+        "BBAABAAB"
+      ]
+    },
+    "3": {
+      "min_optimum": "85/1024",
+      "min_schedules": [
+        "AAAABBBB"
+      ],
+      "sum_optimum": "88483/262144",
+      "sum_schedules": [
+        "BBBAABAA"
+      ]
+    }
+  },
+  "schedules": 70
+}

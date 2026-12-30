@@ -1,0 +1,21 @@
+{
+  "states": 512,
+  "counts": {
+    "global_false_negatives": 768,
+    "localonly_false_negatives": 96,
+    "global_local_false_negatives": 672,
+    "global_affected_states": 404,
+    "localonly_affected_states": 96
+  },
+  "joint_histogram": {
+    "0,0": 108,
+    "1,0": 132,
+    "1,1": 12,
+    "2,0": 132,
+    "2,1": 36,
+    "3,0": 44,
+    "3,1": 36,
+    "4,1": 12
+  },
+  "false_acceptances": 0
+}

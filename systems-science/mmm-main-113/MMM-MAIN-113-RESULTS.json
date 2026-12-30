@@ -1,0 +1,48 @@
+{
+  "cross_product_classes": 11,
+  "first_ambiguous_cross_product": 7,
+  "pairings": 24,
+  "tail_ambiguous_classes": 3,
+  "tail_values": [
+    0,
+    1
+  ],
+  "witness_pairings": [
+    {
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "tail": 0
+    },
+    {
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "tail": 1
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "tail": 0
+    },
+    {
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "tail": 1
+    }
+  ]
+}

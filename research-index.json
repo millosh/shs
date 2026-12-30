@@ -38,6 +38,16 @@
                 "spanning trees",
                 "graph invariants"
               ]
+            },
+            {
+              "id": "MMM-MAIN-126",
+              "title": "Equal total variation does not determine squared increments in finite movement traces",
+              "path": "exercise-movement-methods/mmm-main-126/",
+              "secondary_topics": [
+                "movement traces",
+                "total variation",
+                "squared increments"
+              ]
             }
           ]
         },
@@ -437,6 +447,16 @@
                 "interval overlap",
                 "robust eligibility"
               ]
+            },
+            {
+              "id": "MMM-MAIN-127",
+              "title": "Scope-preserving refusal in an abstract consent model",
+              "path": "systems-science/mmm-main-127/",
+              "secondary_topics": [
+                "consent scope",
+                "independent authorizations",
+                "finite oracle"
+              ]
             }
           ]
         },
@@ -451,6 +471,25 @@
                 "change propagation",
                 "Boolean DAG",
                 "cache validity"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-129",
+              "title": "Final success does not certify a chosen intermediate contract: finite map audit",
+              "path": "formal-methods/mmm-main-129/",
+              "secondary_topics": [
+                "Hoare assertions",
+                "composition",
+                "local contract"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-142",
+              "title": "Fixed evidence sets versus adaptive exact certification on the three-bit cube",
+              "path": "formal-methods/mmm-main-142/",
+              "secondary_topics": [
+                "Boolean decision trees",
+                "adaptive certification"
               ]
             }
           ]
@@ -509,6 +548,95 @@
                 "terminal invariant",
                 "transient trajectories",
                 "scalar composition"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aggregation and joint structure",
+          "articles": [
+            {
+              "id": "MMM-MAIN-113",
+              "title": "Fixed second moments of paired components can conceal a high-output tail",
+              "path": "systems-science/mmm-main-113/",
+              "secondary_topics": [
+                "paired covariance",
+                "threshold tail"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-115",
+              "title": "Reciprocal local maintenance and the boundary of abstract closure: a five-vertex permutation fixture",
+              "path": "systems-science/mmm-main-115/",
+              "secondary_topics": [
+                "constraint closure",
+                "strongly connected components"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-117",
+              "title": "Pooled role coverage versus local autonomy in a finite incidence model",
+              "path": "systems-science/mmm-main-117/",
+              "secondary_topics": [
+                "pooled roles",
+                "local autonomy",
+                "incidence"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-119",
+              "title": "Fixed local relation counts do not locate conflict within a cooperative grouping",
+              "path": "systems-science/mmm-main-119/",
+              "secondary_topics": [
+                "cooperation",
+                "grouping",
+                "matching"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-121",
+              "title": "Member-weighted and group-weighted prevalence in finite partitions",
+              "path": "systems-science/mmm-main-121/",
+              "secondary_topics": [
+                "weighted prevalence",
+                "aggregation levels"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-123",
+              "title": "Equal task redundancy does not identify contextual substitute differentiation",
+              "path": "systems-science/mmm-main-123/",
+              "secondary_topics": [
+                "degeneracy",
+                "contextual capability profiles"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-125",
+              "title": "The ideal context-maximum advantage does not identify the variance of a fixed mixture",
+              "path": "systems-science/mmm-main-125/",
+              "secondary_topics": [
+                "mixture variance",
+                "upper envelope"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-131",
+              "title": "A fixed whole-system gross flow and local balances need not determine a subsystem's gross crossing",
+              "path": "systems-science/mmm-main-131/",
+              "secondary_topics": [
+                "gross and net flow",
+                "nested boundaries"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-133",
+              "title": "Marginal function maintenance counts do not identify contextual signature diversity",
+              "path": "systems-science/mmm-main-133/",
+              "secondary_topics": [
+                "robustness",
+                "contexts",
+                "signature diversity"
               ]
             }
           ]
@@ -657,6 +785,24 @@
                 "labor economics",
                 "load balancing"
               ]
+            },
+            {
+              "id": "MMM-MAIN-130",
+              "title": "Availability margins do not determine minimum continuity breaks",
+              "path": "care-access-methods/mmm-main-130/",
+              "secondary_topics": [
+                "continuity",
+                "time-slot eligibility"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-138",
+              "title": "Equal job workloads and station totals do not identify minimum two-stage makespan",
+              "path": "industrial-engineering/mmm-main-138/",
+              "secondary_topics": [
+                "two-stage flow shop",
+                "makespan"
+              ]
             }
           ]
         },
@@ -699,6 +845,15 @@
               "secondary_topics": [
                 "bipartite matching",
                 "mutualistic networks"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-134",
+              "title": "Equal interruption counts and total interruption time do not identify the longest interruption",
+              "path": "resilience-methods/mmm-main-134/",
+              "secondary_topics": [
+                "continuity",
+                "interruption durations"
               ]
             }
           ]
@@ -850,6 +1005,16 @@
                 "taxonomic overlap",
                 "Jaccard bounds"
               ]
+            },
+            {
+              "id": "MMM-MAIN-135",
+              "title": "Similarity and undirected contact-component summaries do not determine minimum origin count in an abstract history model",
+              "path": "anthropology-methods/mmm-main-135/",
+              "secondary_topics": [
+                "comparative method",
+                "contact graphs",
+                "origin bounds"
+              ]
             }
           ]
         },
@@ -905,6 +1070,26 @@
                 "separation of duties",
                 "assignment"
               ]
+            },
+            {
+              "id": "MMM-MAIN-116",
+              "title": "Winning-coalition size distributions do not identify individual swing power: a finite weighted-voting example",
+              "path": "political-science/mmm-main-116/",
+              "secondary_topics": [
+                "weighted voting",
+                "swing power",
+                "coalition histogram"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-143",
+              "title": "Collective declared scope and independently retained implementation authority",
+              "path": "political-institutional-methods/mmm-main-143/",
+              "secondary_topics": [
+                "nonalignment",
+                "declared scope",
+                "implementation"
+              ]
             }
           ]
         },
@@ -918,6 +1103,26 @@
               "secondary_topics": [
                 "response time",
                 "conditional accuracy"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-112",
+              "title": "Equal study counts, divergent objective and retention-horizon schedules",
+              "path": "education-learning-sciences/mmm-main-112/",
+              "secondary_topics": [
+                "distributed practice",
+                "schedule objective",
+                "retention horizon"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-137",
+              "title": "Computational equivalence versus algorithmic evaluation burden in a finite conjunction fixture",
+              "path": "cognitive-science-methods/mmm-main-137/",
+              "secondary_topics": [
+                "Marr levels",
+                "algorithmic evaluation",
+                "conjunction"
               ]
             }
           ]
@@ -994,6 +1199,16 @@
                 "window intersection",
                 "sampling abstraction"
               ]
+            },
+            {
+              "id": "MMM-MAIN-118",
+              "title": "Stratigraphic rank envelopes need not identify the number of compatible relative sequences",
+              "path": "archaeology/mmm-main-118/",
+              "secondary_topics": [
+                "stratigraphic sequence",
+                "partial orders",
+                "linear extensions"
+              ]
             }
           ]
         },
@@ -1038,6 +1253,30 @@
                 "literacy classification",
                 "aggregate census",
                 "arithmetic decomposition"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-114",
+              "title": "Fixed margins and immobility do not determine long-range mobility: an exact contingency-table fixture",
+              "path": "sociology-demography/mmm-main-114/",
+              "secondary_topics": [
+                "mobility",
+                "contingency table",
+                "long-range transitions"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Media and communication methods",
+          "articles": [
+            {
+              "id": "MMM-MAIN-122",
+              "title": "Equal outlet and topic margins do not identify within-outlet topic diversity",
+              "path": "communication-media-studies/mmm-main-122/",
+              "secondary_topics": [
+                "content diversity",
+                "conditional entropy"
               ]
             }
           ]
@@ -1347,6 +1586,16 @@
                 "Definite annotation",
                 "conditional association"
               ]
+            },
+            {
+              "id": "MMM-MAIN-128",
+              "title": "Minimum unit edit distance need not identify a speech-recognition error decomposition",
+              "path": "speech-language-technologies/mmm-main-128/",
+              "secondary_topics": [
+                "speech recognition",
+                "edit distance",
+                "alignment"
+              ]
             }
           ]
         },
@@ -1380,6 +1629,15 @@
               "secondary_topics": [
                 "comparative philosophy",
                 "information loss"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-120",
+              "title": "Century transitions defeat a year-constant Julian–Gregorian date offset",
+              "path": "religious-studies/mmm-main-120/",
+              "secondary_topics": [
+                "calendars",
+                "documentary date normalization"
               ]
             }
           ]
@@ -1457,6 +1715,26 @@
                 "textual chronology",
                 "historical evidence"
               ]
+            },
+            {
+              "id": "MMM-MAIN-139",
+              "title": "Transformation traces versus reachable alternatives: a finite audit inspired by technologies of the self",
+              "path": "philosophy-methods/mmm-main-139/",
+              "secondary_topics": [
+                "Foucault",
+                "transformation trace",
+                "graph reachability"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-141",
+              "title": "Dual reading of a constructed satire: formal recurrence and temporal eligibility are separate evidence",
+              "path": "literary-theory-methods/mmm-main-141/",
+              "secondary_topics": [
+                "satire",
+                "formal recurrence",
+                "temporal eligibility"
+              ]
             }
           ]
         },
@@ -1471,6 +1749,16 @@
                 "temporal annotation",
                 "transition counts",
                 "dwell length"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-124",
+              "title": "Local contrast does not identify bilateral symmetry in a finite visual layout",
+              "path": "design-visual-methods/mmm-main-124/",
+              "secondary_topics": [
+                "visual layout",
+                "reflection",
+                "local contrast"
               ]
             }
           ]
@@ -1502,6 +1790,16 @@
                 "accessibility",
                 "covering radius",
                 "synthetic geography"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-132",
+              "title": "Two-radius proximity coverage is not determined by first-radius coverage and interface size",
+              "path": "urban-regional-planning/mmm-main-132/",
+              "secondary_topics": [
+                "proximity",
+                "grid coverage",
+                "transport accessibility"
               ]
             }
           ]
@@ -1636,6 +1934,16 @@
               "secondary_topics": [
                 "counterfactuals",
                 "regret"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-136",
+              "title": "Equal verification margins versus paired cross-check redundancy: a four-by-four cycle census",
+              "path": "research-methods/mmm-main-136/",
+              "secondary_topics": [
+                "reproducibility",
+                "check redundancy",
+                "evidence matrices"
               ]
             }
           ]
@@ -3233,6 +3541,16 @@
                 "conservative mixing",
                 "pair averaging",
                 "variance"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-140",
+              "title": "Equal feed grade and bulk yield do not identify component recovery across heterogeneous packets",
+              "path": "mineral-processing-methods/mmm-main-140/",
+              "secondary_topics": [
+                "component accounting",
+                "recovery",
+                "covariance"
               ]
             }
           ]
