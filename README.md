@@ -2,7 +2,7 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**268 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**284 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
@@ -20,7 +20,7 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
 | [Molecular and cellular biology](#molecular-and-cellular-biology) | 34 |
 | [Microbiology](#microbiology) | 27 |
-| [Materials science and engineering](#materials-science-and-engineering) | 55 |
+| [Materials science and engineering](#materials-science-and-engineering) | 71 |
 | [Chemistry](#chemistry) | 1 |
 | [Physics and astronomy](#physics-and-astronomy) | 3 |
 | [Ecology and evolutionary biology](#ecology-and-evolutionary-biology) | 4 |
@@ -392,6 +392,11 @@ Each note appears once, under the discipline of its central research question ra
 - [Checkerboard balance and tileability of a tiny decorative digital mask](materials-additive-manufacturing/mmm-mat-051/)
 - [Identical digital plaque area and perimeter can conceal exterior ligament width](materials-additive-manufacturing/mmm-mat-052/)
 - [Initially detachable tiles do not identify connected disassembly paths](materials-additive-manufacturing/mmm-mat-055/)
+- [Equal digital area and perimeter do not identify central-mirror completion cost](materials-additive-manufacturing/mmm-mat-056/)
+- [Equal virtual mask area, perimeter and span do not determine minimum one-step marker coverage](materials-additive-manufacturing/mmm-mat-065/)
+- [Equal digital perimeter and spans do not fix straight-strip packing capacity](materials-additive-manufacturing/mmm-mat-066/)
+- [Pair separation and periodic pitch of repeated six-cell decorative motifs: a bounded grid result](materials-additive-manufacturing/mmm-mat-069/)
+- [Marker-site separation capacity is not identified by area, perimeter and orthogonal spans](materials-additive-manufacturing/mmm-mat-071/)
 
 ### Dimensional metrology, tolerances and assembly
 
@@ -426,6 +431,17 @@ Each note appears once, under the discipline of its central research question ra
 - [Traversal-dependent label transitions in miniature decorative digital markers](materials-additive-manufacturing/mmm-mat-050/)
 - [Equal digital volume, exposed area and bounding box can conceal minimum orientation contact](materials-additive-manufacturing/mmm-mat-053/)
 - [Equal digital perimeter can conceal directional raster-run counts in small decorative masks](materials-additive-manufacturing/mmm-mat-054/)
+- [A bounded negative result: perimeter identifies complete two-by-two patches in six-cell connected motifs](materials-additive-manufacturing/mmm-mat-057/)
+- [Radial spread is not determined by area, boundary length, bounding spans and centroid in a small digital-mask family](materials-additive-manufacturing/mmm-mat-058/)
+- [Largest completely occupied rectangle is not determined by small-mask area, perimeter and spans](materials-additive-manufacturing/mmm-mat-059/)
+- [Virtual decorative outlines: perimeter and spans do not identify boundary turn count](materials-additive-manufacturing/mmm-mat-060/)
+- [Equal decorative mask area, perimeter and spans do not identify convex-hull area](materials-additive-manufacturing/mmm-mat-061/)
+- [Fixed axis-aligned summaries can conceal diagonal bounding-box area in virtual decorative masks](materials-additive-manufacturing/mmm-mat-062/)
+- [Equal perimeter and axial spans do not determine virtual mask graph diameter](materials-additive-manufacturing/mmm-mat-063/)
+- [Single-pass adjacency traversal of decorative virtual masks at fixed perimeter and spans](materials-additive-manufacturing/mmm-mat-064/)
+- [Equal digital perimeter and bounding spans need not fix orthogonally convex completion cost](materials-additive-manufacturing/mmm-mat-067/)
+- [A removal-side identifiability result for six-cell decorative grid motifs](materials-additive-manufacturing/mmm-mat-068/)
+- [Equal decorative-mask area, perimeter and spans do not identify maximal quarter-turn overlap](materials-additive-manufacturing/mmm-mat-070/)
 
 ### Materials mechanics
 

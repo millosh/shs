@@ -1,0 +1,116 @@
+{
+  "scope": "all connected six-cell subsets of 4x4; each marker consumes one cell, no two markers orthogonally adjacent",
+  "masks": 496,
+  "summary_classes": 10,
+  "ambiguous_classes": 8,
+  "histograms": [
+    {
+      "width_height_perimeter": [
+        2,
+        3,
+        10
+      ],
+      "marker_capacity_counts": {
+        "3": 6
+      }
+    },
+    {
+      "width_height_perimeter": [
+        2,
+        4,
+        12
+      ],
+      "marker_capacity_counts": {
+        "3": 18,
+        "4": 6
+      }
+    },
+    {
+      "width_height_perimeter": [
+        2,
+        4,
+        14
+      ],
+      "marker_capacity_counts": {
+        "3": 18,
+        "4": 12
+      }
+    },
+    {
+      "width_height_perimeter": [
+        3,
+        2,
+        10
+      ],
+      "marker_capacity_counts": {
+        "3": 6
+      }
+    },
+    {
+      "width_height_perimeter": [
+        3,
+        3,
+        12
+      ],
+      "marker_capacity_counts": {
+        "3": 64,
+        "4": 32
+      }
+    },
+    {
+      "width_height_perimeter": [
+        3,
+        3,
+        14
+      ],
+      "marker_capacity_counts": {
+        "3": 48,
+        "4": 32
+      }
+    },
+    {
+      "width_height_perimeter": [
+        3,
+        4,
+        14
+      ],
+      "marker_capacity_counts": {
+        "3": 64,
+        "4": 36
+      }
+    },
+    {
+      "width_height_perimeter": [
+        4,
+        2,
+        12
+      ],
+      "marker_capacity_counts": {
+        "3": 18,
+        "4": 6
+      }
+    },
+    {
+      "width_height_perimeter": [
+        4,
+        2,
+        14
+      ],
+      "marker_capacity_counts": {
+        "3": 18,
+        "4": 12
+      }
+    },
+    {
+      "width_height_perimeter": [
+        4,
+        3,
+        14
+      ],
+      "marker_capacity_counts": {
+        "3": 64,
+        "4": 36
+      }
+    }
+  ]
+}

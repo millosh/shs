@@ -1,0 +1,36 @@
+{
+  "masks": 496,
+  "classes": {
+    "10/2/3": {
+      "n": 12,
+      "twice_diagonal_box_area_min": 25,
+      "twice_diagonal_box_area_max": 25
+    },
+    "12/2/4": {
+      "n": 48,
+      "twice_diagonal_box_area_min": 24,
+      "twice_diagonal_box_area_max": 30
+    },
+    "12/3/3": {
+      "n": 96,
+      "twice_diagonal_box_area_min": 20,
+      "twice_diagonal_box_area_max": 25
+    },
+    "14/2/4": {
+      "n": 60,
+      "twice_diagonal_box_area_min": 30,
+      "twice_diagonal_box_area_max": 36
+    },
+    "14/3/3": {
+      "n": 80,
+      "twice_diagonal_box_area_min": 25,
+      "twice_diagonal_box_area_max": 30
+    },
+    "14/3/4": {
+      "n": 200,
+      "twice_diagonal_box_area_min": 21,
+      "twice_diagonal_box_area_max": 36
+    }
+  },
+  "ambiguous_classes": 5
+}

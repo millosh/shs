@@ -1,0 +1,36 @@
+{
+  "masks": 496,
+  "classes": {
+    "10/2/3": {
+      "n": 12,
+      "diameter_min": 3,
+      "diameter_max": 3
+    },
+    "12/2/4": {
+      "n": 48,
+      "diameter_min": 3,
+      "diameter_max": 4
+    },
+    "12/3/3": {
+      "n": 96,
+      "diameter_min": 3,
+      "diameter_max": 4
+    },
+    "14/2/4": {
+      "n": 60,
+      "diameter_min": 4,
+      "diameter_max": 5
+    },
+    "14/3/3": {
+      "n": 80,
+      "diameter_min": 4,
+      "diameter_max": 5
+    },
+    "14/3/4": {
+      "n": 200,
+      "diameter_min": 3,
+      "diameter_max": 5
+    }
+  },
+  "ambiguous_classes": 5
+}

@@ -1,0 +1,38 @@
+{
+  "ambiguous_classes": 10,
+  "completion_costs": [
+    0,
+    2
+  ],
+  "connected_masks": 496,
+  "first_ambiguous_perimeter_spans": [
+    10,
+    2,
+    3
+  ],
+  "summary_classes": 10,
+  "witnesses": [
+    {
+      "additions": 0,
+      "cells": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "additions": 2,
+      "cells": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

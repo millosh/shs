@@ -2190,6 +2190,56 @@
                 "connected disassembly",
                 "path enumeration"
               ]
+            },
+            {
+              "id": "MMM-MAT-056",
+              "title": "Equal digital area and perimeter do not identify central-mirror completion cost",
+              "path": "materials-additive-manufacturing/mmm-mat-056/",
+              "secondary_topics": [
+                "fixed-frame registration",
+                "mirror completion",
+                "digital symmetry"
+              ]
+            },
+            {
+              "id": "MMM-MAT-065",
+              "title": "Equal virtual mask area, perimeter and span do not determine minimum one-step marker coverage",
+              "path": "materials-additive-manufacturing/mmm-mat-065/",
+              "secondary_topics": [
+                "graph domination",
+                "marker coverage",
+                "lattice masks"
+              ]
+            },
+            {
+              "id": "MMM-MAT-066",
+              "title": "Equal digital perimeter and spans do not fix straight-strip packing capacity",
+              "path": "materials-additive-manufacturing/mmm-mat-066/",
+              "secondary_topics": [
+                "strip packing",
+                "exclusive slots",
+                "finite mask"
+              ]
+            },
+            {
+              "id": "MMM-MAT-069",
+              "title": "Pair separation and periodic pitch of repeated six-cell decorative motifs: a bounded grid result",
+              "path": "materials-additive-manufacturing/mmm-mat-069/",
+              "secondary_topics": [
+                "periodic motif pitch",
+                "pair overlap",
+                "modular spacing"
+              ]
+            },
+            {
+              "id": "MMM-MAT-071",
+              "title": "Marker-site separation capacity is not identified by area, perimeter and orthogonal spans",
+              "path": "materials-additive-manufacturing/mmm-mat-071/",
+              "secondary_topics": [
+                "independent set",
+                "marker separation",
+                "bipartite matching"
+              ]
             }
           ]
         },
@@ -2426,6 +2476,116 @@
                 "raster runs",
                 "grid perimeter",
                 "directional geometry"
+              ]
+            },
+            {
+              "id": "MMM-MAT-057",
+              "title": "A bounded negative result: perimeter identifies complete two-by-two patches in six-cell connected motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-057/",
+              "secondary_topics": [
+                "complete square patches",
+                "perimeter",
+                "bounded identifiability"
+              ]
+            },
+            {
+              "id": "MMM-MAT-058",
+              "title": "Radial spread is not determined by area, boundary length, bounding spans and centroid in a small digital-mask family",
+              "path": "materials-additive-manufacturing/mmm-mat-058/",
+              "secondary_topics": [
+                "centroid",
+                "radial spread",
+                "pair distances"
+              ]
+            },
+            {
+              "id": "MMM-MAT-059",
+              "title": "Largest completely occupied rectangle is not determined by small-mask area, perimeter and spans",
+              "path": "materials-additive-manufacturing/mmm-mat-059/",
+              "secondary_topics": [
+                "largest occupied rectangle",
+                "mask geometry",
+                "summary ambiguity"
+              ]
+            },
+            {
+              "id": "MMM-MAT-060",
+              "title": "Virtual decorative outlines: perimeter and spans do not identify boundary turn count",
+              "path": "materials-additive-manufacturing/mmm-mat-060/",
+              "secondary_topics": [
+                "boundary turns",
+                "orthogonal contours",
+                "grid vertices"
+              ]
+            },
+            {
+              "id": "MMM-MAT-061",
+              "title": "Equal decorative mask area, perimeter and spans do not identify convex-hull area",
+              "path": "materials-additive-manufacturing/mmm-mat-061/",
+              "secondary_topics": [
+                "convex hull",
+                "shoelace area",
+                "convexity deficit"
+              ]
+            },
+            {
+              "id": "MMM-MAT-062",
+              "title": "Fixed axis-aligned summaries can conceal diagonal bounding-box area in virtual decorative masks",
+              "path": "materials-additive-manufacturing/mmm-mat-062/",
+              "secondary_topics": [
+                "diagonal projection",
+                "rotated bounding box",
+                "fixed orientation"
+              ]
+            },
+            {
+              "id": "MMM-MAT-063",
+              "title": "Equal perimeter and axial spans do not determine virtual mask graph diameter",
+              "path": "materials-additive-manufacturing/mmm-mat-063/",
+              "secondary_topics": [
+                "graph diameter",
+                "four-neighbor adjacency",
+                "summary ambiguity"
+              ]
+            },
+            {
+              "id": "MMM-MAT-064",
+              "title": "Single-pass adjacency traversal of decorative virtual masks at fixed perimeter and spans",
+              "path": "materials-additive-manufacturing/mmm-mat-064/",
+              "secondary_topics": [
+                "Hamiltonian path",
+                "adjacency",
+                "single-pass traversal"
+              ]
+            },
+            {
+              "id": "MMM-MAT-067",
+              "title": "Equal digital perimeter and bounding spans need not fix orthogonally convex completion cost",
+              "path": "materials-additive-manufacturing/mmm-mat-067/",
+              "secondary_topics": [
+                "orthogonal convexity",
+                "add-only closure",
+                "minimum completion"
+              ]
+            },
+            {
+              "id": "MMM-MAT-068",
+              "title": "A removal-side identifiability result for six-cell decorative grid motifs",
+              "path": "materials-additive-manufacturing/mmm-mat-068/",
+              "secondary_topics": [
+                "cell deletion",
+                "orthogonal convexity",
+                "retention identifiability"
+              ]
+            },
+            {
+              "id": "MMM-MAT-070",
+              "title": "Equal decorative-mask area, perimeter and spans do not identify maximal quarter-turn overlap",
+              "path": "materials-additive-manufacturing/mmm-mat-070/",
+              "secondary_topics": [
+                "quarter-turn overlap",
+                "translation",
+                "discrete displacement"
               ]
             }
           ]
