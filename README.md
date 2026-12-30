@@ -2,7 +2,7 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**300 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**316 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
@@ -18,8 +18,8 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Architecture and urban studies](#architecture-and-urban-studies) | 2 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
 | [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
-| [Molecular and cellular biology](#molecular-and-cellular-biology) | 34 |
-| [Microbiology](#microbiology) | 27 |
+| [Molecular and cellular biology](#molecular-and-cellular-biology) | 42 |
+| [Microbiology](#microbiology) | 35 |
 | [Materials science and engineering](#materials-science-and-engineering) | 71 |
 | [Chemistry](#chemistry) | 1 |
 | [Physics and astronomy](#physics-and-astronomy) | 3 |
@@ -337,6 +337,14 @@ Each note appears once, under the discipline of its central research question ra
 - [Equal binary overlap, unequal object counts: an exhaustive synthetic segmentation note](cell-biology/mmm-bio-026/)
 - [Pseudocount location and exact scale invariance in two-component synthetic count data](cell-biology-methods/mmm-bio-027/)
 - [Unpaired binary marker summaries do not identify joint association](cell-biology-methods/mmm-bio-028/)
+- [Replicate moment summaries do not determine median absolute deviation](molecular-measurement-methods/mmm-bio-030/)
+- [Average pairwise rank agreement can conceal a discordant repeat: exact four-unit fixtures](biomedical-methods/mmm-bio-031/)
+- [Identical pooled marker discrepancies can conceal opposite reference-dependent error slopes](molecular-measurement-methods/mmm-bio-032/)
+- [Equal pooled marker summaries can hide unit-deletion sensitivity](molecular-measurement-methods/mmm-bio-033/)
+- [Equal reference-panel moments can conceal empirical marker rank](molecular-measurement-methods/mmm-bio-034/)
+- [Area, perimeter and connectivity can miss a local texture feature in binary image summaries](cell-image-methods/mmm-bio-035/)
+- [A restricted anonymous count-profile family where dominant-feature pair agreement is identified by pooled counts](cell-biology-methods/mmm-bio-036/)
+- [Replicate grouping alone changes variance decomposition at fixed pooled cell measurements](cell-biology-methods/mmm-bio-037/)
 
 ### Metabolic control, cell dynamics and biochemical kinetics
 
@@ -383,6 +391,14 @@ Each note appears once, under the discipline of its central research question ra
 - [Sharp anonymous richness bounds under set-valued observation labels](microbiology/mmm-micro-025/)
 - [Equal pooled abundance and unequal stratified two-label detection](microbiology/mmm-micro-026/)
 - [Equal anonymized feature richness does not identify rooted branch coverage](microbiology-methods/mmm-micro-027/)
+- [Equal pair-match concentration does not determine exact complete detection at minimum sample depth](microbial-ecology-methods/mmm-micro-028/)
+- [Bray–Curtis ties need not preserve squared Hellinger distances in an exact compositional fixture](microbial-ecology-methods/mmm-micro-029/)
+- [Equal-depth expected richness and reference coverage often rank anonymous abundance profiles oppositely](microbial-ecology-methods/mmm-micro-030/)
+- [Pooled synthetic category counts and sample-deletion concentration](microbial-ecology-methods/mmm-micro-031/)
+- [Pairwise Bray–Curtis and pooled abundance do not identify the three-sample common mass](microbiome-ecology/mmm-micro-032/)
+- [Equal finite pair-match concentration does not identify conditional two-label sample balance](microbiome-ecology/mmm-micro-033/)
+- [Independent versus disjoint finite subsamples: exact shared-label richness in an anonymous count frame](microbiome-ecology-methods/mmm-micro-034/)
+- [Conditional next-draw discovery at identical observed richness in a finite anonymous frame](microbiome-ecology-methods/mmm-micro-035/)
 
 ### Ecological occupancy and detection
 

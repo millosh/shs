@@ -1886,6 +1886,78 @@
                 "binary margins",
                 "covariance bounds"
               ]
+            },
+            {
+              "id": "MMM-BIO-030",
+              "title": "Replicate moment summaries do not determine median absolute deviation",
+              "path": "molecular-measurement-methods/mmm-bio-030/",
+              "secondary_topics": [
+                "robust dispersion",
+                "moment identifiability"
+              ]
+            },
+            {
+              "id": "MMM-BIO-031",
+              "title": "Average pairwise rank agreement can conceal a discordant repeat: exact four-unit fixtures",
+              "path": "biomedical-methods/mmm-bio-031/",
+              "secondary_topics": [
+                "rank correlation",
+                "repeat agreement"
+              ]
+            },
+            {
+              "id": "MMM-BIO-032",
+              "title": "Identical pooled marker discrepancies can conceal opposite reference-dependent error slopes",
+              "path": "molecular-measurement-methods/mmm-bio-032/",
+              "secondary_topics": [
+                "paired measurement",
+                "discrepancy slope"
+              ]
+            },
+            {
+              "id": "MMM-BIO-033",
+              "title": "Equal pooled marker summaries can hide unit-deletion sensitivity",
+              "path": "molecular-measurement-methods/mmm-bio-033/",
+              "secondary_topics": [
+                "pseudoreplication",
+                "deletion sensitivity"
+              ]
+            },
+            {
+              "id": "MMM-BIO-034",
+              "title": "Equal reference-panel moments can conceal empirical marker rank",
+              "path": "molecular-measurement-methods/mmm-bio-034/",
+              "secondary_topics": [
+                "empirical rank",
+                "moment identifiability"
+              ]
+            },
+            {
+              "id": "MMM-BIO-035",
+              "title": "Area, perimeter and connectivity can miss a local texture feature in binary image summaries",
+              "path": "cell-image-methods/mmm-bio-035/",
+              "secondary_topics": [
+                "digital image summaries",
+                "local texture"
+              ]
+            },
+            {
+              "id": "MMM-BIO-036",
+              "title": "A restricted anonymous count-profile family where dominant-feature pair agreement is identified by pooled counts",
+              "path": "cell-biology-methods/mmm-bio-036/",
+              "secondary_topics": [
+                "pooled features",
+                "dominant-feature agreement"
+              ]
+            },
+            {
+              "id": "MMM-BIO-037",
+              "title": "Replicate grouping alone changes variance decomposition at fixed pooled cell measurements",
+              "path": "cell-biology-methods/mmm-bio-037/",
+              "secondary_topics": [
+                "replicate grouping",
+                "variance decomposition"
+              ]
             }
           ]
         },
@@ -2194,6 +2266,78 @@
                 "feature richness",
                 "rooted branch union",
                 "diversity"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-028",
+              "title": "Equal pair-match concentration does not determine exact complete detection at minimum sample depth",
+              "path": "microbial-ecology-methods/mmm-micro-028/",
+              "secondary_topics": [
+                "finite sample",
+                "complete detection"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-029",
+              "title": "Bray–Curtis ties need not preserve squared Hellinger distances in an exact compositional fixture",
+              "path": "microbial-ecology-methods/mmm-micro-029/",
+              "secondary_topics": [
+                "compositional distance",
+                "metric comparison"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-030",
+              "title": "Equal-depth expected richness and reference coverage often rank anonymous abundance profiles oppositely",
+              "path": "microbial-ecology-methods/mmm-micro-030/",
+              "secondary_topics": [
+                "richness",
+                "expected reference coverage"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-031",
+              "title": "Pooled synthetic category counts and sample-deletion concentration",
+              "path": "microbial-ecology-methods/mmm-micro-031/",
+              "secondary_topics": [
+                "pooled counts",
+                "sample deletion"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-032",
+              "title": "Pairwise Bray–Curtis and pooled abundance do not identify the three-sample common mass",
+              "path": "microbiome-ecology/mmm-micro-032/",
+              "secondary_topics": [
+                "Bray-Curtis",
+                "three-way overlap"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-033",
+              "title": "Equal finite pair-match concentration does not identify conditional two-label sample balance",
+              "path": "microbiome-ecology/mmm-micro-033/",
+              "secondary_topics": [
+                "pair concentration",
+                "conditional sample balance"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-034",
+              "title": "Independent versus disjoint finite subsamples: exact shared-label richness in an anonymous count frame",
+              "path": "microbiome-ecology-methods/mmm-micro-034/",
+              "secondary_topics": [
+                "sample design",
+                "shared-label richness"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-035",
+              "title": "Conditional next-draw discovery at identical observed richness in a finite anonymous frame",
+              "path": "microbiome-ecology-methods/mmm-micro-035/",
+              "secondary_topics": [
+                "conditional discovery",
+                "finite frame"
               ]
             }
           ]

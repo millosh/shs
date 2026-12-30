@@ -1,0 +1,35 @@
+{
+  "MAD_ambiguous_classes": 72,
+  "first_ambiguous_sum_sumsq": [
+    6,
+    18
+  ],
+  "median_MAD_pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "moment_classes": 309,
+  "multisets": 462,
+  "witnesses": [
+    [
+      0,
+      0,
+      0,
+      3,
+      3
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      4
+    ]
+  ]
+}
