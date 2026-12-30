@@ -1,0 +1,2662 @@
+[
+  {
+    "id": "mad-attention-allocation",
+    "type": "report",
+    "title": "Which decisions should receive scarce attention first?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-attention-allocation.md"
+  },
+  {
+    "id": "mad-attention-budget",
+    "type": "report",
+    "title": "How duplicate reviews consume a shared attention budget",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-attention-budget.md"
+  },
+  {
+    "id": "mad-correlated-placement",
+    "type": "report",
+    "title": "When spreading replicas makes some outages worse",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-correlated-placement.md"
+  },
+  {
+    "id": "mad-delayed-objections",
+    "type": "report",
+    "title": "When faster review lets an objection arrive too late",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-delayed-objections.md"
+  },
+  {
+    "id": "mad-handoff-availability",
+    "type": "report",
+    "title": "Can a fully copied handoff still be unavailable?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-handoff-availability.md"
+  },
+  {
+    "id": "mad-portable-decisions",
+    "type": "report",
+    "title": "When a signed handoff can outlive its voters",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-portable-decisions.md"
+  },
+  {
+    "id": "mad-reboot-credit",
+    "type": "report",
+    "title": "Why a recovered queue can wait forever",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-reboot-credit.md"
+  },
+  {
+    "id": "mad-reconstruction",
+    "type": "report",
+    "title": "What can a surviving population reconstruct?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-reconstruction.md"
+  },
+  {
+    "id": "mad-resilient-lease-cost",
+    "type": "report",
+    "title": "How much does a surviving service cost?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-resilient-lease-cost.md"
+  },
+  {
+    "id": "mad-restart-fairness",
+    "type": "report",
+    "title": "When a fair scheduler restarts, who gets the first packet?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-restart-fairness.md"
+  },
+  {
+    "id": "mad-revision-cost",
+    "type": "report",
+    "title": "When saved attention changes a decision",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-revision-cost.md"
+  },
+  {
+    "id": "mad-voter-overlap",
+    "type": "report",
+    "title": "How much overlap survives a change of voters?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-voter-overlap.md"
+  },
+  {
+    "id": "mad-worker-extinction",
+    "type": "report",
+    "title": "What survives when the last worker stops?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mad-worker-extinction.md"
+  },
+  {
+    "id": "MMM-BIO-001",
+    "type": "report",
+    "title": "Repeated measurements and shared error in molecular-aging biomarkers: an exact synthetic variance audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/molecular-biology/mmm-bio-001/README.md"
+  },
+  {
+    "id": "MMM-BIO-002",
+    "type": "report",
+    "title": "Separating group differences from batch effects in synthetic molecular-aging measurement designs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-002/README.md"
+  },
+  {
+    "id": "MMM-BIO-003",
+    "type": "report",
+    "title": "Identical steady-state flux need not identify distributed control: an exact two-step synthetic counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-003/README.md"
+  },
+  {
+    "id": "MMM-BIO-004",
+    "type": "report",
+    "title": "Equal state occupancy, unequal temporal evidence: a finite cell-state measurement thought experiment",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-004/README.md"
+  },
+  {
+    "id": "MMM-BIO-005",
+    "type": "report",
+    "title": "Ordering positive molecular measurement summaries depends on the estimand: an exact finite audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-005/README.md"
+  },
+  {
+    "id": "MMM-BIO-006",
+    "type": "report",
+    "title": "Missing bounded marker values can leave group-mean direction unidentified",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-006/README.md"
+  },
+  {
+    "id": "MMM-BIO-007",
+    "type": "report",
+    "title": "Technical duplication changes a naive permutation reference without adding independent units",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-007/README.md"
+  },
+  {
+    "id": "MMM-BIO-008",
+    "type": "report",
+    "title": "Unequal covariate reliability can reverse synthetic molecular-marker slope rankings",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-008/README.md"
+  },
+  {
+    "id": "MMM-BIO-009",
+    "type": "report",
+    "title": "Nonlinear averaging in synthetic saturating-response measurements",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-009/README.md"
+  },
+  {
+    "id": "MMM-BIO-010",
+    "type": "report",
+    "title": "A two-component tissue mixture can conceal concordant within-component marker changes",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-010/README.md"
+  },
+  {
+    "id": "MMM-BIO-011",
+    "type": "report",
+    "title": "Baseline-selected synthetic molecular-marker change without latent change",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-011/README.md"
+  },
+  {
+    "id": "MMM-BIO-012",
+    "type": "report",
+    "title": "A common observation horizon identifies restricted mean latency without identifying full mean latency",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-012/README.md"
+  },
+  {
+    "id": "MMM-BIO-013",
+    "type": "report",
+    "title": "Exact phase-selection ambiguity in a synthetic rhythmic molecular-marker model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-013/README.md"
+  },
+  {
+    "id": "MMM-BIO-014",
+    "type": "report",
+    "title": "Identical marginal null-flag probabilities do not determine family-wise risk in a synthetic molecular-marker panel",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-014/README.md"
+  },
+  {
+    "id": "MMM-BIO-015",
+    "type": "report",
+    "title": "An unchanged reference and total normalization answer different questions: an exact compositional fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-015/README.md"
+  },
+  {
+    "id": "MMM-BIO-016",
+    "type": "report",
+    "title": "Equal one-step retention does not identify two-step retention in a synthetic heterogeneous renewal model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-016/README.md"
+  },
+  {
+    "id": "MMM-BIO-017",
+    "type": "report",
+    "title": "Unlinked longitudinal marginals fail to identify within-unit squared changes",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-017/README.md"
+  },
+  {
+    "id": "MMM-BIO-018",
+    "type": "report",
+    "title": "Paired unit ratios and pooled totals can disagree in direction",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-018/README.md"
+  },
+  {
+    "id": "MMM-BIO-019",
+    "type": "report",
+    "title": "Equal standard error need not determine Welch degrees of freedom",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-019/README.md"
+  },
+  {
+    "id": "MMM-BIO-020",
+    "type": "report",
+    "title": "Family membership matters: finite Benjamini–Hochberg reporting audit for anonymous molecular hypotheses",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-020/README.md"
+  },
+  {
+    "id": "MMM-BIO-021",
+    "type": "report",
+    "title": "Common low-value censoring can leave anonymous molecular rank concordance unidentified",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-021/README.md"
+  },
+  {
+    "id": "MMM-BIO-022",
+    "type": "report",
+    "title": "Two-step return probabilities do not identify stationary circulation in a finite stochastic-state model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-022/README.md"
+  },
+  {
+    "id": "MMM-BIO-023",
+    "type": "report",
+    "title": "Equal mean section area does not identify count-weighted mean sphere volume",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-023/README.md"
+  },
+  {
+    "id": "MMM-BIO-024",
+    "type": "report",
+    "title": "Constraint-sensitive age attribution in a finite synthetic age–period–cohort marker model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-024/README.md"
+  },
+  {
+    "id": "MMM-BIO-025",
+    "type": "report",
+    "title": "Sharp conditional cumulative-signal bounds between sparse observations of a synthetic cellular marker",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-bio-025/README.md"
+  },
+  {
+    "id": "MMM-BIO-026",
+    "type": "report",
+    "title": "Equal binary overlap, unequal object counts: an exhaustive synthetic segmentation note",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cell-biology/mmm-bio-026/README.md"
+  },
+  {
+    "id": "MMM-BIO-027",
+    "type": "report",
+    "title": "Pseudocount location and exact scale invariance in two-component synthetic count data",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cell-biology-methods/mmm-bio-027/README.md"
+  },
+  {
+    "id": "MMM-BIO-028",
+    "type": "report",
+    "title": "Unpaired binary marker summaries do not identify joint association",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cell-biology-methods/mmm-bio-028/README.md"
+  },
+  {
+    "id": "MMM-BIO-029",
+    "type": "report",
+    "title": "Equal rounded low-input observations can conceal different saturating response curves",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/biochemistry-methods/mmm-bio-029/README.md"
+  },
+  {
+    "id": "MMM-BIO-030",
+    "type": "report",
+    "title": "Replicate moment summaries do not determine median absolute deviation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/molecular-measurement-methods/mmm-bio-030/README.md"
+  },
+  {
+    "id": "MMM-BIO-031",
+    "type": "report",
+    "title": "Average pairwise rank agreement can conceal a discordant repeat: exact four-unit fixtures",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/biomedical-methods/mmm-bio-031/README.md"
+  },
+  {
+    "id": "MMM-BIO-032",
+    "type": "report",
+    "title": "Identical pooled marker discrepancies can conceal opposite reference-dependent error slopes",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/molecular-measurement-methods/mmm-bio-032/README.md"
+  },
+  {
+    "id": "MMM-BIO-033",
+    "type": "report",
+    "title": "Equal pooled marker summaries can hide unit-deletion sensitivity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/molecular-measurement-methods/mmm-bio-033/README.md"
+  },
+  {
+    "id": "MMM-BIO-034",
+    "type": "report",
+    "title": "Equal reference-panel moments can conceal empirical marker rank",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/molecular-measurement-methods/mmm-bio-034/README.md"
+  },
+  {
+    "id": "MMM-BIO-035",
+    "type": "report",
+    "title": "Area, perimeter and connectivity can miss a local texture feature in binary image summaries",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cell-image-methods/mmm-bio-035/README.md"
+  },
+  {
+    "id": "MMM-BIO-036",
+    "type": "report",
+    "title": "A restricted anonymous count-profile family where dominant-feature pair agreement is identified by pooled counts",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cell-biology-methods/mmm-bio-036/README.md"
+  },
+  {
+    "id": "MMM-BIO-037",
+    "type": "report",
+    "title": "Replicate grouping alone changes variance decomposition at fixed pooled cell measurements",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cell-biology-methods/mmm-bio-037/README.md"
+  },
+  {
+    "id": "MMM-MAIN-001",
+    "type": "report",
+    "title": "Independent adoption and shared consent: a finite-state reference for research transfer",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mmm-main-001/README.md"
+  },
+  {
+    "id": "MMM-MAIN-002",
+    "type": "report",
+    "title": "Non-equivalent taxonomies: retaining alternatives in a finite crosswalk",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mmm-main-002/README.md"
+  },
+  {
+    "id": "MMM-MAIN-003",
+    "type": "report",
+    "title": "A three-outcome evidence gate for research completion: exhaustive finite qualification",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems/mmm-main-003/README.md"
+  },
+  {
+    "id": "MMM-MAIN-004",
+    "type": "report",
+    "title": "Preserving relative timing under abstraction: a finite orbit-counting reference",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-004/README.md"
+  },
+  {
+    "id": "MMM-MAIN-005",
+    "type": "report",
+    "title": "When can two idealized decay models be distinguished? An exact absolute-error reference",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-005/README.md"
+  },
+  {
+    "id": "MMM-MAIN-006",
+    "type": "report",
+    "title": "Landmark distinguishability and loss tolerance in idealized spatial graphs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-006/README.md"
+  },
+  {
+    "id": "MMM-MAIN-007",
+    "type": "report",
+    "title": "When context-sensitive switching fails to improve a fixed strategy",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-007/README.md"
+  },
+  {
+    "id": "MMM-MAIN-008",
+    "type": "report",
+    "title": "When individually dominant adoption loses joint value: a finite congestion counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-008/README.md"
+  },
+  {
+    "id": "MMM-MAIN-009",
+    "type": "report",
+    "title": "Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-009/README.md"
+  },
+  {
+    "id": "MMM-MAIN-010",
+    "type": "report",
+    "title": "When is a staged exploration worth its cost? An exact finite innovation-decision fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-010/README.md"
+  },
+  {
+    "id": "MMM-MAIN-011",
+    "type": "report",
+    "title": "Progress counts are not resumable checkpoints: an exact six-task external-scaffold counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-011/README.md"
+  },
+  {
+    "id": "MMM-MAIN-012",
+    "type": "report",
+    "title": "A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-012/README.md"
+  },
+  {
+    "id": "MMM-MAIN-013",
+    "type": "report",
+    "title": "Concealed disagreement under single-tag projection: an exact audit for a provisional identity-evidence codebook",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-013/README.md"
+  },
+  {
+    "id": "MMM-MAIN-014",
+    "type": "report",
+    "title": "Stability and rank-sum efficiency are separate objectives: a finite matching audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-014/README.md"
+  },
+  {
+    "id": "MMM-MAIN-015",
+    "type": "report",
+    "title": "Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-015/README.md"
+  },
+  {
+    "id": "MMM-MAIN-016",
+    "type": "report",
+    "title": "Nominal growth, Fisher quantity growth and weighting sensitivity: an exact two-good audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-016/README.md"
+  },
+  {
+    "id": "MMM-MAIN-017",
+    "type": "report",
+    "title": "An identical majority rule can yield distinct outcomes under different agendas",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-017/README.md"
+  },
+  {
+    "id": "MMM-MAIN-018",
+    "type": "report",
+    "title": "Internalizing a shared-resource externality cannot guarantee unique or globally optimal coordination",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-018/README.md"
+  },
+  {
+    "id": "MMM-MAIN-019",
+    "type": "report",
+    "title": "Hysteresis reduces status changes at the cost of retained assertions: an exhaustive trace audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-019/README.md"
+  },
+  {
+    "id": "MMM-MAIN-020",
+    "type": "report",
+    "title": "Balance is not completeness: three nested synthetic journal checks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-020/README.md"
+  },
+  {
+    "id": "MMM-MAIN-021",
+    "type": "report",
+    "title": "Workload-specific computational routing: a finite decision-table qualification note",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-021/README.md"
+  },
+  {
+    "id": "MMM-MAIN-022",
+    "type": "report",
+    "title": "Equal marginal losses, opposite risk rankings: a finite joint-table study",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-022/README.md"
+  },
+  {
+    "id": "MMM-MAIN-023",
+    "type": "report",
+    "title": "A scenario stress-test can detect a failure without distinguishing its source",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-023/README.md"
+  },
+  {
+    "id": "MMM-MAIN-024",
+    "type": "report",
+    "title": "Reference changes can reverse a fixed lottery ranking: a finite diagnostic",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-024/README.md"
+  },
+  {
+    "id": "MMM-MAIN-025",
+    "type": "report",
+    "title": "Counting provenance roots is not counting reports: a bounded diagnostic for oral and local knowledge",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-025/README.md"
+  },
+  {
+    "id": "MMM-MAIN-026",
+    "type": "report",
+    "title": "Minimum aggregate task time need not minimize peak assigned load",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-026/README.md"
+  },
+  {
+    "id": "MMM-MAIN-027",
+    "type": "report",
+    "title": "Aggregate acceptance and criterion floors in a constructed listening rubric",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-027/README.md"
+  },
+  {
+    "id": "MMM-MAIN-028",
+    "type": "report",
+    "title": "Equal market concentration does not identify label-resolved share change",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-028/README.md"
+  },
+  {
+    "id": "MMM-MAIN-029",
+    "type": "report",
+    "title": "Optional discussion adjacency versus mandatory discussion transit in a constructed workspace graph",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-029/README.md"
+  },
+  {
+    "id": "MMM-MAIN-030",
+    "type": "report",
+    "title": "Local redundancy versus shared capacity: a finite flow counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-030/README.md"
+  },
+  {
+    "id": "MMM-MAIN-031",
+    "type": "report",
+    "title": "Recipient- and revision-specific evidence for research handoff milestones",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-031/README.md"
+  },
+  {
+    "id": "MMM-MAIN-032",
+    "type": "report",
+    "title": "Identical event multisets, different adoption endpoints under cumulative feedback",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-032/README.md"
+  },
+  {
+    "id": "MMM-MAIN-033",
+    "type": "report",
+    "title": "Doctoral genealogy is not philosophical contact: a bounded source-typed Turing case study",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-033/README.md"
+  },
+  {
+    "id": "MMM-MAIN-034",
+    "type": "report",
+    "title": "Latest document is not necessarily the applicable evidence: a finite jurisdiction-and-version audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-034/README.md"
+  },
+  {
+    "id": "MMM-MAIN-035",
+    "type": "report",
+    "title": "A historical energy-transmission patent is documentary evidence, not an efficiency measurement",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-035/README.md"
+  },
+  {
+    "id": "MMM-MAIN-036",
+    "type": "report",
+    "title": "Termination is not equivalent to a completed record: a finite agreement-state counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-036/README.md"
+  },
+  {
+    "id": "MMM-MAIN-037",
+    "type": "report",
+    "title": "Visibility and utility as separate criteria: unsupported nondominated alternatives in a finite cultural-selection analogy",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-037/README.md"
+  },
+  {
+    "id": "MMM-MAIN-038",
+    "type": "report",
+    "title": "Possession and permission are distinct: a finite purpose-specific rights-chain audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-038/README.md"
+  },
+  {
+    "id": "MMM-MAIN-039",
+    "type": "report",
+    "title": "Perfect annotator agreement does not certify an interpretation: a finite reference-accuracy audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-039/README.md"
+  },
+  {
+    "id": "MMM-MAIN-040",
+    "type": "report",
+    "title": "Evidence of procedural events is not evidence of their required ordering",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-040/README.md"
+  },
+  {
+    "id": "MMM-MAIN-041",
+    "type": "report",
+    "title": "A missing subjective report is not an observed negative response",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-041/README.md"
+  },
+  {
+    "id": "MMM-MAIN-042",
+    "type": "report",
+    "title": "Directed recognition evidence does not automatically establish transitive recognition",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-042/README.md"
+  },
+  {
+    "id": "MMM-MAIN-043",
+    "type": "report",
+    "title": "A reference-relative profile statistic may change while a focal value remains fixed",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-043/README.md"
+  },
+  {
+    "id": "MMM-MAIN-044",
+    "type": "report",
+    "title": "A cumulative resource budget cannot determine feasibility under capped replenishment",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-044/README.md"
+  },
+  {
+    "id": "MMM-MAIN-045",
+    "type": "report",
+    "title": "Query-specific evidence certificates in a constructed five-lens reading audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-045/README.md"
+  },
+  {
+    "id": "MMM-MAIN-046",
+    "type": "report",
+    "title": "Equal aggregate decision rates do not identify paired consistency: exact finite bounds",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-046/README.md"
+  },
+  {
+    "id": "MMM-MAIN-047",
+    "type": "report",
+    "title": "Mandate coverage does not establish separation-of-duties feasibility",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-047/README.md"
+  },
+  {
+    "id": "MMM-MAIN-048",
+    "type": "report",
+    "title": "Net composition change does not identify gross transformation extent: an exact finite stoichiometric example",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-048/README.md"
+  },
+  {
+    "id": "MMM-MAIN-049",
+    "type": "report",
+    "title": "Observation memory does not confer authority: an inert finite observer–permit model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-049/README.md"
+  },
+  {
+    "id": "MMM-MAIN-050",
+    "type": "report",
+    "title": "Minimum energy and canonical macrostate weight can rank differently: an exact finite threshold fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-050/README.md"
+  },
+  {
+    "id": "MMM-MAIN-051",
+    "type": "report",
+    "title": "Pooled coverage and answered accuracy do not identify unsupported-answer behaviour on unresolved tasks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-051/README.md"
+  },
+  {
+    "id": "MMM-MAIN-052",
+    "type": "report",
+    "title": "Two saturation observations need not determine a two-component prediction: an exact finite D38 fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-052/README.md"
+  },
+  {
+    "id": "MMM-MAIN-053",
+    "type": "report",
+    "title": "Connectivity, local choice and reachable evidence are separate: a finite post-hub federation stress fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-053/README.md"
+  },
+  {
+    "id": "MMM-MAIN-054",
+    "type": "report",
+    "title": "Equal partition variance can mask unequal segregation-tail risk in a finite cell-division model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-054/README.md"
+  },
+  {
+    "id": "MMM-MAIN-055",
+    "type": "report",
+    "title": "Witness-level role-lens uncertainty in comparative oral-ballad scholarship",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-055/README.md"
+  },
+  {
+    "id": "MMM-MAIN-056",
+    "type": "report",
+    "title": "Equal ideal section count and area need not identify particle number: a finite stereological counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-056/README.md"
+  },
+  {
+    "id": "MMM-MAIN-057",
+    "type": "report",
+    "title": "Comparative ensemble metadata without erasing source scope: two UNESCO heritage descriptions",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-057/README.md"
+  },
+  {
+    "id": "MMM-MAIN-058",
+    "type": "report",
+    "title": "Equal target-event hazards do not identify cumulative incidence in a finite competing-risk model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-058/README.md"
+  },
+  {
+    "id": "MMM-MAIN-059",
+    "type": "report",
+    "title": "Legible state reporting: a finite losslessness test for aggregate and keyed representations",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-059/README.md"
+  },
+  {
+    "id": "MMM-MAIN-060",
+    "type": "report",
+    "title": "Equal integrated ordinal assay summaries can conceal distinct grid-crossing positions",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-060/README.md"
+  },
+  {
+    "id": "MMM-MAIN-061",
+    "type": "report",
+    "title": "Local type checks do not guarantee an explicitly binary coupling contract",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-061/README.md"
+  },
+  {
+    "id": "MMM-MAIN-062",
+    "type": "report",
+    "title": "Equal mean cluster size does not identify variance of an unweighted aggregate under a stipulated correlation model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-062/README.md"
+  },
+  {
+    "id": "MMM-MAIN-063",
+    "type": "report",
+    "title": "Flag counts and final discrepancies do not identify an abstract correction history",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-063/README.md"
+  },
+  {
+    "id": "MMM-MAIN-064",
+    "type": "report",
+    "title": "When pairwise summaries do not identify three-way overlap: an exact finite reporting audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-064/README.md"
+  },
+  {
+    "id": "MMM-MAIN-065",
+    "type": "report",
+    "title": "Global mixed evidence need not imply local contradiction: a finite scoped audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-065/README.md"
+  },
+  {
+    "id": "MMM-MAIN-066",
+    "type": "report",
+    "title": "Complete timing marginals and outcome-specific means need not determine early conditional accuracy",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-066/README.md"
+  },
+  {
+    "id": "MMM-MAIN-067",
+    "type": "report",
+    "title": "A boundary exchange diagram can overstate port-to-port reachability",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-067/README.md"
+  },
+  {
+    "id": "MMM-MAIN-068",
+    "type": "report",
+    "title": "Fixed prevalence and AUROC do not identify average precision in finite ranked results",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-068/README.md"
+  },
+  {
+    "id": "MMM-MAIN-069",
+    "type": "report",
+    "title": "Sparse cadence can conceal distinct periodic time scales: an exact finite audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-069/README.md"
+  },
+  {
+    "id": "MMM-MAIN-070",
+    "type": "report",
+    "title": "Fixed treatment margins do not identify a blocked randomization reference distribution",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-070/README.md"
+  },
+  {
+    "id": "MMM-MAIN-071",
+    "type": "report",
+    "title": "Pooled positional labels conceal history-specific thresholds in a finite abstract system",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-071/README.md"
+  },
+  {
+    "id": "MMM-MAIN-072",
+    "type": "report",
+    "title": "Unequal inclusion weights: exact bias–variance tradeoffs in a four-unit fisheries survey fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-072/README.md"
+  },
+  {
+    "id": "MMM-MAIN-073",
+    "type": "report",
+    "title": "Shared gates and conditionally dependent routes: when marginal redundancy does not order abstract availability",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-073/README.md"
+  },
+  {
+    "id": "MMM-MAIN-074",
+    "type": "report",
+    "title": "Position balance alone does not certify first-order predecessor balance: a four-label exact sensory-methods audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-074/README.md"
+  },
+  {
+    "id": "MMM-MAIN-075",
+    "type": "report",
+    "title": "Zero net disturbance does not identify transient deviation in a stable first-order response",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-075/README.md"
+  },
+  {
+    "id": "MMM-MAIN-076",
+    "type": "report",
+    "title": "Temporal coupling tightens a bracketed measurement-drift contrast: an exact finite audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-076/README.md"
+  },
+  {
+    "id": "MMM-MAIN-077",
+    "type": "report",
+    "title": "Spatial exchange and local relabeling need not commute: an abstract evidence-history audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-077/README.md"
+  },
+  {
+    "id": "MMM-MAIN-078",
+    "type": "report",
+    "title": "Degree sequence and triangle count do not identify spanning-tree multiplicity: an exhaustive six-vertex audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-078/README.md"
+  },
+  {
+    "id": "MMM-MAIN-079",
+    "type": "report",
+    "title": "Single-loss agreement does not identify double-loss output in monotone four-input truth tables",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-079/README.md"
+  },
+  {
+    "id": "MMM-MAIN-080",
+    "type": "report",
+    "title": "Exact finite coverage audit of a percentile-bootstrap interval on a Bernoulli grid",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-080/README.md"
+  },
+  {
+    "id": "MMM-MAIN-081",
+    "type": "report",
+    "title": "Observed consequences and unobserved alternatives: an exact finite counterfactual score audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-081/README.md"
+  },
+  {
+    "id": "MMM-MAIN-082",
+    "type": "report",
+    "title": "Equal steady thermal resistance and total capacitance do not identify transient outlet delay",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-082/README.md"
+  },
+  {
+    "id": "MMM-MAIN-083",
+    "type": "report",
+    "title": "Local alternative partners do not certify a feasible simultaneous reassignment",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-083/README.md"
+  },
+  {
+    "id": "MMM-MAIN-084",
+    "type": "report",
+    "title": "Equal transit depth and total duration do not identify a straight-chord transit geometry",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-084/README.md"
+  },
+  {
+    "id": "MMM-MAIN-085",
+    "type": "report",
+    "title": "Observation-preserving transformations need not preserve the distinctions being observed",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-085/README.md"
+  },
+  {
+    "id": "MMM-MAIN-086",
+    "type": "report",
+    "title": "Equal reflector depth and zero-offset travel time need not identify small-offset moveout curvature",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-086/README.md"
+  },
+  {
+    "id": "MMM-MAIN-087",
+    "type": "report",
+    "title": "Population prevalence trajectories do not identify individual turnover: a Tinbergen-inspired distinction of evidence questions",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-087/README.md"
+  },
+  {
+    "id": "MMM-MAIN-088",
+    "type": "report",
+    "title": "Equal rainfall multisets and terminal storage need not identify runoff in a capped water-balance model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-088/README.md"
+  },
+  {
+    "id": "MMM-MAIN-089",
+    "type": "report",
+    "title": "Preserving atomic uncertainty need not preserve compound meanings in a qualified statement",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-089/README.md"
+  },
+  {
+    "id": "MMM-MAIN-090",
+    "type": "report",
+    "title": "Equal local and regional representation margins do not identify minimum reserve count: an exact six-feature fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-090/README.md"
+  },
+  {
+    "id": "MMM-MAIN-091",
+    "type": "report",
+    "title": "Identical local return dynamics do not identify the basin of persistence: finite-map certificates",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-091/README.md"
+  },
+  {
+    "id": "MMM-MAIN-092",
+    "type": "report",
+    "title": "Equal facility centroids and bounding spans do not identify worst-case grid proximity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-092/README.md"
+  },
+  {
+    "id": "MMM-MAIN-093",
+    "type": "report",
+    "title": "Observed choices under one written menu need not identify effective menus: a finite institutional evidence fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/general-research/mmm-main-093/README.md"
+  },
+  {
+    "id": "MMM-MAIN-094",
+    "type": "report",
+    "title": "Overlapping binary integration windows identify transitions without fully identifying phase",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/electrical-engineering/mmm-main-094/README.md"
+  },
+  {
+    "id": "MMM-MAIN-095",
+    "type": "report",
+    "title": "Equal periodic mean forcing does not determine one-box response excursions",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/earth-planetary-sciences/mmm-main-095/README.md"
+  },
+  {
+    "id": "MMM-MAIN-096",
+    "type": "report",
+    "title": "Endpoint quantization can hide singularity in a finite two-link geometry",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/mechanical-engineering/mmm-main-096/README.md"
+  },
+  {
+    "id": "MMM-MAIN-097",
+    "type": "report",
+    "title": "Delivery and freshness differ: a bounded cybernetic observer model with a negative result",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cybernetics/mmm-main-097/README.md"
+  },
+  {
+    "id": "MMM-MAIN-098",
+    "type": "report",
+    "title": "Equal mean nearest-site distance does not identify threshold accessibility on a finite corridor",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/civil-transport-engineering/mmm-main-098/README.md"
+  },
+  {
+    "id": "MMM-MAIN-099",
+    "type": "report",
+    "title": "Task-family weighting changes what an observable benchmark score establishes",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/artificial-intelligence-methods/mmm-main-099/README.md"
+  },
+  {
+    "id": "MMM-MAIN-100",
+    "type": "report",
+    "title": "A finite counterexample to order-independent conservative mixing",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/chemical-process-engineering/mmm-main-100/README.md"
+  },
+  {
+    "id": "MMM-MAIN-101",
+    "type": "report",
+    "title": "Voluntary cooperation and the fragility of available joint proposals",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/literature-and-cooperation/mmm-main-101/README.md"
+  },
+  {
+    "id": "MMM-MAIN-102",
+    "type": "report",
+    "title": "A cyclic storage-capacity counterexample beyond a balance histogram and switch count",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/energy-systems-engineering/mmm-main-102/README.md"
+  },
+  {
+    "id": "MMM-MAIN-103",
+    "type": "report",
+    "title": "Collection dates, derivative publication dates and a conditional bound on an oral origin",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/folklore-and-historiography/mmm-main-103/README.md"
+  },
+  {
+    "id": "MMM-MAIN-104",
+    "type": "report",
+    "title": "Spatial coincidence and ideal excess: a finite aggregation counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/environmental-water-engineering/mmm-main-104/README.md"
+  },
+  {
+    "id": "MMM-MAIN-105",
+    "type": "report",
+    "title": "Pairwise layer annotations do not identify higher-order coincidence",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnomusicology/mmm-main-105/README.md"
+  },
+  {
+    "id": "MMM-MAIN-106",
+    "type": "report",
+    "title": "Static dependency reachability versus value-sensitive incremental evaluation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/computer-science/mmm-main-106/README.md"
+  },
+  {
+    "id": "MMM-MAIN-107",
+    "type": "report",
+    "title": "When transition tallies identify maximum dwell length: an abstract temporal-annotation boundary",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/computational-art/mmm-main-107/README.md"
+  },
+  {
+    "id": "MMM-MAIN-108",
+    "type": "report",
+    "title": "Fixed pooled selective coverage and risk do not identify worst-group risk",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/artificial-intelligence/mmm-main-108/README.md"
+  },
+  {
+    "id": "MMM-MAIN-109",
+    "type": "report",
+    "title": "Nominal-time eligibility and interval-robust eligibility under an abstract scoped federation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/distributed-systems/mmm-main-109/README.md"
+  },
+  {
+    "id": "MMM-MAIN-110",
+    "type": "report",
+    "title": "Timestamp recency is not version-lineage maximality",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/information-science/mmm-main-110/README.md"
+  },
+  {
+    "id": "MMM-MAIN-111",
+    "type": "report",
+    "title": "Order-invariant terminal residual versus order-sensitive transient summary",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-111/README.md"
+  },
+  {
+    "id": "MMM-MAIN-112",
+    "type": "report",
+    "title": "Equal study counts, divergent objective and retention-horizon schedules",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/education-learning-sciences/mmm-main-112/README.md"
+  },
+  {
+    "id": "MMM-MAIN-113",
+    "type": "report",
+    "title": "Fixed second moments of paired components can conceal a high-output tail",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-113/README.md"
+  },
+  {
+    "id": "MMM-MAIN-114",
+    "type": "report",
+    "title": "Fixed margins and immobility do not determine long-range mobility: an exact contingency-table fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/sociology-demography/mmm-main-114/README.md"
+  },
+  {
+    "id": "MMM-MAIN-115",
+    "type": "report",
+    "title": "Reciprocal local maintenance and the boundary of abstract closure: a five-vertex permutation fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-115/README.md"
+  },
+  {
+    "id": "MMM-MAIN-116",
+    "type": "report",
+    "title": "Winning-coalition size distributions do not identify individual swing power: a finite weighted-voting example",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/political-science/mmm-main-116/README.md"
+  },
+  {
+    "id": "MMM-MAIN-117",
+    "type": "report",
+    "title": "Pooled role coverage versus local autonomy in a finite incidence model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-117/README.md"
+  },
+  {
+    "id": "MMM-MAIN-118",
+    "type": "report",
+    "title": "Stratigraphic rank envelopes need not identify the number of compatible relative sequences",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-main-118/README.md"
+  },
+  {
+    "id": "MMM-MAIN-119",
+    "type": "report",
+    "title": "Fixed local relation counts do not locate conflict within a cooperative grouping",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-119/README.md"
+  },
+  {
+    "id": "MMM-MAIN-120",
+    "type": "report",
+    "title": "Century transitions defeat a year-constant Julian–Gregorian date offset",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/religious-studies/mmm-main-120/README.md"
+  },
+  {
+    "id": "MMM-MAIN-121",
+    "type": "report",
+    "title": "Member-weighted and group-weighted prevalence in finite partitions",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-121/README.md"
+  },
+  {
+    "id": "MMM-MAIN-122",
+    "type": "report",
+    "title": "Equal outlet and topic margins do not identify within-outlet topic diversity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/communication-media-studies/mmm-main-122/README.md"
+  },
+  {
+    "id": "MMM-MAIN-123",
+    "type": "report",
+    "title": "Equal task redundancy does not identify contextual substitute differentiation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-123/README.md"
+  },
+  {
+    "id": "MMM-MAIN-124",
+    "type": "report",
+    "title": "Local contrast does not identify bilateral symmetry in a finite visual layout",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/design-visual-methods/mmm-main-124/README.md"
+  },
+  {
+    "id": "MMM-MAIN-125",
+    "type": "report",
+    "title": "The ideal context-maximum advantage does not identify the variance of a fixed mixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-125/README.md"
+  },
+  {
+    "id": "MMM-MAIN-126",
+    "type": "report",
+    "title": "Equal total variation does not determine squared increments in finite movement traces",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/exercise-movement-methods/mmm-main-126/README.md"
+  },
+  {
+    "id": "MMM-MAIN-127",
+    "type": "report",
+    "title": "Scope-preserving refusal in an abstract consent model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-127/README.md"
+  },
+  {
+    "id": "MMM-MAIN-128",
+    "type": "report",
+    "title": "Minimum unit edit distance need not identify a speech-recognition error decomposition",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/speech-language-technologies/mmm-main-128/README.md"
+  },
+  {
+    "id": "MMM-MAIN-129",
+    "type": "report",
+    "title": "Final success does not certify a chosen intermediate contract: finite map audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/formal-methods/mmm-main-129/README.md"
+  },
+  {
+    "id": "MMM-MAIN-130",
+    "type": "report",
+    "title": "Availability margins do not determine minimum continuity breaks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/care-access-methods/mmm-main-130/README.md"
+  },
+  {
+    "id": "MMM-MAIN-131",
+    "type": "report",
+    "title": "A fixed whole-system gross flow and local balances need not determine a subsystem's gross crossing",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-131/README.md"
+  },
+  {
+    "id": "MMM-MAIN-132",
+    "type": "report",
+    "title": "Two-radius proximity coverage is not determined by first-radius coverage and interface size",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/urban-regional-planning/mmm-main-132/README.md"
+  },
+  {
+    "id": "MMM-MAIN-133",
+    "type": "report",
+    "title": "Marginal function maintenance counts do not identify contextual signature diversity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/systems-science/mmm-main-133/README.md"
+  },
+  {
+    "id": "MMM-MAIN-134",
+    "type": "report",
+    "title": "Equal interruption counts and total interruption time do not identify the longest interruption",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/resilience-methods/mmm-main-134/README.md"
+  },
+  {
+    "id": "MMM-MAIN-135",
+    "type": "report",
+    "title": "Similarity and undirected contact-component summaries do not determine minimum origin count in an abstract history model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/anthropology-methods/mmm-main-135/README.md"
+  },
+  {
+    "id": "MMM-MAIN-136",
+    "type": "report",
+    "title": "Equal verification margins versus paired cross-check redundancy: a four-by-four cycle census",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/research-methods/mmm-main-136/README.md"
+  },
+  {
+    "id": "MMM-MAIN-137",
+    "type": "report",
+    "title": "Computational equivalence versus algorithmic evaluation burden in a finite conjunction fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cognitive-science-methods/mmm-main-137/README.md"
+  },
+  {
+    "id": "MMM-MAIN-138",
+    "type": "report",
+    "title": "Equal job workloads and station totals do not identify minimum two-stage makespan",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/industrial-engineering/mmm-main-138/README.md"
+  },
+  {
+    "id": "MMM-MAIN-139",
+    "type": "report",
+    "title": "Transformation traces versus reachable alternatives: a finite audit inspired by technologies of the self",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/philosophy-methods/mmm-main-139/README.md"
+  },
+  {
+    "id": "MMM-MAIN-140",
+    "type": "report",
+    "title": "Equal feed grade and bulk yield do not identify component recovery across heterogeneous packets",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/mineral-processing-methods/mmm-main-140/README.md"
+  },
+  {
+    "id": "MMM-MAIN-141",
+    "type": "report",
+    "title": "Dual reading of a constructed satire: formal recurrence and temporal eligibility are separate evidence",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/literary-theory-methods/mmm-main-141/README.md"
+  },
+  {
+    "id": "MMM-MAIN-142",
+    "type": "report",
+    "title": "Fixed evidence sets versus adaptive exact certification on the three-bit cube",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/formal-methods/mmm-main-142/README.md"
+  },
+  {
+    "id": "MMM-MAIN-143",
+    "type": "report",
+    "title": "Collective declared scope and independently retained implementation authority",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/political-institutional-methods/mmm-main-143/README.md"
+  },
+  {
+    "id": "MMM-MAT-001",
+    "type": "report",
+    "title": "Geometry before new hardware: a planar miniaturization bound for a benign printed frame",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-001/README.md"
+  },
+  {
+    "id": "MMM-MAT-002",
+    "type": "report",
+    "title": "Clearance budgets under miniaturization: a conservative diameter-error model for passive printed fits",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-002/README.md"
+  },
+  {
+    "id": "MMM-MAT-003",
+    "type": "report",
+    "title": "Size-aware tessellation budgets for benign circular features",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-003/README.md"
+  },
+  {
+    "id": "MMM-MAT-004",
+    "type": "report",
+    "title": "Counting layers before buying hardware: a discrete adaptive-layer bound for benign planar miniature features",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-004/README.md"
+  },
+  {
+    "id": "MMM-MAT-005",
+    "type": "report",
+    "title": "Serial versus common-datum dimensional errors in a miniature modular layout: exact modeled bounds",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-005/README.md"
+  },
+  {
+    "id": "MMM-MAT-006",
+    "type": "report",
+    "title": "Mixing in-plane orientations improves ideal miniature token layout: six exact grid certificates",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-006/README.md"
+  },
+  {
+    "id": "MMM-MAT-007",
+    "type": "report",
+    "title": "When a replaceable miniature label saves material: an ideal volume break-even model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-007/README.md"
+  },
+  {
+    "id": "MMM-MAT-008",
+    "type": "report",
+    "title": "Thickness uncertainty and ideal elastic compliance in miniaturized decorative material strips",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-008/README.md"
+  },
+  {
+    "id": "MMM-MAT-009",
+    "type": "report",
+    "title": "Fixed wall thickness erodes ideal hollow-volume savings at miniature scale",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-009/README.md"
+  },
+  {
+    "id": "MMM-MAT-010",
+    "type": "report",
+    "title": "Modeling fixed material overhead and batch loss in miniature benign print jobs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-010/README.md"
+  },
+  {
+    "id": "MMM-MAT-011",
+    "type": "report",
+    "title": "Separate footprint and layer budgets may be jointly infeasible for a miniature cuboid",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-011/README.md"
+  },
+  {
+    "id": "MMM-MAT-012",
+    "type": "report",
+    "title": "Small digital facets can collapse or reverse under coordinate quantization",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-012/README.md"
+  },
+  {
+    "id": "MMM-MAT-013",
+    "type": "report",
+    "title": "Pairwise fit feasibility does not guarantee batch interchangeability",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-013/README.md"
+  },
+  {
+    "id": "MMM-MAT-014",
+    "type": "report",
+    "title": "Individual digital feature visibility does not guarantee joint visibility on a fixed grid",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-014/README.md"
+  },
+  {
+    "id": "MMM-MAT-015",
+    "type": "report",
+    "title": "Equal planar area, unequal geometric boundary: a digital pre-screen for miniaturized labels",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-015/README.md"
+  },
+  {
+    "id": "MMM-MAT-016",
+    "type": "report",
+    "title": "Zero signed mean does not imply small local error in an ideal stepped ramp",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-016/README.md"
+  },
+  {
+    "id": "MMM-MAT-017",
+    "type": "report",
+    "title": "A single dimensional reference can conceal scale and offset error in miniature features",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-017/README.md"
+  },
+  {
+    "id": "MMM-MAT-018",
+    "type": "report",
+    "title": "Refining an orthogonal digital grid need not improve an edge-count length estimate",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-018/README.md"
+  },
+  {
+    "id": "MMM-MAT-019",
+    "type": "report",
+    "title": "Fixed corner rounding imposes a scale-dependent nominal area penalty on miniature labels",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-019/README.md"
+  },
+  {
+    "id": "MMM-MAT-020",
+    "type": "report",
+    "title": "Common versus independent center errors change the geometric separation budget of miniature decorative cutouts",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-020/README.md"
+  },
+  {
+    "id": "MMM-MAT-021",
+    "type": "report",
+    "title": "Fixed translational and angular alignment errors have different miniaturization scaling",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-021/README.md"
+  },
+  {
+    "id": "MMM-MAT-022",
+    "type": "report",
+    "title": "Nominal connectedness can fail under a digital erosion allowance for miniature decorative motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-022/README.md"
+  },
+  {
+    "id": "MMM-MAT-023",
+    "type": "report",
+    "title": "In-plane rotation and clearance change a dimensioned envelope-fit screen for miniature decorative rectangles",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-023/README.md"
+  },
+  {
+    "id": "MMM-MAT-024",
+    "type": "report",
+    "title": "Orientation-sensitive vertical-adjacency proxy for connected miniature decorative pixel motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-024/README.md"
+  },
+  {
+    "id": "MMM-MAT-025",
+    "type": "report",
+    "title": "Local adjacency does not determine straight-path access to a central decorative tile: an exact abstract grid fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-025/README.md"
+  },
+  {
+    "id": "MMM-MAT-026",
+    "type": "report",
+    "title": "Local layer travel minimization can miss a global endpoint tie-break: a finite miniature decorative-grid fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-026/README.md"
+  },
+  {
+    "id": "MMM-MAT-027",
+    "type": "report",
+    "title": "Two diagonal measurements are insufficient to identify an ideal planar calibration metric",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-027/README.md"
+  },
+  {
+    "id": "MMM-MAT-028",
+    "type": "report",
+    "title": "Area and perimeter do not determine minimum orthogonal raster-run fragmentation in a digital miniature motif",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-028/README.md"
+  },
+  {
+    "id": "MMM-MAT-029",
+    "type": "report",
+    "title": "Coordinate-phase effects on ideal digital clearance in miniature benign geometry",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-029/README.md"
+  },
+  {
+    "id": "MMM-MAT-030",
+    "type": "report",
+    "title": "Equal area and perimeter do not identify enclosed voids in miniature digital motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-030/README.md"
+  },
+  {
+    "id": "MMM-MAT-031",
+    "type": "report",
+    "title": "Three ideal orthographic silhouette masks need not identify voxel volume of a connected miniature motif",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-031/README.md"
+  },
+  {
+    "id": "MMM-MAT-032",
+    "type": "report",
+    "title": "Equal partial-layer counts can hide unequal nominal material waste",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-032/README.md"
+  },
+  {
+    "id": "MMM-MAT-033",
+    "type": "report",
+    "title": "Equal digital area, perimeter and bounding spans can conceal balanced connected decomposition",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-033/README.md"
+  },
+  {
+    "id": "MMM-MAT-034",
+    "type": "report",
+    "title": "Total vertical adjacency and exact projected footprint can conceal an empty layer interface",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-034/README.md"
+  },
+  {
+    "id": "MMM-MAT-035",
+    "type": "report",
+    "title": "Equal digital area, perimeter and bounding spans can conceal planar second moments",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-035/README.md"
+  },
+  {
+    "id": "MMM-MAT-036",
+    "type": "report",
+    "title": "Intermediate grid rounding changes nominal miniature interval geometry",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-036/README.md"
+  },
+  {
+    "id": "MMM-MAT-037",
+    "type": "report",
+    "title": "Module orientation and nominal replacement area in miniature decorative tile layouts",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-037/README.md"
+  },
+  {
+    "id": "MMM-MAT-038",
+    "type": "report",
+    "title": "Four-cell occupancy and single-cell-loss orientation distinguishability in miniature decorative grids",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-038/README.md"
+  },
+  {
+    "id": "MMM-MAT-039",
+    "type": "report",
+    "title": "Identical corner geometry can yield different nominal volumes under alternative triangulations",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-039/README.md"
+  },
+  {
+    "id": "MMM-MAT-040",
+    "type": "report",
+    "title": "Closed edge counts and connectedness do not certify vertex-manifoldness in ideal triangle meshes",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-040/README.md"
+  },
+  {
+    "id": "MMM-MAT-041",
+    "type": "report",
+    "title": "Equal bounding spans and perimeter do not identify the number of critical cells in a miniature planar mask",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-041/README.md"
+  },
+  {
+    "id": "MMM-MAT-042",
+    "type": "report",
+    "title": "Corner-connected decorative masks can require additional material for edge connectivity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-042/README.md"
+  },
+  {
+    "id": "MMM-MAT-043",
+    "type": "report",
+    "title": "An overlapping rectangle cover can underestimate the number of nonoverlapping modules in miniature decorative masks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-043/README.md"
+  },
+  {
+    "id": "MMM-MAT-044",
+    "type": "report",
+    "title": "The trade-off between part count and distinct module sizes in miniature decorative masks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-044/README.md"
+  },
+  {
+    "id": "MMM-MAT-045",
+    "type": "report",
+    "title": "Equal nominal area, perimeter and spans do not identify a digital outer-margin budget for miniature decorative motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-045/README.md"
+  },
+  {
+    "id": "MMM-MAT-046",
+    "type": "report",
+    "title": "Nominal shape summaries do not identify best-phase digital coarsening loss in miniature decorative motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-046/README.md"
+  },
+  {
+    "id": "MMM-MAT-047",
+    "type": "report",
+    "title": "Rotation-dependent feasibility in paired miniature decorative footprint layouts",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-047/README.md"
+  },
+  {
+    "id": "MMM-MAT-048",
+    "type": "report",
+    "title": "Equal removed voxel volume does not identify exterior-connected voids",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-048/README.md"
+  },
+  {
+    "id": "MMM-MAT-049",
+    "type": "report",
+    "title": "Pairwise decorative orientation compatibility is not global cycle closure",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-049/README.md"
+  },
+  {
+    "id": "MMM-MAT-050",
+    "type": "report",
+    "title": "Traversal-dependent label transitions in miniature decorative digital markers",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-050/README.md"
+  },
+  {
+    "id": "MMM-MAT-051",
+    "type": "report",
+    "title": "Checkerboard balance and tileability of a tiny decorative digital mask",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-051/README.md"
+  },
+  {
+    "id": "MMM-MAT-052",
+    "type": "report",
+    "title": "Identical digital plaque area and perimeter can conceal exterior ligament width",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-052/README.md"
+  },
+  {
+    "id": "MMM-MAT-053",
+    "type": "report",
+    "title": "Equal digital volume, exposed area and bounding box can conceal minimum orientation contact",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-053/README.md"
+  },
+  {
+    "id": "MMM-MAT-054",
+    "type": "report",
+    "title": "Equal digital perimeter can conceal directional raster-run counts in small decorative masks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-054/README.md"
+  },
+  {
+    "id": "MMM-MAT-055",
+    "type": "report",
+    "title": "Initially detachable tiles do not identify connected disassembly paths",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-055/README.md"
+  },
+  {
+    "id": "MMM-MAT-056",
+    "type": "report",
+    "title": "Equal digital area and perimeter do not identify central-mirror completion cost",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-056/README.md"
+  },
+  {
+    "id": "MMM-MAT-057",
+    "type": "report",
+    "title": "A bounded negative result: perimeter identifies complete two-by-two patches in six-cell connected motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-057/README.md"
+  },
+  {
+    "id": "MMM-MAT-058",
+    "type": "report",
+    "title": "Radial spread is not determined by area, boundary length, bounding spans and centroid in a small digital-mask family",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-058/README.md"
+  },
+  {
+    "id": "MMM-MAT-059",
+    "type": "report",
+    "title": "Largest completely occupied rectangle is not determined by small-mask area, perimeter and spans",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-059/README.md"
+  },
+  {
+    "id": "MMM-MAT-060",
+    "type": "report",
+    "title": "Virtual decorative outlines: perimeter and spans do not identify boundary turn count",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-060/README.md"
+  },
+  {
+    "id": "MMM-MAT-061",
+    "type": "report",
+    "title": "Equal decorative mask area, perimeter and spans do not identify convex-hull area",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-061/README.md"
+  },
+  {
+    "id": "MMM-MAT-062",
+    "type": "report",
+    "title": "Fixed axis-aligned summaries can conceal diagonal bounding-box area in virtual decorative masks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-062/README.md"
+  },
+  {
+    "id": "MMM-MAT-063",
+    "type": "report",
+    "title": "Equal perimeter and axial spans do not determine virtual mask graph diameter",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-063/README.md"
+  },
+  {
+    "id": "MMM-MAT-064",
+    "type": "report",
+    "title": "Single-pass adjacency traversal of decorative virtual masks at fixed perimeter and spans",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-064/README.md"
+  },
+  {
+    "id": "MMM-MAT-065",
+    "type": "report",
+    "title": "Equal virtual mask area, perimeter and span do not determine minimum one-step marker coverage",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-065/README.md"
+  },
+  {
+    "id": "MMM-MAT-066",
+    "type": "report",
+    "title": "Equal digital perimeter and spans do not fix straight-strip packing capacity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-066/README.md"
+  },
+  {
+    "id": "MMM-MAT-067",
+    "type": "report",
+    "title": "Equal digital perimeter and bounding spans need not fix orthogonally convex completion cost",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-067/README.md"
+  },
+  {
+    "id": "MMM-MAT-068",
+    "type": "report",
+    "title": "A removal-side identifiability result for six-cell decorative grid motifs",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-068/README.md"
+  },
+  {
+    "id": "MMM-MAT-069",
+    "type": "report",
+    "title": "Pair separation and periodic pitch of repeated six-cell decorative motifs: a bounded grid result",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-069/README.md"
+  },
+  {
+    "id": "MMM-MAT-070",
+    "type": "report",
+    "title": "Equal decorative-mask area, perimeter and spans do not identify maximal quarter-turn overlap",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-070/README.md"
+  },
+  {
+    "id": "MMM-MAT-071",
+    "type": "report",
+    "title": "Marker-site separation capacity is not identified by area, perimeter and orthogonal spans",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/materials-additive-manufacturing/mmm-mat-071/README.md"
+  },
+  {
+    "id": "MMM-MICRO-001",
+    "type": "report",
+    "title": "When longevity-associated microbiome signals disagree: an estimand-aware comparison gate",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-001/README.md"
+  },
+  {
+    "id": "MMM-MICRO-002",
+    "type": "report",
+    "title": "Closure, absolute abundance and ratio interpretation: a synthetic microbiome counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-002/README.md"
+  },
+  {
+    "id": "MMM-MICRO-003",
+    "type": "report",
+    "title": "Equal underlying richness, unequal expected detection: an exact four-category microbiome-methods counterexample",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-003/README.md"
+  },
+  {
+    "id": "MMM-MICRO-004",
+    "type": "report",
+    "title": "Presence and abundance dissimilarity can rank artificial communities oppositely",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-004/README.md"
+  },
+  {
+    "id": "MMM-MICRO-005",
+    "type": "report",
+    "title": "Richness and abundance-weighted diversity can rank equal-depth samples oppositely",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-005/README.md"
+  },
+  {
+    "id": "MMM-MICRO-006",
+    "type": "report",
+    "title": "Aggregation can reverse synthetic relative-composition contrasts across two strata",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-006/README.md"
+  },
+  {
+    "id": "MMM-MICRO-007",
+    "type": "report",
+    "title": "Fixed taxonomic aggregation can hide anonymous community composition differences",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-007/README.md"
+  },
+  {
+    "id": "MMM-MICRO-008",
+    "type": "report",
+    "title": "Exact finite-depth null dissimilarity under anonymous multinomial sampling",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-008/README.md"
+  },
+  {
+    "id": "MMM-MICRO-009",
+    "type": "report",
+    "title": "Repeat-detection summaries can identify occupancy only under their stipulated observation law",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-009/README.md"
+  },
+  {
+    "id": "MMM-MICRO-010",
+    "type": "report",
+    "title": "Pooled compositional stability can conceal matched local turnover",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-010/README.md"
+  },
+  {
+    "id": "MMM-MICRO-011",
+    "type": "report",
+    "title": "Equal pair-match probability can conceal unequal three-draw clustering in finite anonymous communities",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-011/README.md"
+  },
+  {
+    "id": "MMM-MICRO-012",
+    "type": "report",
+    "title": "Directional ambiguity under uncertain relative observation efficiency: an exact anonymous two-component microbiome-methods fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-012/README.md"
+  },
+  {
+    "id": "MMM-MICRO-013",
+    "type": "report",
+    "title": "Equal pooled counts can conceal different expected local rarefied richness",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-013/README.md"
+  },
+  {
+    "id": "MMM-MICRO-014",
+    "type": "report",
+    "title": "Exchangeability units change exact permutation tails: a finite microbiome-methodology illustration",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-014/README.md"
+  },
+  {
+    "id": "MMM-MICRO-015",
+    "type": "report",
+    "title": "Identical richness and occurrence margins may conceal different descriptive co-presence graph topology",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-015/README.md"
+  },
+  {
+    "id": "MMM-MICRO-016",
+    "type": "report",
+    "title": "Fixed richness and pair-match concentration do not identify expected singleton counts",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-016/README.md"
+  },
+  {
+    "id": "MMM-MICRO-017",
+    "type": "report",
+    "title": "Raw-count pseudocount choice can reverse anonymous two-category log-ratio ordering",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-017/README.md"
+  },
+  {
+    "id": "MMM-MICRO-018",
+    "type": "report",
+    "title": "Subcomposition dominance does not preserve distance rankings: an exact anonymous microbiome-methods illustration",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-018/README.md"
+  },
+  {
+    "id": "MMM-MICRO-019",
+    "type": "report",
+    "title": "Equal leaf-level composition distance can conceal different internal tree-branch displacement",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-019/README.md"
+  },
+  {
+    "id": "MMM-MICRO-020",
+    "type": "report",
+    "title": "Equal raw Bray–Curtis dissimilarity and richness can conceal abundance-total differences",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-020/README.md"
+  },
+  {
+    "id": "MMM-MICRO-021",
+    "type": "report",
+    "title": "Equal expected rarefied richness does not guarantee equal subsampling uncertainty",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-021/README.md"
+  },
+  {
+    "id": "MMM-MICRO-022",
+    "type": "report",
+    "title": "Exact finite rarefaction curves identify anonymous abundance spectra, but short prefixes need not",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-022/README.md"
+  },
+  {
+    "id": "MMM-MICRO-023",
+    "type": "report",
+    "title": "Does rounded rarefaction preserve an anonymous count spectrum?",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/life-sciences/mmm-micro-023/README.md"
+  },
+  {
+    "id": "MMM-MICRO-024",
+    "type": "report",
+    "title": "Exact finite-sample loss comparison for two diversity concentration estimators",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-024/README.md"
+  },
+  {
+    "id": "MMM-MICRO-025",
+    "type": "report",
+    "title": "Sharp anonymous richness bounds under set-valued observation labels",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-025/README.md"
+  },
+  {
+    "id": "MMM-MICRO-026",
+    "type": "report",
+    "title": "Equal pooled abundance and unequal stratified two-label detection",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology/mmm-micro-026/README.md"
+  },
+  {
+    "id": "MMM-MICRO-027",
+    "type": "report",
+    "title": "Equal anonymized feature richness does not identify rooted branch coverage",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiology-methods/mmm-micro-027/README.md"
+  },
+  {
+    "id": "MMM-MICRO-028",
+    "type": "report",
+    "title": "Equal pair-match concentration does not determine exact complete detection at minimum sample depth",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbial-ecology-methods/mmm-micro-028/README.md"
+  },
+  {
+    "id": "MMM-MICRO-029",
+    "type": "report",
+    "title": "Bray–Curtis ties need not preserve squared Hellinger distances in an exact compositional fixture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbial-ecology-methods/mmm-micro-029/README.md"
+  },
+  {
+    "id": "MMM-MICRO-030",
+    "type": "report",
+    "title": "Equal-depth expected richness and reference coverage often rank anonymous abundance profiles oppositely",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbial-ecology-methods/mmm-micro-030/README.md"
+  },
+  {
+    "id": "MMM-MICRO-031",
+    "type": "report",
+    "title": "Pooled synthetic category counts and sample-deletion concentration",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbial-ecology-methods/mmm-micro-031/README.md"
+  },
+  {
+    "id": "MMM-MICRO-032",
+    "type": "report",
+    "title": "Pairwise Bray–Curtis and pooled abundance do not identify the three-sample common mass",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiome-ecology/mmm-micro-032/README.md"
+  },
+  {
+    "id": "MMM-MICRO-033",
+    "type": "report",
+    "title": "Equal finite pair-match concentration does not identify conditional two-label sample balance",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiome-ecology/mmm-micro-033/README.md"
+  },
+  {
+    "id": "MMM-MICRO-034",
+    "type": "report",
+    "title": "Independent versus disjoint finite subsamples: exact shared-label richness in an anonymous count frame",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiome-ecology-methods/mmm-micro-034/README.md"
+  },
+  {
+    "id": "MMM-MICRO-035",
+    "type": "report",
+    "title": "Conditional next-draw discovery at identical observed richness in a finite anonymous frame",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/microbiome-ecology-methods/mmm-micro-035/README.md"
+  },
+  {
+    "id": "MMM-SRF-001",
+    "type": "report",
+    "title": "Preserving the structure of Serbian ethnobotanical evidence: exact family-richness bounds from a Zlatibor survey",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-001/README.md"
+  },
+  {
+    "id": "MMM-SRF-002",
+    "type": "report",
+    "title": "Distinguishing two-face correspondence from planar symmetry in documenting Pirot kilim knowledge",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-002/README.md"
+  },
+  {
+    "id": "MMM-SRF-003",
+    "type": "report",
+    "title": "Linked participation as a topology, not a measure of cultural transmission",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-003/README.md"
+  },
+  {
+    "id": "MMM-SRF-004",
+    "type": "report",
+    "title": "Elapsed time is not hands-on time: documentation of traditional craft knowledge",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-004/README.md"
+  },
+  {
+    "id": "MMM-SRF-005",
+    "type": "report",
+    "title": "Transmission pathways can share contributors: a synthetic heritage documentation method",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-005/README.md"
+  },
+  {
+    "id": "MMM-SRF-006",
+    "type": "report",
+    "title": "Selection bounds for interpreting exhibits of vernacular architecture",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-006/README.md"
+  },
+  {
+    "id": "MMM-SRF-007",
+    "type": "report",
+    "title": "Adjacent-layer documentation counts versus two-step continuity in a cultural transmission record",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-007/README.md"
+  },
+  {
+    "id": "MMM-SRF-008",
+    "type": "report",
+    "title": "Heritage documentation and the difference between document multiplicity and evidentiary lineage",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-008/README.md"
+  },
+  {
+    "id": "MMM-SRF-009",
+    "type": "report",
+    "title": "Year-level documentation chronology for three Serbian intangible-heritage entries",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-009/README.md"
+  },
+  {
+    "id": "MMM-SRF-010",
+    "type": "report",
+    "title": "Document role and language labels in three Serbian intangible-heritage nomination listings",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-010/README.md"
+  },
+  {
+    "id": "MMM-SRF-011",
+    "type": "report",
+    "title": "Reported ethnobotanical richness alone cannot identify cross-survey taxonomic overlap",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-011/README.md"
+  },
+  {
+    "id": "MMM-SRF-012",
+    "type": "report",
+    "title": "Documented channels of transmission are not a complete cultural-transmission inventory",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnology/mmm-srf-012/README.md"
+  },
+  {
+    "id": "MMM-SRF-013",
+    "type": "report",
+    "title": "Aggregate denominator consistency in one published Serbian ethnobotanical survey",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-013/README.md"
+  },
+  {
+    "id": "MMM-SRF-014",
+    "type": "report",
+    "title": "Selection sensitivity for published maize-landrace cultivation documentation in eastern Serbia",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/agricultural-ethnography/mmm-srf-014/README.md"
+  },
+  {
+    "id": "MMM-SRF-015",
+    "type": "report",
+    "title": "Precision and denominator consistency in an eastern Serbian ethnobotanical documentation index",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-015/README.md"
+  },
+  {
+    "id": "MMM-SRF-016",
+    "type": "report",
+    "title": "Counting Serbian intangible-heritage participation after the 2026 inscriptions",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/cultural-heritage/mmm-srf-016/README.md"
+  },
+  {
+    "id": "MMM-SRF-017",
+    "type": "report",
+    "title": "Bounds on repeated cross-survey documentation from four Pčinja ethnobotanical overlap margins",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-017/README.md"
+  },
+  {
+    "id": "MMM-SRF-018",
+    "type": "report",
+    "title": "The documented capacity range of Zlakusa pottery does not determine geometric scale",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/vernacular-craft-documentation/mmm-srf-018/README.md"
+  },
+  {
+    "id": "MMM-SRF-019",
+    "type": "report",
+    "title": "Conditional family-richness bounds for a Kopaonik ethnobotanical comparison",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-019/README.md"
+  },
+  {
+    "id": "MMM-SRF-020",
+    "type": "report",
+    "title": "Pirot wild-food knowledge reports do not identify respondent participation ordering",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-020/README.md"
+  },
+  {
+    "id": "MMM-SRF-021",
+    "type": "report",
+    "title": "Register counts and within-group landrace shares describe different aspects of Serbian agricultural heritage",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/agricultural-heritage/mmm-srf-021/README.md"
+  },
+  {
+    "id": "MMM-SRF-022",
+    "type": "report",
+    "title": "Crop-label representation under hypothetical subsampling of a documented cereal collection",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/agricultural-heritage/mmm-srf-022/README.md"
+  },
+  {
+    "id": "MMM-SRF-023",
+    "type": "report",
+    "title": "Locality-deletion sensitivity of reported traditional pear harvest-date coverage in one Serbian study",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/agricultural-heritage/mmm-srf-023/README.md"
+  },
+  {
+    "id": "MMM-SRF-024",
+    "type": "report",
+    "title": "Approximate pottery collection inventories and a conditional stock-flow reconciliation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/material-culture/mmm-srf-024/README.md"
+  },
+  {
+    "id": "MMM-SRF-025",
+    "type": "report",
+    "title": "Locality concentration is not identified by participant and locality totals: conditional bounds for Serbian ethnobotanical documentation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-025/README.md"
+  },
+  {
+    "id": "MMM-SRF-026",
+    "type": "report",
+    "title": "Inventory identifiers do not order the documented dates of selected Serbian craft objects",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/material-culture/mmm-srf-026/README.md"
+  },
+  {
+    "id": "MMM-SRF-027",
+    "type": "report",
+    "title": "Exact multiplicity-profile bounds for three reported nonmedical use categories in the Tara ethnobotanical inventory",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/ethnobotany/mmm-srf-027/README.md"
+  },
+  {
+    "id": "MMM-SRL-001",
+    "type": "report",
+    "title": "The reversible layer: grapheme segmentation and information loss in Serbian Latin–Cyrillic conversion",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-001/README.md"
+  },
+  {
+    "id": "MMM-SRL-002",
+    "type": "report",
+    "title": "Corpus weighting and spacing metadata in two contemporary Serbian UD treebanks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-002/README.md"
+  },
+  {
+    "id": "MMM-SRL-003",
+    "type": "report",
+    "title": "Counts of constructions versus distinctions among functions: a finite case-loss audit",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-003/README.md"
+  },
+  {
+    "id": "MMM-SRL-004",
+    "type": "report",
+    "title": "Reporting precision and direction of an acoustic duration comparison: a synthetic Serbian linguistic methods note",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-004/README.md"
+  },
+  {
+    "id": "MMM-SRL-005",
+    "type": "report",
+    "title": "Missing attestations and weighted disagreement bounds in dialect-map comparison",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-005/README.md"
+  },
+  {
+    "id": "MMM-SRL-006",
+    "type": "report",
+    "title": "Possible earliest attestation under interval chronology and a stipulated witness relation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-006/README.md"
+  },
+  {
+    "id": "MMM-SRL-007",
+    "type": "report",
+    "title": "Aggregate dependency length does not determine interleaving arcs: a finite audit motivated by Serbian treebanks",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-007/README.md"
+  },
+  {
+    "id": "MMM-SRL-008",
+    "type": "report",
+    "title": "Precedence constraint count and linear-extension ambiguity: a South Slavic syntax methods note",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-008/README.md"
+  },
+  {
+    "id": "MMM-SRL-009",
+    "type": "report",
+    "title": "Joint missingness of abstract pitch and length cues: limits of marginal availability",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-009/README.md"
+  },
+  {
+    "id": "MMM-SRL-010",
+    "type": "report",
+    "title": "Total dependency length does not identify rooted depth: synthetic Serbian treebank methods",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-010/README.md"
+  },
+  {
+    "id": "MMM-SRL-011",
+    "type": "report",
+    "title": "Equal morphological category margins do not identify paired agreement",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-011/README.md"
+  },
+  {
+    "id": "MMM-SRL-012",
+    "type": "report",
+    "title": "Equal adjacent category counts do not identify three-position diversity",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-012/README.md"
+  },
+  {
+    "id": "MMM-SRL-013",
+    "type": "report",
+    "title": "A finite negative result for lemma–form ambiguity under symmetric token margins",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-013/README.md"
+  },
+  {
+    "id": "MMM-SRL-014",
+    "type": "report",
+    "title": "Dependency-label inventories across two Serbian UD treebanks: sensitivity to subtype collapsing",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-014/README.md"
+  },
+  {
+    "id": "MMM-SRL-015",
+    "type": "report",
+    "title": "Singular case counts need not preserve the ranking of marginal case totals: Serbian UD SET metadata",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-015/README.md"
+  },
+  {
+    "id": "MMM-SRL-016",
+    "type": "report",
+    "title": "Comparative-degree counts and conditional proportions in contemporary Serbian UD SET",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-016/README.md"
+  },
+  {
+    "id": "MMM-SRL-017",
+    "type": "report",
+    "title": "POS-filter loss of VerbForm annotations in contemporary Serbian UD SET",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-017/README.md"
+  },
+  {
+    "id": "MMM-SRL-018",
+    "type": "report",
+    "title": "Rounding-aware pooled and macro agreement bounds for four Serbian UD relation profiles",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-018/README.md"
+  },
+  {
+    "id": "MMM-SRL-019",
+    "type": "report",
+    "title": "Serbian UD adverbial clause direction: subset bounds from public relation margins",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-019/README.md"
+  },
+  {
+    "id": "MMM-SRL-020",
+    "type": "report",
+    "title": "Serbian case distribution contrast depends on POS weighting",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-020/README.md"
+  },
+  {
+    "id": "MMM-SRL-021",
+    "type": "report",
+    "title": "Relation mix offsets the mean dependency-distance contrast in two Serbian UD inventories",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-021/README.md"
+  },
+  {
+    "id": "MMM-SRL-022",
+    "type": "report",
+    "title": "The mean dependency distance does not identify direction-specific mean distance: two Serbian UD metadata examples",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-022/README.md"
+  },
+  {
+    "id": "MMM-SRL-023",
+    "type": "report",
+    "title": "Multivalued pronoun-type annotations change denominator-sensitive comparisons in Serbian UD metadata",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-023/README.md"
+  },
+  {
+    "id": "MMM-SRL-024",
+    "type": "report",
+    "title": "Ranking contemporary Serbian SET part-of-speech categories by form diversity depends on denominator",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-024/README.md"
+  },
+  {
+    "id": "MMM-SRL-025",
+    "type": "report",
+    "title": "Person and ordinary Number among Serbian SET possessive-number annotations: sharp margin-only contrast bounds",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-025/README.md"
+  },
+  {
+    "id": "MMM-SRL-026",
+    "type": "report",
+    "title": "Serbian SET Voice annotation: passive-label share depends on part-of-speech eligibility",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-026/README.md"
+  },
+  {
+    "id": "MMM-SRL-027",
+    "type": "report",
+    "title": "Marginal Definite, Number and Degree counts do not certify conditional feature association in Serbian SET",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/linguistics/mmm-srl-027/README.md"
+  },
+  {
+    "id": "MMM-SRS-001",
+    "type": "report",
+    "title": "Viminacium and the geometry of site weighting: a sensitivity bound for archaeogenetic aggregation",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology-archaeogenetics/mmm-srs-001/README.md"
+  },
+  {
+    "id": "MMM-SRS-002",
+    "type": "report",
+    "title": "Marginal chronology uncertainty and event-order inference: an abstract audit inspired by Vinča-Belo Brdo",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-002/README.md"
+  },
+  {
+    "id": "MMM-SRS-003",
+    "type": "report",
+    "title": "Net population change versus regional redistribution in the 2011 and 2022 Serbian censuses",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-003/README.md"
+  },
+  {
+    "id": "MMM-SRS-004",
+    "type": "report",
+    "title": "Dependence of reservoir-correction uncertainty can alter interval ordering",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-004/README.md"
+  },
+  {
+    "id": "MMM-SRS-005",
+    "type": "report",
+    "title": "Fragment-count rank need not identify vessel-count rank: a bounded archaeological formation model",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-005/README.md"
+  },
+  {
+    "id": "MMM-SRS-006",
+    "type": "report",
+    "title": "What five-year age bins identify about an under-18 population share: Serbia, 2002 and 2022",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-006/README.md"
+  },
+  {
+    "id": "MMM-SRS-007",
+    "type": "report",
+    "title": "Household prevalence versus resident prevalence of one-person households in Serbia: a rounding-bounded contrast",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-007/README.md"
+  },
+  {
+    "id": "MMM-SRS-008",
+    "type": "report",
+    "title": "Population-size and reported literacy-rate components of aggregate count change, Serbia 2011–2022",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-008/README.md"
+  },
+  {
+    "id": "MMM-SRS-009",
+    "type": "report",
+    "title": "Recovery sensitivity and direction ambiguity in archaeological assemblage comparison",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-009/README.md"
+  },
+  {
+    "id": "MMM-SRS-010",
+    "type": "report",
+    "title": "Pooled chronological bin counts can conceal shared temporal occupancy across archaeological contexts",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-010/README.md"
+  },
+  {
+    "id": "MMM-SRS-011",
+    "type": "report",
+    "title": "Equal abstract spatial coverage does not identify intersection of contextual observation windows",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-011/README.md"
+  },
+  {
+    "id": "MMM-SRS-012",
+    "type": "report",
+    "title": "Denominator-sensitive interpretation of Serbia's 2022 census migration characteristics",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/demography/mmm-srs-012/README.md"
+  },
+  {
+    "id": "MMM-SRS-013",
+    "type": "report",
+    "title": "Accumulated structure counts and possible simultaneous occupancy: conditional bounds inspired by Drenovac",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-013/README.md"
+  },
+  {
+    "id": "MMM-SRS-014",
+    "type": "report",
+    "title": "Disjoint modeled end-date intervals and conditional duration bounds: Stublina (Supska)",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-014/README.md"
+  },
+  {
+    "id": "MMM-SRS-015",
+    "type": "report",
+    "title": "Ordinal attainment thresholds cross even under extreme unknown allocations: Serbian 2022 census aggregate",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-015/README.md"
+  },
+  {
+    "id": "MMM-SRS-016",
+    "type": "report",
+    "title": "Reported radiocarbon measurements versus repetition-adjusted documentary units at Lepenski Vir",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-016/README.md"
+  },
+  {
+    "id": "MMM-SRS-017",
+    "type": "report",
+    "title": "Rising reported small-settlement population can coexist with falling average settlement size",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-017/README.md"
+  },
+  {
+    "id": "MMM-SRS-018",
+    "type": "report",
+    "title": "Cross-document consistency audit of Serbia's 2022 dwelling occupancy summary",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-018/README.md"
+  },
+  {
+    "id": "MMM-SRS-019",
+    "type": "report",
+    "title": "Exposure-dependent interpretation of five documented Sajlovo 5 Neolithic burials",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-019/README.md"
+  },
+  {
+    "id": "MMM-SRS-020",
+    "type": "report",
+    "title": "Svinjarička Čuka small-find table reconciliation and conditional textile-category shares",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-020/README.md"
+  },
+  {
+    "id": "MMM-SRS-021",
+    "type": "report",
+    "title": "Detection-ratio thresholds for observed Late Neolithic site densities in Braničevo",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/archaeology/mmm-srs-021/README.md"
+  },
+  {
+    "id": "MMM-SRS-022",
+    "type": "report",
+    "title": "Age-band composition and reported female population shares: a two-band Serbian census example",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-022/README.md"
+  },
+  {
+    "id": "MMM-SRS-023",
+    "type": "report",
+    "title": "A top-coded household tail: conditional mean bounds from the 2011 and 2022 Serbian censuses",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/historical-demography/mmm-srs-023/README.md"
+  },
+  {
+    "id": "MMM-SRS-024",
+    "type": "report",
+    "title": "Sensitivity of an adult economic-activity contrast to a nonstandard unpaid-housework inclusion indicator",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/social-demography/mmm-srs-024/README.md"
+  },
+  {
+    "id": "MMM-SRS-025",
+    "type": "report",
+    "title": "Legal marital-status distribution contrast robust to unknown-category allocations in Serbian 2022 census aggregates",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/social-demography/mmm-srs-025/README.md"
+  },
+  {
+    "id": "MMM-SRS-026",
+    "type": "report",
+    "title": "Regional contrasts in reported disability status under common versus independent missing-status allocations",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/social-demography/mmm-srs-026/README.md"
+  },
+  {
+    "id": "MMM-SRS-027",
+    "type": "report",
+    "title": "Regional heterogeneity in the 2022 Serbian census family-type association",
+    "genre": "Research note",
+    "URL": "https://github.com/millosh/shs/blob/main/social-demography/mmm-srs-027/README.md"
+  }
+]
