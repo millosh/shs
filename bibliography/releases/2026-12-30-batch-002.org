@@ -1,0 +1,103 @@
+* SHS research release — 30 December 2026, batch 002
+- Independent bibliography supplement for this release.
+- 19 internally reviewed research notes: 18 finite computational studies and one literature-based historical-linguistics synthesis.
+- This supplement is not yet incorporated into the canonical catalogue or whole-corpus bibliography. It lists only newly qualified work and its directly observed, public source links.
+- Source locations are not evidence of exhaustive reading, endorsement, or peer review.
+
+** Humanities and linguistics
+*** Historical linguistics and literary-language ecology
+**** Research notes
+- [[file:../../linguistics/moebius-language-ecology-20261230/README.md][MOEBIUS-LANGUAGE-ECOLOGY-20261230-001 — Beyond Orthographic Reform: The Historical Literary-Language Ecology of Nineteenth-Century Serbian]]
+
+**** Bibliographical notes
+- [[https://doi.org/10.18485/kud_kp.2018.ch3][10.18485/kud_kp.2018.ch3]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://www.rastko.rs/filologija/stil/pdf/26%20Maksimovic_s7.pdf][PDF]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://dijahronija.fil.rs/uploads/prijave/Vodich%20kroz%20kurs%20ISKJ%202025.pdf][PDF]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://dijahronija.fil.rs/uploads/prijave/ISKJ%20preporuke%208%202020.pdf][PDF]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://katalog.fpn.bg.ac.rs/sites/default/files/2024-10/Cultural%20Transfer%20Europe-Serbia-6.pdf][Collection PDF]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://doi.org/10.18485/mks_srpska_slavistika.2025.17.ch8][10.18485/mks_srpska_slavistika.2025.17.ch8]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://inslav.ru/sites/default/files/editions/balkanskiy_tezaurus.pdf][conference collection]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://doi.org/10.18485/fpn_ctes_mic.2023.ch6][10.18485/fpn_ctes_mic.2023.ch6]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+- [[https://doi.org/10.31168/2618-8597.2019.15.21][10.31168/2618-8597.2019.15.21]] — MOEBIUS-LANGUAGE-ECOLOGY-20261230-001
+
+Start from Milanović’s competing literary-language typologies and Nomachi’s study of the 1823 Rajić edition; distinguish graphic, morphological, syntactic, lexical and institutional evidence. Read Vuk/Daničić editions and the university historical-language course leads against contemporaneous newspaper, literary, vernacular and dialectological witnesses. Retain multilingual transmission and bidirectional influences. The Möbius synthesis proposes hypotheses; it does not yet establish corpus frequencies.
+
+** Molecular and cellular biology
+*** Molecular measurement, biomarkers and aging research
+**** Research notes
+- [[file:../../cell-biology-methods/mmm-bio-038/README.md][MMM-BIO-038 — Pooled recovery conceals object-level recall in a synthetic segmentation fixture]]
+- [[file:../../cell-biology-methods/mmm-bio-040/README.md][MMM-BIO-040 — Marginally identical proteomic summaries and incompatible paired-sign inferences]]
+- [[file:../../cell-biology-methods/mmm-bio-041/README.md][MMM-BIO-041 — Equal total measurement counts need not identify variance under clustered replication]]
+- [[file:../../cell-biology-methods/mmm-bio-042/README.md][MMM-BIO-042 — Equal binary channel overlap can conceal different local spatial adjacency]]
+
+**** Bibliographical notes
+- [[https://pmc.ncbi.nlm.nih.gov/articles/PMC2817684/][https://pmc.ncbi.nlm.nih.gov/articles/PMC2817684/]] — MMM-BIO-041
+- [[https://pmc.ncbi.nlm.nih.gov/articles/PMC12727829/][https://pmc.ncbi.nlm.nih.gov/articles/PMC12727829/]] — MMM-BIO-040
+- [[https://pmc.ncbi.nlm.nih.gov/articles/PMC3074624/][https://pmc.ncbi.nlm.nih.gov/articles/PMC3074624/]] — MMM-BIO-042
+- [[https://www.nature.com/articles/s41592-023-02151-z][https://www.nature.com/articles/s41592-023-02151-z]] — MMM-BIO-038
+- [[https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/signtest.htm][https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/signtest.htm]] — MMM-BIO-040
+
+Metrics Reloaded, Dunn et al. on colocalization, matched-sample proteomics methods, NIST sign tests and Lazic on pseudoreplication offer complementary methodological contexts. Preserve the observation unit, matching identifiers, clustering, spatial definition and estimand; synthetic fixtures demonstrate non-identification, not biological changes.
+
+*** Metabolic control, cell dynamics and biochemical kinetics
+**** Research notes
+- [[file:../../cell-biology-methods/mmm-bio-039/README.md][MMM-BIO-039 — Identical first-order transition counts do not identify persistence in synthetic binary time series]]
+
+**** Bibliographical notes
+- [[https://www.nature.com/articles/nature09232][https://www.nature.com/articles/nature09232]] — MMM-BIO-039
+
+** Microbiology
+*** Microbial ecology, diversity and compositional measurement
+**** Research notes
+- [[file:../../microbiome-ecology-methods/mmm-micro-036/README.md][MMM-MICRO-036 — Equal pooled abundance and within-stratum pair concentration need not identify four-stratum homogeneous detection]]
+- [[file:../../microbiome-ecology-methods/mmm-micro-037/README.md][MMM-MICRO-037 — Expected sample Jaccard similarity is not the ratio of expected intersection and union]]
+- [[file:../../microbiome-ecology-methods/mmm-micro-038/README.md][MMM-MICRO-038 — Equal pair-match concentration need not identify five-draw strict-majority probability]]
+- [[file:../../microbiome-ecology-methods/mmm-micro-039/README.md][MMM-MICRO-039 — Identical pairwise occurrence and richness summaries can hide conditional three-label incidence]]
+
+**** Bibliographical notes
+- [[https://pmc.ncbi.nlm.nih.gov/articles/PMC9991891/][https://pmc.ncbi.nlm.nih.gov/articles/PMC9991891/]] — MMM-MICRO-037
+- [[https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1010491][https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1010491]] — MMM-MICRO-039
+- [[https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0032118][https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0032118]] — MMM-MICRO-038
+- [[https://pubmed.ncbi.nlm.nih.gov/22719823/][https://pubmed.ncbi.nlm.nih.gov/22719823/]] — MMM-MICRO-038
+- [[https://doi.org/10.1890/11-1952.1][DOI]] — MMM-MICRO-036
+
+Read Chao and Jost on coverage, Hu and Satten on depth-sensitive presence/absence inference, the HMP diversity discussion on Simpson concentration, and microbial correlations research separately. Finite examples distinguish higher-order events, conditional incidences and nonlinear similarity estimands from lower-order summaries; do not infer interactions or actual microbial probabilities.
+
+** Materials science and engineering
+*** Miniaturization and design geometry
+**** Research notes
+- [[file:../../materials-additive-manufacturing/mmm-mat-078/README.md][MMM-MAT-078 — Solid square and cross-shaped local footprints in connected virtual mosaics]]
+- [[file:../../materials-additive-manufacturing/mmm-mat-079/README.md][MMM-MAT-079 — Nominal square-feature count does not identify worst single-cell feature loss in a virtual miniature mosaic]]
+
+**** Bibliographical notes
+- [[https://www.nist.gov/publications/design-additive-manufacturing-ontology-support-manufacturability-analysis][A Design for Additive Manufacturing Ontology to Support Manufacturability Analysis]] — MMM-MAT-078, MMM-MAT-079
+
+*** Dimensional metrology, tolerances and assembly
+**** Research notes
+- [[file:../../materials-additive-manufacturing/mmm-mat-075/README.md][MMM-MAT-075 — Equal centroid and total second moment do not identify directional shape spread in miniature virtual markers]]
+
+**** Bibliographical notes
+- [[https://www.nist.gov/publications/investigating-role-geometric-dimensioning-and-tolerancing-additive-manufacturing][https://www.nist.gov/publications/investigating-role-geometric-dimensioning-and-tolerancing-additive-manufacturing]] — MMM-MAT-075
+
+NIST’s GD&T discussion supports the need for explicit geometric specification and process qualification. Equal centroid and total central moment need not determine anisotropy; the finite marker example must remain separate from calibrated dimensional metrology.
+
+*** Digital geometry, mesh representations and slicing
+**** Research notes
+- [[file:../../materials-additive-manufacturing/mmm-mat-072/README.md][MMM-MAT-072 — Equal span and perimeter do not determine internal detour burden in six-cell decorative motifs]]
+- [[file:../../materials-additive-manufacturing/mmm-mat-073/README.md][MMM-MAT-073 — Spanning-tree counts in small connected decorative lattice masks: a finite boundary counterexample]]
+- [[file:../../materials-additive-manufacturing/mmm-mat-074/README.md][MMM-MAT-074 — Single-cell articulation count does not determine two-cell disconnection burden in small decorative lattice masks]]
+- [[file:../../materials-additive-manufacturing/mmm-mat-076/README.md][MMM-MAT-076 — Equal geodesic distance sums need not identify redundant shortest paths in virtual miniature masks]]
+- [[file:../../materials-additive-manufacturing/mmm-mat-080/README.md][MMM-MAT-080 — Equal planar perimeter, spans and articulation count can conceal adjacency bridges]]
+
+**** Bibliographical notes
+- [[https://www.nist.gov/publications/design-additive-manufacturing-ontology-support-manufacturability-analysis][A Design for Additive Manufacturing Ontology to Support Manufacturability Analysis]] — MMM-MAT-072, MMM-MAT-073, MMM-MAT-074, MMM-MAT-076, MMM-MAT-080
+
+The NIST additive-manufacturing ontology distinguishes design features from process and material parameters. The exact small-mask studies address different geometric summaries (detours, spanning trees, joint vertex deletion, shortest-path multiplicity, bridges); these are graph properties, not evidence of mechanical or manufacturing performance.
+
+*** Manufacturing layout and resource efficiency
+**** Research notes
+- [[file:../../materials-additive-manufacturing/mmm-mat-077/README.md][MMM-MAT-077 — Candidate square patches versus disjoint tile cover in miniature virtual mosaics]]
+
+**** Bibliographical notes
+- [[https://www.nist.gov/publications/design-additive-manufacturing-ontology-support-manufacturability-analysis][A Design for Additive Manufacturing Ontology to Support Manufacturability Analysis]] — MMM-MAT-077
+

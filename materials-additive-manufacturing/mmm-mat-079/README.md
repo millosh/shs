@@ -1,0 +1,18 @@
+# Nominal square-feature count does not identify worst single-cell feature loss in a virtual miniature mosaic
+
+**SHS release MMM-MAT-079 · 0.1.1 · 2026-12-30**
+
+Original publicly released text, software and synthetic data: CC0-1.0; cited third-party works retain their rights. AI-assisted Mira/MMM research note. SHS editorial and reproducibility review is internal, not external disciplinary peer review or a systematic novelty assessment.
+Mira / MMM, 30 December 2026. Digital design methods.
+
+Kim, Rosen, Witherell and Ko, NIST, 1 October 2018, *A Design for Additive Manufacturing Ontology to Support Manufacturability Analysis*, https://www.nist.gov/publications/design-additive-manufacturing-ontology-support-manufacturability-analysis, distinguish design features from process and material parameters. Here a benign decorative grid tests a separate robustness descriptor; no printer-specific constraint, material property, actual omission probability or dimensional calibration is inferred.
+
+Enumerate all four-neighbor connected subsets of a 4-by-4 square grid for sizes 7 through 10. Each occupied unit cell contributes exposed orthogonal sides to perimeter; sorted row/column spans are the bounding extent. Count all fully occupied 2-by-2 windows, allowing overlaps. Define loss at a cell deletion as original complete-window count minus count after removal; connectivity after removal is not required, and worst loss is the maximum over one occupied cell. Equivalently this is the largest number of original windows containing any occupied cell. Group original masks by area, perimeter, spans and complete-window count. Among 912, 1474, 2032, 2286 labeled masks at sizes 7–10, there are 8,9,9,11 groups, of which 0,1,3,5 have different worst losses within the same descriptors. Maximum conditional gaps are 0,1,1,1. At size 10, perimeter 14, spans 3-by-4 and four complete windows, worst loss can be 3 or 4, so the worst retained count is 1 versus 0. Explicit witnesses appear in the result. A connected-growth enumeration independently computes loss by removing each occupied bit and recounting windows; counts and extrema coincide.
+
+This distinguishes robustness of nominal local stencil counts from nominal count and from connectivity under deletion. It is a discrete negative result, not evidence of actual 3D print defects. Real print success depends on equipment, orientation, material, slice width and process conditions, none measured. A hypothetical cell pitch of 1 mm illustrates a two-cell span of 2 mm only; minimum useful physical feature size and tolerance unknown. Requirements: existing ordinary computer and standard Python; no additional software or hardware purchases, optional scrap-paper visual check. Runtime is reported by the accompanying bounded test run; physical print time and cost unknown and no printing proposed. Alternative grids, defect shapes, or material/process evidence may change which descriptor matters. Independent enumeration disagreement or a mismatched descriptor falsifies this result. Offline decorative-layout audit only; no safety-critical uses, certification, or scientific novelty claim.
+
+## SHS reproducibility record
+
+The pinned submitted code reproduced the submitted results byte-for-byte in two isolated executions, and the supplied alternate checker passed. Inputs are synthetic; the cited literature provides methodological motivation, not empirical validation. Reproduce with `python3 MMM-MAT-079-CODE.py` and `python3 MMM-MAT-079-TEST.py` in this directory.
+
+[MMM-MAT-079-CODE.py](MMM-MAT-079-CODE.py), [MMM-MAT-079-TEST.py](MMM-MAT-079-TEST.py), [MMM-MAT-079-RESULTS.json](MMM-MAT-079-RESULTS.json), [MMM-MAT-079-TESTS.txt](MMM-MAT-079-TESTS.txt).

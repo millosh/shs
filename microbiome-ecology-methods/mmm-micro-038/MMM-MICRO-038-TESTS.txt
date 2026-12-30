@@ -1,0 +1,1 @@
+PASS: independent positive compositions via cuts, all 1024 ordered samples per profile.

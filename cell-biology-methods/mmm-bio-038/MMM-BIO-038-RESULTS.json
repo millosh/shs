@@ -1,0 +1,30 @@
+{
+  "object_sizes": [
+    2,
+    3,
+    5,
+    8
+  ],
+  "recovered_total": 9,
+  "pooled_recall": "1/2",
+  "feasible_count_allocations": 70,
+  "objects_at_least_half_covered_histogram": {
+    "1": 6,
+    "2": 40,
+    "3": 24
+  },
+  "macro_recall_min": "3/10",
+  "macro_recall_max": "7/10",
+  "macro_min_witness": [
+    0,
+    0,
+    1,
+    8
+  ],
+  "macro_max_witness": [
+    2,
+    3,
+    4,
+    0
+  ]
+}

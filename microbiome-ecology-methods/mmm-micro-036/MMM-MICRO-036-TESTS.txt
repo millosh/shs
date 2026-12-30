@@ -1,0 +1,1 @@
+PASS: explicit 625 stratified draws per allocation; pair counts and homogeneous extrema agree.

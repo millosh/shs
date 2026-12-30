@@ -1,0 +1,217 @@
+[
+  {
+    "cells": 8,
+    "connected_masks": 1474,
+    "groups": 9,
+    "ambiguous_groups": 1,
+    "max_patch_count_gap": 1,
+    "descriptor": [
+      14,
+      3,
+      4,
+      2
+    ],
+    "min_disjoint_patches": 1,
+    "max_disjoint_patches": 2,
+    "min_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "max_mask": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11
+    ],
+    "part_counts": [
+      2,
+      5
+    ]
+  },
+  {
+    "cells": 9,
+    "connected_masks": 2032,
+    "groups": 9,
+    "ambiguous_groups": 3,
+    "max_patch_count_gap": 1,
+    "descriptor": [
+      16,
+      4,
+      4,
+      2
+    ],
+    "min_disjoint_patches": 1,
+    "max_disjoint_patches": 2,
+    "min_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      12
+    ],
+    "max_mask": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      10,
+      11,
+      14,
+      15
+    ],
+    "part_counts": [
+      3,
+      6
+    ]
+  },
+  {
+    "cells": 10,
+    "connected_masks": 2286,
+    "groups": 11,
+    "ambiguous_groups": 5,
+    "max_patch_count_gap": 1,
+    "descriptor": [
+      18,
+      4,
+      4,
+      2
+    ],
+    "min_disjoint_patches": 1,
+    "max_disjoint_patches": 2,
+    "min_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12
+    ],
+    "max_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      13,
+      14
+    ],
+    "part_counts": [
+      4,
+      7
+    ]
+  },
+  {
+    "cells": 11,
+    "connected_masks": 2000,
+    "groups": 10,
+    "ambiguous_groups": 4,
+    "max_patch_count_gap": 1,
+    "descriptor": [
+      20,
+      4,
+      4,
+      2
+    ],
+    "min_disjoint_patches": 1,
+    "max_disjoint_patches": 2,
+    "min_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12
+    ],
+    "max_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      13,
+      14
+    ],
+    "part_counts": [
+      5,
+      8
+    ]
+  },
+  {
+    "cells": 12,
+    "connected_masks": 1236,
+    "groups": 10,
+    "ambiguous_groups": 5,
+    "max_patch_count_gap": 1,
+    "descriptor": [
+      22,
+      4,
+      4,
+      2
+    ],
+    "min_disjoint_patches": 1,
+    "max_disjoint_patches": 2,
+    "min_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13
+    ],
+    "max_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      14,
+      15
+    ],
+    "part_counts": [
+      6,
+      9
+    ]
+  }
+]

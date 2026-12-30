@@ -1,0 +1,1 @@
+PASS: connected growth and independent pairwise moment identity for sizes six, seven, eight.

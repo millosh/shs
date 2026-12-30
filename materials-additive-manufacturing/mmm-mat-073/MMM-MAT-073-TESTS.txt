@@ -1,0 +1,1 @@
+PASS: growth-generated six- and seven-cell masks and explicit spanning trees agree with determinant.

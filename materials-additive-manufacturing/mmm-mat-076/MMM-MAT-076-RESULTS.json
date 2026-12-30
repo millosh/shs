@@ -1,0 +1,101 @@
+[
+  {
+    "size": 6,
+    "connected_masks": 496,
+    "descriptor_groups": 18,
+    "ambiguous_groups": 0,
+    "max_multiplicity_gap": 0,
+    "descriptor": [
+      14,
+      3,
+      4,
+      35
+    ],
+    "min_count": 0,
+    "max_count": 0,
+    "min_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8
+    ],
+    "max_mask": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8
+    ]
+  },
+  {
+    "size": 7,
+    "connected_masks": 912,
+    "descriptor_groups": 23,
+    "ambiguous_groups": 2,
+    "max_multiplicity_gap": 2,
+    "descriptor": [
+      14,
+      3,
+      4,
+      42
+    ],
+    "min_count": 5,
+    "max_count": 7,
+    "min_mask": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "max_mask": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      10
+    ]
+  },
+  {
+    "size": 8,
+    "connected_masks": 1474,
+    "descriptor_groups": 54,
+    "ambiguous_groups": 6,
+    "max_multiplicity_gap": 4,
+    "descriptor": [
+      16,
+      4,
+      4,
+      60
+    ],
+    "min_count": 6,
+    "max_count": 10,
+    "min_mask": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      13
+    ],
+    "max_mask": [
+      1,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      14
+    ]
+  }
+]

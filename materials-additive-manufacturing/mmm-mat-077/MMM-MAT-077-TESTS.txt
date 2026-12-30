@@ -1,0 +1,1 @@
+PASS: independent connected growth and exact tile-cover recursion, all connected masks of 8–12 cells.

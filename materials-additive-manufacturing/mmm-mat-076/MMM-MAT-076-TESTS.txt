@@ -1,0 +1,1 @@
+PASS: alternate connected-set growth, Floyd-Warshall and recursive path oracle; all 6–8-cell masks and witnesses.

@@ -1,0 +1,1 @@
+PASS: same exact single, pair and richness margins; conditional ABC and ABD triple completion exchange 0 and 1

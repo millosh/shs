@@ -1,0 +1,1 @@
+PASS: 496 connected masks by growth enumeration; Floyd-Warshall and group extrema agree.

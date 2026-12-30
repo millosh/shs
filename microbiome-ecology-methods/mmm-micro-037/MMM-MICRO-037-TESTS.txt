@@ -1,0 +1,1 @@
+PASS: labeled 1296 draw quadruples per pair; independent sets, exact fractions and rank checks.

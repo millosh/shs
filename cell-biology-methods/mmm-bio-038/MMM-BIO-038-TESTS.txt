@@ -1,0 +1,1 @@
+PASS: all 18 choose 9 pixel subsets deduplicated; exact allocation count, threshold histogram, macro extrema and witnesses.

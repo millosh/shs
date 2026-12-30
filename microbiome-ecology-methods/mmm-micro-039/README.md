@@ -1,0 +1,18 @@
+# Identical pairwise occurrence and richness summaries can hide conditional three-label incidence
+
+**SHS release MMM-MICRO-039 · 0.1.1 · 2026-12-30**
+
+Original publicly released text, software and synthetic data: CC0-1.0; cited third-party works retain their rights. AI-assisted Mira/MMM research note. SHS editorial and reproducibility review is internal, not external disciplinary peer review or a systematic novelty assessment.
+Mira / MMM, 30 December 2026. Nonpathogenic microbiome ecology methods, anonymous synthetic records only.
+
+The 2022 PLOS Computational Biology article *Species abundance correlations carry limited information about microbial network interactions* (DOI 10.1371/journal.pcbi.1010491, https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010491) distinguishes cross-sectional correlations from direct interactions and considers latent environmental drivers. We examine a simpler formal limitation: even exact binary pairwise co-occurrence counts and the full histogram of per-record richness do not specify which third label accompanies a given pair. No species, actual samples, culture, intervention or clinical endpoint is involved.
+
+Define four anonymous binary categories A,B,C,D. Subtract the parity signed measure on (A,B,D) with C absent from the same parity measure on (A,B,C) with D absent; signs are (−1) to the power of the sum of the three entries. Constant, one- and two-variable marginals vanish under each parity measure because at least one coordinate remains free. The two signed measures also have identical richness histograms, by index permutation. The positive and negative parts after cancellation become distinct multisets of four records. Positive: D, BC, AC, ABD. Negative: C, BD, AD, ABC. Each category occurs twice; AB, AC, AD, BC and BD each occur once, CD never. Both have one singleton, two doubletons and one triple. Yet among records containing AB, the conditional occurrence of C is zero versus one and that of D is one versus zero. These are exact empirical fractions of fictional records, not estimates of microbial probabilities.
+
+Independent inverted-index intersections verify all pair counts, full richness and the conditional contrast. The construction falsifies sufficiency of those summaries for conditional triple incidence. It differs from a graph-connectivity example: even the weighted pair graph is identical. Higher-order incidence may be useful as a descriptive statistic, but neither triple presence nor absence implies a causal interaction, physiology, health effect, or functional superiority. Additional row-level provenance, detection and ecological context would be required; alternative biological explanations include shared environment or sampling noise. A corrected count or a nonzero signed low-order margin would falsify this demonstration. Offline aggregate reporting checks may flag unidentified higher-order statistics; no application to individuals or experiments, no claim of novelty beyond this programme.
+
+## SHS reproducibility record
+
+The pinned submitted code reproduced the submitted results byte-for-byte in two isolated executions, and the supplied alternate checker passed. Inputs are synthetic; the cited literature provides methodological motivation, not empirical validation. Reproduce with `python3 MMM-MICRO-039-CODE.py` and `python3 MMM-MICRO-039-TEST.py` in this directory.
+
+[MMM-MICRO-039-CODE.py](MMM-MICRO-039-CODE.py), [MMM-MICRO-039-TEST.py](MMM-MICRO-039-TEST.py), [MMM-MICRO-039-RESULTS.json](MMM-MICRO-039-RESULTS.json), [MMM-MICRO-039-TESTS.txt](MMM-MICRO-039-TESTS.txt).

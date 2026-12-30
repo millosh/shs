@@ -1,0 +1,36 @@
+{
+  "compositions": 10,
+  "pairs": 55,
+  "strict_rank_reversals": 36,
+  "unequal_estimands": 55,
+  "witness": [
+    {
+      "a": [
+        1,
+        1,
+        4
+      ],
+      "b": [
+        1,
+        2,
+        3
+      ],
+      "expected_J": "1909/3888",
+      "ratio_expected": "1205/2827"
+    },
+    {
+      "a": [
+        1,
+        2,
+        3
+      ],
+      "b": [
+        1,
+        2,
+        3
+      ],
+      "expected_J": "313/648",
+      "ratio_expected": "625/1463"
+    }
+  ]
+}

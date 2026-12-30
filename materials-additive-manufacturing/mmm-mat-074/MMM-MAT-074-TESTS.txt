@@ -1,0 +1,1 @@
+PASS: independent connected growth and component counts; all six/seven-cell groups and extrema.

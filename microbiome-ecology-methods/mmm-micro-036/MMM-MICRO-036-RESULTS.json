@@ -1,0 +1,152 @@
+{
+  "frame": "four labelled strata of five synthetic units each; pooled 10 A and 10 B; independent uniform one draw per stratum",
+  "pooled_iid_homogeneous_probability": "1/8",
+  "allocations": 146,
+  "groups_with_variable_homogeneous_probability": 1,
+  "groups": [
+    {
+      "within_stratum_matching_pairs": 16,
+      "count": 6,
+      "min": "72/625",
+      "max": "72/625",
+      "min_witness": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "max_witness": [
+        3,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 18,
+      "count": 8,
+      "min": "59/625",
+      "max": "59/625",
+      "min_witness": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "max_witness": [
+        4,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 20,
+      "count": 24,
+      "min": "48/625",
+      "max": "48/625",
+      "min_witness": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_witness": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 24,
+      "count": 30,
+      "min": "4/125",
+      "max": "32/625",
+      "min_witness": [
+        0,
+        3,
+        3,
+        4
+      ],
+      "max_witness": [
+        4,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 26,
+      "count": 24,
+      "min": "3/125",
+      "max": "3/125",
+      "min_witness": [
+        0,
+        2,
+        4,
+        4
+      ],
+      "max_witness": [
+        5,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 28,
+      "count": 24,
+      "min": "0",
+      "max": "0",
+      "min_witness": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "max_witness": [
+        5,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 32,
+      "count": 24,
+      "min": "0",
+      "max": "0",
+      "min_witness": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "max_witness": [
+        5,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "within_stratum_matching_pairs": 40,
+      "count": 6,
+      "min": "0",
+      "max": "0",
+      "min_witness": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "max_witness": [
+        5,
+        5,
+        0,
+        0
+      ]
+    }
+  ]
+}
