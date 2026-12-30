@@ -1,0 +1,41 @@
+{
+  "comparative_count_order": [
+    "ADV",
+    "ADJ",
+    "DET"
+  ],
+  "comparative_share_order": [
+    "DET",
+    "ADV",
+    "ADJ"
+  ],
+  "nonpositive_comparative_share_order": [
+    "DET",
+    "ADV",
+    "ADJ"
+  ],
+  "rows": {
+    "ADJ": {
+      "comparative_given_nonpositive": "229/429",
+      "comparative_share": "229/10967",
+      "comparative_to_superlative": "229/200",
+      "nonempty": 10967,
+      "superlative_share": "200/10967"
+    },
+    "ADV": {
+      "comparative_given_nonpositive": "121/135",
+      "comparative_share": "121/1521",
+      "comparative_to_superlative": "121/14",
+      "nonempty": 3042,
+      "superlative_share": "14/1521"
+    },
+    "DET": {
+      "comparative_given_nonpositive": "33/34",
+      "comparative_share": "33/149",
+      "comparative_to_superlative": "33",
+      "nonempty": 149,
+      "superlative_share": "1/149"
+    }
+  },
+  "total_nonempty": 14158
+}

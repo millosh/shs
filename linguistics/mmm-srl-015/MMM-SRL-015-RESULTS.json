@@ -1,0 +1,37 @@
+{
+  "case_counts": {
+    "Acc": 5125,
+    "Dat": 608,
+    "Gen": 8158,
+    "Ins": 1085,
+    "Loc": 2837,
+    "Nom": 5995,
+    "Voc": 2
+  },
+  "case_annotated": 23810,
+  "singular_among_case_annotated": 17402,
+  "difference_bounds": [
+    -4245,
+    8158
+  ],
+  "endpoint_singular_allocations": [
+    {
+      "Gen": 1750,
+      "Nom": 5995,
+      "Acc": 5125,
+      "Dat": 608,
+      "Ins": 1085,
+      "Loc": 2837,
+      "Voc": 2
+    },
+    {
+      "Gen": 8158,
+      "Nom": 0,
+      "Acc": 5125,
+      "Dat": 608,
+      "Ins": 1085,
+      "Loc": 2426,
+      "Voc": 0
+    }
+  ]
+}

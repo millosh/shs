@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "NOUN": [
+      3233,
+      6422,
+      23817
+    ],
+    "ADJ": [
+      2381,
+      5125,
+      11661
+    ],
+    "VERB": [
+      1268,
+      3069,
+      8413
+    ],
+    "PROPN": [
+      2123,
+      2745,
+      7412
+    ]
+  },
+  "ratios": {
+    "NOUN": {
+      "types_per_token": "6422/23817",
+      "types_per_lemma": "6422/3233",
+      "tokens_per_lemma": "23817/3233"
+    },
+    "ADJ": {
+      "types_per_token": "5125/11661",
+      "types_per_lemma": "5125/2381",
+      "tokens_per_lemma": "11661/2381"
+    },
+    "VERB": {
+      "types_per_token": "3069/8413",
+      "types_per_lemma": "3069/1268",
+      "tokens_per_lemma": "8413/1268"
+    },
+    "PROPN": {
+      "types_per_token": "2745/7412",
+      "types_per_lemma": "2745/2123",
+      "tokens_per_lemma": "7412/2123"
+    }
+  },
+  "ranks": {
+    "types_per_token": [
+      "ADJ",
+      "PROPN",
+      "VERB",
+      "NOUN"
+    ],
+    "types_per_lemma": [
+      "VERB",
+      "ADJ",
+      "NOUN",
+      "PROPN"
+    ],
+    "tokens_per_lemma": [
+      "NOUN",
+      "VERB",
+      "ADJ",
+      "PROPN"
+    ]
+  }
+}

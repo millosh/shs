@@ -1,0 +1,19 @@
+{
+  "frame": 10562,
+  "Def": 9885,
+  "Sing": 7182,
+  "Degree_Pos": 10133,
+  "projected_feasible_triples": 85701150,
+  "conditional_difference_min": "-677/6753",
+  "conditional_difference_max": "677/2951",
+  "min_witness_d_s_j": [
+    9456,
+    6753,
+    6076
+  ],
+  "max_witness_d_s_j": [
+    9456,
+    7182,
+    7182
+  ]
+}

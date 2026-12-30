@@ -1,0 +1,19 @@
+{
+  "VERB_AUX_tokens": 14616,
+  "all_by_label": {
+    "Conv": 281,
+    "Fin": 10169,
+    "Inf": 791,
+    "Part": 4751
+  },
+  "all_tokens": 15992,
+  "excluded_all_fraction": "172/1999",
+  "excluded_by_VERB_AUX": 1376,
+  "excluded_labels": {
+    "Conv": 281,
+    "Fin": 0,
+    "Inf": 0,
+    "Part": 1095
+  },
+  "excluded_participial_fraction": "1095/4751"
+}

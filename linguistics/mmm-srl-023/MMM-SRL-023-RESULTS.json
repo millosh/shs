@@ -1,0 +1,33 @@
+{
+  "exact_set_counts": {
+    "Dem": 1349,
+    "Ind": 263,
+    "Int,Rel": 1752,
+    "Neg": 66,
+    "Prs": 2852,
+    "Tot": 304
+  },
+  "token_denominator": 6586,
+  "incidence_counts": {
+    "Dem": 1349,
+    "Ind": 263,
+    "Int": 1752,
+    "Neg": 66,
+    "Prs": 2852,
+    "Rel": 1752,
+    "Tot": 304
+  },
+  "incidence_denominator": 8338,
+  "combined_token_share": "876/3293",
+  "combined_incidence_share": "1752/4169",
+  "personal_token_share": "1426/3293",
+  "personal_incidence_share": "1426/4169",
+  "forced_split_Int_range": [
+    0,
+    1752
+  ],
+  "forced_split_Rel_range": [
+    0,
+    1752
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "ambiguous_summary_classes": 0,
+  "assignments": 1680,
+  "classes": {
+    "3": {
+      "ambiguous_forms": [
+        0
+      ],
+      "max_witness": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "min_witness": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "5": {
+      "ambiguous_forms": [
+        2
+      ],
+      "max_witness": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "min_witness": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "6": {
+      "ambiguous_forms": [
+        3
+      ],
+      "max_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "min_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    "7": {
+      "ambiguous_forms": [
+        3
+      ],
+      "max_witness": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "min_witness": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "9": {
+      "ambiguous_forms": [
+        3
+      ],
+      "max_witness": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "min_witness": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}

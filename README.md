@@ -2,7 +2,7 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**284 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**300 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
@@ -14,7 +14,7 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Economics and business](#economics-and-business) | 9 |
 | [Operations research](#operations-research) | 6 |
 | [Social sciences](#social-sciences) | 31 |
-| [Humanities and linguistics](#humanities-and-linguistics) | 25 |
+| [Humanities and linguistics](#humanities-and-linguistics) | 41 |
 | [Architecture and urban studies](#architecture-and-urban-studies) | 2 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
 | [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
@@ -233,6 +233,22 @@ Each note appears once, under the discipline of its central research question ra
 - [Joint missingness of abstract pitch and length cues: limits of marginal availability](linguistics/mmm-srl-009/)
 - [Total dependency length does not identify rooted depth: synthetic Serbian treebank methods](linguistics/mmm-srl-010/)
 - [Equal morphological category margins do not identify paired agreement](linguistics/mmm-srl-011/)
+- [Equal adjacent category counts do not identify three-position diversity](linguistics/mmm-srl-012/)
+- [A finite negative result for lemma–form ambiguity under symmetric token margins](linguistics/mmm-srl-013/)
+- [Dependency-label inventories across two Serbian UD treebanks: sensitivity to subtype collapsing](linguistics/mmm-srl-014/)
+- [Singular case counts need not preserve the ranking of marginal case totals: Serbian UD SET metadata](linguistics/mmm-srl-015/)
+- [Comparative-degree counts and conditional proportions in contemporary Serbian UD SET](linguistics/mmm-srl-016/)
+- [POS-filter loss of VerbForm annotations in contemporary Serbian UD SET](linguistics/mmm-srl-017/)
+- [Rounding-aware pooled and macro agreement bounds for four Serbian UD relation profiles](linguistics/mmm-srl-018/)
+- [Serbian UD adverbial clause direction: subset bounds from public relation margins](linguistics/mmm-srl-019/)
+- [Serbian case distribution contrast depends on POS weighting](linguistics/mmm-srl-020/)
+- [Relation mix offsets the mean dependency-distance contrast in two Serbian UD inventories](linguistics/mmm-srl-021/)
+- [The mean dependency distance does not identify direction-specific mean distance: two Serbian UD metadata examples](linguistics/mmm-srl-022/)
+- [Multivalued pronoun-type annotations change denominator-sensitive comparisons in Serbian UD metadata](linguistics/mmm-srl-023/)
+- [Ranking contemporary Serbian SET part-of-speech categories by form diversity depends on denominator](linguistics/mmm-srl-024/)
+- [Person and ordinary Number among Serbian SET possessive-number annotations: sharp margin-only contrast bounds](linguistics/mmm-srl-025/)
+- [Serbian SET Voice annotation: passive-label share depends on part-of-speech eligibility](linguistics/mmm-srl-026/)
+- [Marginal Definite, Number and Degree counts do not certify conditional feature association in Serbian SET](linguistics/mmm-srl-027/)
 
 ### History and philosophy of mathematics and technology
 

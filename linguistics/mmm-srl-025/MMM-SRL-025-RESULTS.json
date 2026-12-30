@@ -1,0 +1,21 @@
+{
+  "total": 371,
+  "third": 281,
+  "singular": 292,
+  "intersection": [
+    202,
+    281
+  ],
+  "difference_bounds": [
+    "-79/281",
+    "79/90"
+  ],
+  "difference_pp": [
+    -28.11387900355872,
+    87.77777777777777
+  ],
+  "positive_cases": 60,
+  "negative_cases": 20,
+  "ties": 0,
+  "min_positive": 222
+}

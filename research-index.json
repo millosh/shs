@@ -1187,6 +1187,166 @@
                 "margins",
                 "paired agreement"
               ]
+            },
+            {
+              "id": "MMM-SRL-012",
+              "title": "Equal adjacent category counts do not identify three-position diversity",
+              "path": "linguistics/mmm-srl-012/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "trigram diversity",
+                "adjacent-pair margins"
+              ]
+            },
+            {
+              "id": "MMM-SRL-013",
+              "title": "A finite negative result for lemma–form ambiguity under symmetric token margins",
+              "path": "linguistics/mmm-srl-013/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "lemma-form ambiguity",
+                "symmetric margins"
+              ]
+            },
+            {
+              "id": "MMM-SRL-014",
+              "title": "Dependency-label inventories across two Serbian UD treebanks: sensitivity to subtype collapsing",
+              "path": "linguistics/mmm-srl-014/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "dependency inventories",
+                "Jaccard similarity"
+              ]
+            },
+            {
+              "id": "MMM-SRL-015",
+              "title": "Singular case counts need not preserve the ranking of marginal case totals: Serbian UD SET metadata",
+              "path": "linguistics/mmm-srl-015/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "case annotation",
+                "margin bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRL-016",
+              "title": "Comparative-degree counts and conditional proportions in contemporary Serbian UD SET",
+              "path": "linguistics/mmm-srl-016/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "degree annotation",
+                "denominator sensitivity"
+              ]
+            },
+            {
+              "id": "MMM-SRL-017",
+              "title": "POS-filter loss of VerbForm annotations in contemporary Serbian UD SET",
+              "path": "linguistics/mmm-srl-017/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "VerbForm",
+                "annotation eligibility"
+              ]
+            },
+            {
+              "id": "MMM-SRL-018",
+              "title": "Rounding-aware pooled and macro agreement bounds for four Serbian UD relation profiles",
+              "path": "linguistics/mmm-srl-018/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "agreement",
+                "rounding bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRL-019",
+              "title": "Serbian UD adverbial clause direction: subset bounds from public relation margins",
+              "path": "linguistics/mmm-srl-019/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "adverbial clauses",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRL-020",
+              "title": "Serbian case distribution contrast depends on POS weighting",
+              "path": "linguistics/mmm-srl-020/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "case distributions",
+                "standardization"
+              ]
+            },
+            {
+              "id": "MMM-SRL-021",
+              "title": "Relation mix offsets the mean dependency-distance contrast in two Serbian UD inventories",
+              "path": "linguistics/mmm-srl-021/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "dependency distance",
+                "mixture decomposition"
+              ]
+            },
+            {
+              "id": "MMM-SRL-022",
+              "title": "The mean dependency distance does not identify direction-specific mean distance: two Serbian UD metadata examples",
+              "path": "linguistics/mmm-srl-022/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "dependency distance",
+                "direction bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRL-023",
+              "title": "Multivalued pronoun-type annotations change denominator-sensitive comparisons in Serbian UD metadata",
+              "path": "linguistics/mmm-srl-023/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "multivalued annotation",
+                "token vs incidence"
+              ]
+            },
+            {
+              "id": "MMM-SRL-024",
+              "title": "Ranking contemporary Serbian SET part-of-speech categories by form diversity depends on denominator",
+              "path": "linguistics/mmm-srl-024/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "lexical diversity",
+                "denominator sensitivity"
+              ]
+            },
+            {
+              "id": "MMM-SRL-025",
+              "title": "Person and ordinary Number among Serbian SET possessive-number annotations: sharp margin-only contrast bounds",
+              "path": "linguistics/mmm-srl-025/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "possessive-number annotation",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRL-026",
+              "title": "Serbian SET Voice annotation: passive-label share depends on part-of-speech eligibility",
+              "path": "linguistics/mmm-srl-026/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "Voice annotation",
+                "POS selection"
+              ]
+            },
+            {
+              "id": "MMM-SRL-027",
+              "title": "Marginal Definite, Number and Degree counts do not certify conditional feature association in Serbian SET",
+              "path": "linguistics/mmm-srl-027/",
+              "secondary_topics": [
+                "Serbian corpus methodology",
+                "Definite annotation",
+                "conditional association"
+              ]
             }
           ]
         },

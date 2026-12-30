@@ -1,0 +1,44 @@
+{
+  "rows": {
+    "NOUN-amod-ADJ": {
+      "agree": 8276,
+      "printed_percent": 93,
+      "denominator_range": [
+        8852,
+        8947
+      ]
+    },
+    "NOUN-det-DET": {
+      "agree": 1659,
+      "printed_percent": 98,
+      "denominator_range": [
+        1685,
+        1701
+      ]
+    },
+    "ADJ-nsubj-NOUN": {
+      "agree": 672,
+      "printed_percent": 91,
+      "denominator_range": [
+        735,
+        742
+      ]
+    },
+    "VERB-nsubj-PROPN": {
+      "agree": 655,
+      "printed_percent": 56,
+      "denominator_range": [
+        1160,
+        1180
+      ]
+    }
+  },
+  "pooled_agreement_range": [
+    "1877/2095",
+    "1877/2072"
+  ],
+  "macro_agreement_range": [
+    "30466751449/36258540624",
+    "20580078397/24222966880"
+  ]
+}

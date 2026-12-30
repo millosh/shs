@@ -1,0 +1,34 @@
+{
+  "SET": {
+    "n": 7534,
+    "left": 5880,
+    "right": 1654,
+    "total_distance": 25450,
+    "left_subtotal_bounds": [
+      5880,
+      23796
+    ],
+    "left_minus_right_bounds": [
+      "-8958/827",
+      "1493/490"
+    ],
+    "tie_subtotal": "74823000/3767",
+    "strict_sign_reversal_possible": true
+  },
+  "ParCoLab": {
+    "n": 2549,
+    "left": 2040,
+    "right": 509,
+    "total_distance": 7664,
+    "left_subtotal_bounds": [
+      2040,
+      7155
+    ],
+    "left_minus_right_bounds": [
+      "-5115/509",
+      "341/136"
+    ],
+    "tie_subtotal": "15634560/2549",
+    "strict_sign_reversal_possible": true
+  }
+}

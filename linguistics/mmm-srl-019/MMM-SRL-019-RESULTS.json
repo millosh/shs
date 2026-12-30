@@ -1,0 +1,28 @@
+{
+  "SET": {
+    "total": 750,
+    "forward": 535,
+    "verb_verb": 414,
+    "conditional_count_bounds": [
+      199,
+      414
+    ],
+    "conditional_percent_bounds": [
+      48.067632850241544,
+      100.0
+    ]
+  },
+  "ParCoLab": {
+    "total": 1165,
+    "forward": 786,
+    "verb_verb": 660,
+    "conditional_count_bounds": [
+      281,
+      660
+    ],
+    "conditional_percent_bounds": [
+      42.57575757575758,
+      100.0
+    ]
+  }
+}

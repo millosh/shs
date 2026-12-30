@@ -1,0 +1,3 @@
+PASS independent decimal rounding interval and all feasible integer subtotals
+
+SHS 2026-12-30, Python 3.12.16: two identical generator outputs match pinned JSON; supplied alternate test passed. Internal review only.

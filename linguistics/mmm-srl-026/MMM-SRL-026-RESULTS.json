@@ -1,0 +1,31 @@
+{
+  "rows": [
+    [
+      "VERB",
+      3352,
+      0,
+      5061
+    ],
+    [
+      "ADJ",
+      0,
+      1094,
+      10567
+    ],
+    [
+      "AUX",
+      304,
+      0,
+      5899
+    ]
+  ],
+  "tagged": 4750,
+  "total_three_pos": 26277,
+  "pass_tagged_share": "547/2375",
+  "pass_three_pos_share": "1094/26277",
+  "verb_aux_pass_tagged_share": "0",
+  "minimal_included_adjective_pass_for_threshold": {
+    "1/10": 407,
+    "1/5": 914
+  }
+}
