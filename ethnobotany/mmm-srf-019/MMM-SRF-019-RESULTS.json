@@ -1,0 +1,9 @@
+{
+  "hypothetical_N": 825,
+  "families": 80,
+  "draw": 83,
+  "minimum_expected": 8.947878787878787,
+  "maximum_expected": 53.339281571016436,
+  "observed_family_count": 41,
+  "inside_expected_range": true
+}

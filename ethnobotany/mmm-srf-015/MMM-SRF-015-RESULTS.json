@@ -1,0 +1,41 @@
+{
+  "reported_respondents": 34,
+  "abstract_hundredths": [
+    56,
+    53,
+    41,
+    29,
+    26,
+    24,
+    21
+  ],
+  "counts_conditioned_on_34": {
+    "56": [
+      19
+    ],
+    "53": [
+      18
+    ],
+    "41": [
+      14
+    ],
+    "29": [
+      10
+    ],
+    "26": [
+      9
+    ],
+    "24": [
+      8
+    ],
+    "21": [
+      7
+    ]
+  },
+  "table_alternative_hundredths": 30,
+  "table_alternative_counts_on_34": [],
+  "denominators_1_to_34_all_abstract": [
+    34
+  ],
+  "denominators_1_to_34_including_alternative": []
+}

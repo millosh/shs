@@ -1,0 +1,22 @@
+{
+  "total_rows": 15,
+  "locality_counts": {
+    "Progoreoci": 2,
+    "Jezdina": 11,
+    "Samaila": 1,
+    "Gornji Milanovac": 1
+  },
+  "monthly_counts": {
+    "7": 5,
+    "8": 7,
+    "9": 1,
+    "10": 2
+  },
+  "full_span_days": 74,
+  "leave_one_locality_out_days": {
+    "Progoreoci": 69,
+    "Jezdina": 28,
+    "Samaila": 74,
+    "Gornji Milanovac": 74
+  }
+}

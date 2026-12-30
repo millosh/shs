@@ -1,0 +1,47 @@
+{
+  "rows": {
+    "fluvisols": [
+      11,
+      "25.6"
+    ],
+    "cambisols": [
+      9,
+      "55.0"
+    ],
+    "phaeozem": [
+      4,
+      "7.0"
+    ]
+  },
+  "known_site_density_per_area_percentage_point": {
+    "fluvisols": 0.4296875,
+    "cambisols": 0.16363636363636364,
+    "phaeozem": 0.5714285714285714
+  },
+  "tie_relative_detection": {
+    "fluvisols/cambisols": {
+      "tie_detection_ratio": "3025/1152",
+      "decimal": 2.6258680555555554,
+      "area_round_interval": [
+        2.6183669049166127,
+        2.633398564905414
+      ]
+    },
+    "phaeozem/fluvisols": {
+      "tie_detection_ratio": "512/385",
+      "decimal": 1.3298701298701299,
+      "area_round_interval": [
+        1.31785944551902,
+        1.342053629823414
+      ]
+    },
+    "phaeozem/cambisols": {
+      "tie_detection_ratio": "220/63",
+      "decimal": 3.492063492063492,
+      "area_round_interval": [
+        3.46414499605989,
+        3.5203836930455634
+      ]
+    }
+  }
+}

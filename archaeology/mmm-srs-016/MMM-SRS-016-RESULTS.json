@@ -1,0 +1,31 @@
+{
+  "adjusted_units_conditional": 99,
+  "all_measurements": 111,
+  "conditional_prehistoric_unique_bounds": [
+    93,
+    99
+  ],
+  "other_context_measurements": 6,
+  "prehistoric_context_measurements": 105,
+  "repeat_excess": 12,
+  "rows": {
+    "animal_bone": {
+      "adjusted_share": "5/11",
+      "listed_repetition_adjusted_units": 45,
+      "measurement_share": "47/111",
+      "measurements": 47
+    },
+    "charcoal": {
+      "adjusted_share": "7/33",
+      "listed_repetition_adjusted_units": 21,
+      "measurement_share": "25/111",
+      "measurements": 25
+    },
+    "human_bone": {
+      "adjusted_share": "1/3",
+      "listed_repetition_adjusted_units": 33,
+      "measurement_share": "13/37",
+      "measurements": 39
+    }
+  }
+}

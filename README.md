@@ -2,7 +2,7 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**348 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**380 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
@@ -13,7 +13,7 @@ Source-traceable research infrastructure and open intellectual work across the s
 | [Systems science and control theory](#systems-science-and-control-theory) | 14 |
 | [Economics and business](#economics-and-business) | 9 |
 | [Operations research](#operations-research) | 9 |
-| [Social sciences](#social-sciences) | 39 |
+| [Social sciences](#social-sciences) | 71 |
 | [Humanities and linguistics](#humanities-and-linguistics) | 46 |
 | [Architecture and urban studies](#architecture-and-urban-studies) | 3 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
@@ -202,6 +202,22 @@ Each note appears once, under the discipline of its central research question ra
 - [Document role and language labels in three Serbian intangible-heritage nomination listings](ethnology/mmm-srf-010/)
 - [Reported ethnobotanical richness alone cannot identify cross-survey taxonomic overlap](ethnobotany/mmm-srf-011/)
 - [Similarity and undirected contact-component summaries do not determine minimum origin count in an abstract history model](anthropology-methods/mmm-main-135/)
+- [Documented channels of transmission are not a complete cultural-transmission inventory](ethnology/mmm-srf-012/)
+- [Aggregate denominator consistency in one published Serbian ethnobotanical survey](ethnobotany/mmm-srf-013/)
+- [Selection sensitivity for published maize-landrace cultivation documentation in eastern Serbia](agricultural-ethnography/mmm-srf-014/)
+- [Precision and denominator consistency in an eastern Serbian ethnobotanical documentation index](ethnobotany/mmm-srf-015/)
+- [Counting Serbian intangible-heritage participation after the 2026 inscriptions](cultural-heritage/mmm-srf-016/)
+- [Bounds on repeated cross-survey documentation from four Pčinja ethnobotanical overlap margins](ethnobotany/mmm-srf-017/)
+- [The documented capacity range of Zlakusa pottery does not determine geometric scale](vernacular-craft-documentation/mmm-srf-018/)
+- [Conditional family-richness bounds for a Kopaonik ethnobotanical comparison](ethnobotany/mmm-srf-019/)
+- [Pirot wild-food knowledge reports do not identify respondent participation ordering](ethnobotany/mmm-srf-020/)
+- [Register counts and within-group landrace shares describe different aspects of Serbian agricultural heritage](agricultural-heritage/mmm-srf-021/)
+- [Crop-label representation under hypothetical subsampling of a documented cereal collection](agricultural-heritage/mmm-srf-022/)
+- [Locality-deletion sensitivity of reported traditional pear harvest-date coverage in one Serbian study](agricultural-heritage/mmm-srf-023/)
+- [Approximate pottery collection inventories and a conditional stock-flow reconciliation](material-culture/mmm-srf-024/)
+- [Locality concentration is not identified by participant and locality totals: conditional bounds for Serbian ethnobotanical documentation](ethnobotany/mmm-srf-025/)
+- [Inventory identifiers do not order the documented dates of selected Serbian craft objects](material-culture/mmm-srf-026/)
+- [Exact multiplicity-profile bounds for three reported nonmedical use categories in the Tara ethnobotanical inventory](ethnobotany/mmm-srf-027/)
 
 ### Identity studies and cultural evolution
 
@@ -232,6 +248,12 @@ Each note appears once, under the discipline of its central research question ra
 - [Pooled chronological bin counts can conceal shared temporal occupancy across archaeological contexts](archaeology/mmm-srs-010/)
 - [Equal abstract spatial coverage does not identify intersection of contextual observation windows](archaeology/mmm-srs-011/)
 - [Stratigraphic rank envelopes need not identify the number of compatible relative sequences](archaeology/mmm-main-118/)
+- [Accumulated structure counts and possible simultaneous occupancy: conditional bounds inspired by Drenovac](archaeology/mmm-srs-013/)
+- [Disjoint modeled end-date intervals and conditional duration bounds: Stublina (Supska)](archaeology/mmm-srs-014/)
+- [Reported radiocarbon measurements versus repetition-adjusted documentary units at Lepenski Vir](archaeology/mmm-srs-016/)
+- [Exposure-dependent interpretation of five documented Sajlovo 5 Neolithic burials](archaeology/mmm-srs-019/)
+- [Svinjarička Čuka small-find table reconciliation and conditional textile-category shares](archaeology/mmm-srs-020/)
+- [Detection-ratio thresholds for observed Late Neolithic site densities in Braničevo](archaeology/mmm-srs-021/)
 
 ### Historical demography
 
@@ -240,6 +262,16 @@ Each note appears once, under the discipline of its central research question ra
 - [Household prevalence versus resident prevalence of one-person households in Serbia: a rounding-bounded contrast](historical-demography/mmm-srs-007/)
 - [Population-size and reported literacy-rate components of aggregate count change, Serbia 2011–2022](historical-demography/mmm-srs-008/)
 - [Fixed margins and immobility do not determine long-range mobility: an exact contingency-table fixture](sociology-demography/mmm-main-114/)
+- [Denominator-sensitive interpretation of Serbia's 2022 census migration characteristics](demography/mmm-srs-012/)
+- [Ordinal attainment thresholds cross even under extreme unknown allocations: Serbian 2022 census aggregate](historical-demography/mmm-srs-015/)
+- [Rising reported small-settlement population can coexist with falling average settlement size](historical-demography/mmm-srs-017/)
+- [Cross-document consistency audit of Serbia's 2022 dwelling occupancy summary](historical-demography/mmm-srs-018/)
+- [Age-band composition and reported female population shares: a two-band Serbian census example](historical-demography/mmm-srs-022/)
+- [A top-coded household tail: conditional mean bounds from the 2011 and 2022 Serbian censuses](historical-demography/mmm-srs-023/)
+- [Sensitivity of an adult economic-activity contrast to a nonstandard unpaid-housework inclusion indicator](social-demography/mmm-srs-024/)
+- [Legal marital-status distribution contrast robust to unknown-category allocations in Serbian 2022 census aggregates](social-demography/mmm-srs-025/)
+- [Regional contrasts in reported disability status under common versus independent missing-status allocations](social-demography/mmm-srs-026/)
+- [Regional heterogeneity in the 2022 Serbian census family-type association](social-demography/mmm-srs-027/)
 
 ### Media and communication methods
 

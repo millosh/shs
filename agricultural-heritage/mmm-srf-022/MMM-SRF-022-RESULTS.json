@@ -1,0 +1,67 @@
+[
+  {
+    "n": 0,
+    "all_four": "0",
+    "expected_labels": "0"
+  },
+  {
+    "n": 1,
+    "all_four": "0",
+    "expected_labels": "1"
+  },
+  {
+    "n": 2,
+    "all_four": "0",
+    "expected_labels": "109/66"
+  },
+  {
+    "n": 3,
+    "all_four": "0",
+    "expected_labels": "93/44"
+  },
+  {
+    "n": 4,
+    "all_four": "28/495",
+    "expected_labels": "245/99"
+  },
+  {
+    "n": 5,
+    "all_four": "14/99",
+    "expected_labels": "2201/792"
+  },
+  {
+    "n": 6,
+    "all_four": "1/4",
+    "expected_labels": "67/22"
+  },
+  {
+    "n": 7,
+    "all_four": "301/792",
+    "expected_labels": "433/132"
+  },
+  {
+    "n": 8,
+    "all_four": "259/495",
+    "expected_labels": "115/33"
+  },
+  {
+    "n": 9,
+    "all_four": "147/220",
+    "expected_labels": "161/44"
+  },
+  {
+    "n": 10,
+    "all_four": "53/66",
+    "expected_labels": "251/66"
+  },
+  {
+    "n": 11,
+    "all_four": "11/12",
+    "expected_labels": "47/12"
+  },
+  {
+    "n": 12,
+    "all_four": "1",
+    "expected_labels": "4"
+  }
+]

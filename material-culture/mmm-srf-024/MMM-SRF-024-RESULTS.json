@@ -1,0 +1,17 @@
+{
+  "announcement_count": 4403,
+  "undated_catalog_approx": 4700,
+  "conditional_catalog_range": [
+    4650,
+    4749
+  ],
+  "net_range": [
+    247,
+    346
+  ],
+  "gross_additions_if_losses_0_to_100": [
+    247,
+    446
+  ],
+  "compatible_same_count": false
+}

@@ -1,0 +1,42 @@
+{
+  "conditional_q_range": [
+    "171/200",
+    "173/200"
+  ],
+  "hypothetical_selection_ratio_cases": [
+    {
+      "center": "43/50",
+      "r": 1,
+      "range": [
+        "171/200",
+        "173/200"
+      ]
+    },
+    {
+      "center": "43/57",
+      "r": 2,
+      "range": [
+        "171/229",
+        "173/227"
+      ]
+    },
+    {
+      "center": "43/78",
+      "r": 5,
+      "range": [
+        "171/316",
+        "173/308"
+      ]
+    },
+    {
+      "center": "43/113",
+      "r": 10,
+      "range": [
+        "171/461",
+        "173/443"
+      ]
+    }
+  ],
+  "reported_selected_percent": 86,
+  "upper_exclusive": true
+}

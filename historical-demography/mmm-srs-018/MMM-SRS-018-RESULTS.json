@@ -1,0 +1,61 @@
+{
+  "total": 3613352,
+  "readings": {
+    "2625632": {
+      "sum": 3613273,
+      "difference_from_total": -79,
+      "exact_percentages": [
+        "32820400/451669",
+        "7923025/451669",
+        "7222075/903338",
+        "811450/451669"
+      ],
+      "computed_tenths": [
+        727,
+        175,
+        80,
+        18
+      ],
+      "published_tenths": [
+        763,
+        154,
+        68,
+        15
+      ],
+      "compatible": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "2625711": {
+      "sum": 3613352,
+      "difference_from_total": 0,
+      "exact_percentages": [
+        "65642775/903338",
+        "7923025/451669",
+        "7222075/903338",
+        "811450/451669"
+      ],
+      "computed_tenths": [
+        727,
+        175,
+        80,
+        18
+      ],
+      "published_tenths": [
+        763,
+        154,
+        68,
+        15
+      ],
+      "compatible": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  }
+}

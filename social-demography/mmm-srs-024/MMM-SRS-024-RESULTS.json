@@ -1,0 +1,26 @@
+{
+  "adult_denominators": [
+    2739739,
+    2951812
+  ],
+  "active": [
+    1507504,
+    1297017
+  ],
+  "unpaid_housework": [
+    73485,
+    385859
+  ],
+  "baseline_gap": "896380338685/8087194457068",
+  "all_inclusion_gap": "14035323176/2021798614267",
+  "equal_fraction_break_even": "896380338685/840239045981",
+  "female_minimum_to_match": [
+    327178,
+    406351
+  ],
+  "gap_percent_points": [
+    11.083946892133731,
+    0.6941998612996619
+  ],
+  "critical_fraction": 1.0668158579067861
+}

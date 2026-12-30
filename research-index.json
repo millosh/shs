@@ -1015,6 +1015,166 @@
                 "contact graphs",
                 "origin bounds"
               ]
+            },
+            {
+              "id": "MMM-SRF-012",
+              "title": "Documented channels of transmission are not a complete cultural-transmission inventory",
+              "path": "ethnology/mmm-srf-012/",
+              "secondary_topics": [
+                "heritage transmission",
+                "documentary coding",
+                "set bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRF-013",
+              "title": "Aggregate denominator consistency in one published Serbian ethnobotanical survey",
+              "path": "ethnobotany/mmm-srf-013/",
+              "secondary_topics": [
+                "survey denominator",
+                "rounding",
+                "source criticism"
+              ]
+            },
+            {
+              "id": "MMM-SRF-014",
+              "title": "Selection sensitivity for published maize-landrace cultivation documentation in eastern Serbia",
+              "path": "agricultural-ethnography/mmm-srf-014/",
+              "secondary_topics": [
+                "landrace documentation",
+                "selection bias",
+                "sensitivity"
+              ]
+            },
+            {
+              "id": "MMM-SRF-015",
+              "title": "Precision and denominator consistency in an eastern Serbian ethnobotanical documentation index",
+              "path": "ethnobotany/mmm-srf-015/",
+              "secondary_topics": [
+                "citation index",
+                "precision",
+                "aggregate survey"
+              ]
+            },
+            {
+              "id": "MMM-SRF-016",
+              "title": "Counting Serbian intangible-heritage participation after the 2026 inscriptions",
+              "path": "cultural-heritage/mmm-srf-016/",
+              "secondary_topics": [
+                "UNESCO heritage",
+                "count reconciliation",
+                "participation"
+              ]
+            },
+            {
+              "id": "MMM-SRF-017",
+              "title": "Bounds on repeated cross-survey documentation from four Pčinja ethnobotanical overlap margins",
+              "path": "ethnobotany/mmm-srf-017/",
+              "secondary_topics": [
+                "ethnobotanical margins",
+                "overlap bounds",
+                "source discrepancy"
+              ]
+            },
+            {
+              "id": "MMM-SRF-018",
+              "title": "The documented capacity range of Zlakusa pottery does not determine geometric scale",
+              "path": "vernacular-craft-documentation/mmm-srf-018/",
+              "secondary_topics": [
+                "material heritage",
+                "capacity scaling",
+                "geometric abstraction"
+              ]
+            },
+            {
+              "id": "MMM-SRF-019",
+              "title": "Conditional family-richness bounds for a Kopaonik ethnobotanical comparison",
+              "path": "ethnobotany/mmm-srf-019/",
+              "secondary_topics": [
+                "family richness",
+                "conditional sampling",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRF-020",
+              "title": "Pirot wild-food knowledge reports do not identify respondent participation ordering",
+              "path": "ethnobotany/mmm-srf-020/",
+              "secondary_topics": [
+                "wild-food documentation",
+                "report counts",
+                "participation bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRF-021",
+              "title": "Register counts and within-group landrace shares describe different aspects of Serbian agricultural heritage",
+              "path": "agricultural-heritage/mmm-srf-021/",
+              "secondary_topics": [
+                "crop register",
+                "landrace proportions",
+                "denominators"
+              ]
+            },
+            {
+              "id": "MMM-SRF-022",
+              "title": "Crop-label representation under hypothetical subsampling of a documented cereal collection",
+              "path": "agricultural-heritage/mmm-srf-022/",
+              "secondary_topics": [
+                "cereal collection",
+                "rare label coverage",
+                "subsampling"
+              ]
+            },
+            {
+              "id": "MMM-SRF-023",
+              "title": "Locality-deletion sensitivity of reported traditional pear harvest-date coverage in one Serbian study",
+              "path": "agricultural-heritage/mmm-srf-023/",
+              "secondary_topics": [
+                "orchard documentation",
+                "harvest calendar",
+                "deletion sensitivity"
+              ]
+            },
+            {
+              "id": "MMM-SRF-024",
+              "title": "Approximate pottery collection inventories and a conditional stock-flow reconciliation",
+              "path": "material-culture/mmm-srf-024/",
+              "secondary_topics": [
+                "museum inventory",
+                "rounding",
+                "stock balance"
+              ]
+            },
+            {
+              "id": "MMM-SRF-025",
+              "title": "Locality concentration is not identified by participant and locality totals: conditional bounds for Serbian ethnobotanical documentation",
+              "path": "ethnobotany/mmm-srf-025/",
+              "secondary_topics": [
+                "ethnobotanical survey",
+                "locality concentration",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRF-026",
+              "title": "Inventory identifiers do not order the documented dates of selected Serbian craft objects",
+              "path": "material-culture/mmm-srf-026/",
+              "secondary_topics": [
+                "craft catalog",
+                "chronology",
+                "interval order"
+              ]
+            },
+            {
+              "id": "MMM-SRF-027",
+              "title": "Exact multiplicity-profile bounds for three reported nonmedical use categories in the Tara ethnobotanical inventory",
+              "path": "ethnobotany/mmm-srf-027/",
+              "secondary_topics": [
+                "ethnobotanical inventory",
+                "contingency margins",
+                "multiplicity"
+              ]
             }
           ]
         },
@@ -1209,6 +1369,66 @@
                 "partial orders",
                 "linear extensions"
               ]
+            },
+            {
+              "id": "MMM-SRS-013",
+              "title": "Accumulated structure counts and possible simultaneous occupancy: conditional bounds inspired by Drenovac",
+              "path": "archaeology/mmm-srs-013/",
+              "secondary_topics": [
+                "Neolithic structures",
+                "concurrency",
+                "sensitivity"
+              ]
+            },
+            {
+              "id": "MMM-SRS-014",
+              "title": "Disjoint modeled end-date intervals and conditional duration bounds: Stublina (Supska)",
+              "path": "archaeology/mmm-srs-014/",
+              "secondary_topics": [
+                "radiocarbon chronology",
+                "interval bounds",
+                "marginal dependence"
+              ]
+            },
+            {
+              "id": "MMM-SRS-016",
+              "title": "Reported radiocarbon measurements versus repetition-adjusted documentary units at Lepenski Vir",
+              "path": "archaeology/mmm-srs-016/",
+              "secondary_topics": [
+                "radiocarbon repeats",
+                "measurement units",
+                "contextual aggregation"
+              ]
+            },
+            {
+              "id": "MMM-SRS-019",
+              "title": "Exposure-dependent interpretation of five documented Sajlovo 5 Neolithic burials",
+              "path": "archaeology/mmm-srs-019/",
+              "secondary_topics": [
+                "Neolithic burials",
+                "exposure sensitivity",
+                "aggregate count"
+              ]
+            },
+            {
+              "id": "MMM-SRS-020",
+              "title": "Svinjarička Čuka small-find table reconciliation and conditional textile-category shares",
+              "path": "archaeology/mmm-srs-020/",
+              "secondary_topics": [
+                "archaeological table",
+                "aggregate reconciliation",
+                "conditional shares"
+              ]
+            },
+            {
+              "id": "MMM-SRS-021",
+              "title": "Detection-ratio thresholds for observed Late Neolithic site densities in Braničevo",
+              "path": "archaeology/mmm-srs-021/",
+              "secondary_topics": [
+                "soil coverage",
+                "detection bias",
+                "observed site density"
+              ]
             }
           ]
         },
@@ -1263,6 +1483,106 @@
                 "mobility",
                 "contingency table",
                 "long-range transitions"
+              ]
+            },
+            {
+              "id": "MMM-SRS-012",
+              "title": "Denominator-sensitive interpretation of Serbia's 2022 census migration characteristics",
+              "path": "demography/mmm-srs-012/",
+              "secondary_topics": [
+                "census migration",
+                "denominator choice",
+                "regional aggregates"
+              ]
+            },
+            {
+              "id": "MMM-SRS-015",
+              "title": "Ordinal attainment thresholds cross even under extreme unknown allocations: Serbian 2022 census aggregate",
+              "path": "historical-demography/mmm-srs-015/",
+              "secondary_topics": [
+                "education categories",
+                "missingness",
+                "census thresholds"
+              ]
+            },
+            {
+              "id": "MMM-SRS-017",
+              "title": "Rising reported small-settlement population can coexist with falling average settlement size",
+              "path": "historical-demography/mmm-srs-017/",
+              "secondary_topics": [
+                "small settlements",
+                "source discrepancy",
+                "decomposition"
+              ]
+            },
+            {
+              "id": "MMM-SRS-018",
+              "title": "Cross-document consistency audit of Serbia's 2022 dwelling occupancy summary",
+              "path": "historical-demography/mmm-srs-018/",
+              "secondary_topics": [
+                "dwelling census",
+                "denominator audit",
+                "source reconciliation"
+              ]
+            },
+            {
+              "id": "MMM-SRS-022",
+              "title": "Age-band composition and reported female population shares: a two-band Serbian census example",
+              "path": "historical-demography/mmm-srs-022/",
+              "secondary_topics": [
+                "age composition",
+                "census aggregates",
+                "symmetric decomposition"
+              ]
+            },
+            {
+              "id": "MMM-SRS-023",
+              "title": "A top-coded household tail: conditional mean bounds from the 2011 and 2022 Serbian censuses",
+              "path": "historical-demography/mmm-srs-023/",
+              "secondary_topics": [
+                "household size",
+                "top coding",
+                "rounding bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRS-024",
+              "title": "Sensitivity of an adult economic-activity contrast to a nonstandard unpaid-housework inclusion indicator",
+              "path": "social-demography/mmm-srs-024/",
+              "secondary_topics": [
+                "economic activity",
+                "denominator sensitivity",
+                "unpaid housework"
+              ]
+            },
+            {
+              "id": "MMM-SRS-025",
+              "title": "Legal marital-status distribution contrast robust to unknown-category allocations in Serbian 2022 census aggregates",
+              "path": "social-demography/mmm-srs-025/",
+              "secondary_topics": [
+                "marital status",
+                "missingness",
+                "total variation"
+              ]
+            },
+            {
+              "id": "MMM-SRS-026",
+              "title": "Regional contrasts in reported disability status under common versus independent missing-status allocations",
+              "path": "social-demography/mmm-srs-026/",
+              "secondary_topics": [
+                "disability status",
+                "census missingness",
+                "regional contrasts"
+              ]
+            },
+            {
+              "id": "MMM-SRS-027",
+              "title": "Regional heterogeneity in the 2022 Serbian census family-type association",
+              "path": "social-demography/mmm-srs-027/",
+              "secondary_topics": [
+                "family type",
+                "regional heterogeneity",
+                "aggregate odds ratio"
               ]
             }
           ]

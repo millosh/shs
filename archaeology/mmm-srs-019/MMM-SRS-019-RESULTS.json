@@ -1,0 +1,27 @@
+{
+  "early_count": 1,
+  "late_count": 4,
+  "exposure_scenarios": {
+    "1": {
+      "rate_ratio": "4",
+      "conditional_tail_if_equal_rates": "3/16"
+    },
+    "2": {
+      "rate_ratio": "2",
+      "conditional_tail_if_equal_rates": "112/243"
+    },
+    "4": {
+      "rate_ratio": "1",
+      "conditional_tail_if_equal_rates": "2304/3125"
+    },
+    "8": {
+      "rate_ratio": "1/2",
+      "conditional_tail_if_equal_rates": "53248/59049"
+    }
+  },
+  "reversal_exposure_ratio_threshold": 4,
+  "leave_one_out_late_fraction": [
+    "3/4",
+    "1"
+  ]
+}

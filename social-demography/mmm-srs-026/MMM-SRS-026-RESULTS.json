@@ -1,0 +1,105 @@
+{
+  "rows": [
+    [
+      "Belgrade",
+      1648978,
+      68280,
+      45767
+    ],
+    [
+      "Vojvodina",
+      1707502,
+      107094,
+      21532
+    ],
+    [
+      "Sumadija-West",
+      1787518,
+      93785,
+      24482
+    ],
+    [
+      "South-East",
+      1382709,
+      87245,
+      17562
+    ]
+  ],
+  "pairs": [
+    {
+      "pair": [
+        "Belgrade",
+        "Vojvodina"
+      ],
+      "independent_difference_bounds": [
+        "-23878301917/703908308239",
+        "9069915331/1407816616478"
+      ],
+      "common_unknown_rate_crossing": null,
+      "independent_sign_ambiguous": true
+    },
+    {
+      "pair": [
+        "Belgrade",
+        "Sumadija-West"
+      ],
+      "independent_difference_bounds": [
+        "-36483976043/1473788928302",
+        "12302915904/736894464151"
+      ],
+      "common_unknown_rate_crossing": "3259767269/4143905691",
+      "independent_sign_ambiguous": true
+    },
+    {
+      "pair": [
+        "Belgrade",
+        "South-East"
+      ],
+      "independent_difference_bounds": [
+        "-39206533363/1140028360701",
+        "13828727713/2280056721402"
+      ],
+      "common_unknown_rate_crossing": null,
+      "independent_sign_ambiguous": true
+    },
+    {
+      "pair": [
+        "Vojvodina",
+        "Sumadija-West"
+      ],
+      "independent_difference_bounds": [
+        "-5254343171/1526095280018",
+        "34891607599/1526095280018"
+      ],
+      "common_unknown_rate_crossing": null,
+      "independent_sign_ambiguous": true
+    },
+    {
+      "pair": [
+        "Vojvodina",
+        "South-East"
+      ],
+      "independent_difference_bounds": [
+        "-15439162234/1180489191459",
+        "14440657922/1180489191459"
+      ],
+      "common_unknown_rate_crossing": null,
+      "independent_sign_ambiguous": true
+    },
+    {
+      "pair": [
+        "Sumadija-West",
+        "South-East"
+      ],
+      "independent_difference_bounds": [
+        "-57667035461/2471617226262",
+        "7576837393/2471617226262"
+      ],
+      "common_unknown_rate_crossing": null,
+      "independent_sign_ambiguous": true
+    }
+  ],
+  "total": 6526707,
+  "total_reported": 356404,
+  "total_unknown": 109343
+}

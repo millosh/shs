@@ -1,0 +1,55 @@
+{
+  "ranks": {
+    "abroad/migrant": [
+      "Vojvodina",
+      "Belgrade",
+      "Sumadija-West",
+      "South-East"
+    ],
+    "abroad/resident": [
+      "Vojvodina",
+      "Belgrade",
+      "Sumadija-West",
+      "South-East"
+    ],
+    "migrant/resident": [
+      "Belgrade",
+      "Vojvodina",
+      "Sumadija-West",
+      "South-East"
+    ]
+  },
+  "reversals": {
+    "abroad/resident vs abroad/migrant": 0,
+    "migrant/resident vs abroad/migrant": 1,
+    "migrant/resident vs abroad/resident": 1
+  },
+  "shares": {
+    "Belgrade": {
+      "abroad/migrant": "271441/867004",
+      "abroad/resident": "271441/1681405",
+      "migrant/resident": "867004/1681405"
+    },
+    "South-East": {
+      "abroad/migrant": "21213/152399",
+      "abroad/resident": "42426/703025",
+      "migrant/resident": "304798/703025"
+    },
+    "Sumadija-West": {
+      "abroad/migrant": "64585/399223",
+      "abroad/resident": "64585/909659",
+      "migrant/resident": "399223/909659"
+    },
+    "Vojvodina": {
+      "abroad/migrant": "282827/817053",
+      "abroad/resident": "282827/1740230",
+      "migrant/resident": "817053/1740230"
+    }
+  },
+  "totals": [
+    6647003,
+    3092099,
+    2323809,
+    768290
+  ]
+}

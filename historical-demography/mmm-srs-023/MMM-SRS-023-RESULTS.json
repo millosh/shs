@@ -1,0 +1,47 @@
+{
+  "2011": {
+    "households": 2487886,
+    "base_members": 6065613,
+    "tail_households": 166053,
+    "total_members_bounds": [
+      7152673,
+      7177551
+    ],
+    "tail_mean_bounds": [
+      "1087060/166053",
+      "370646/55351"
+    ],
+    "tail_mean_decimal": [
+      6.546464080745304,
+      6.696283716644686
+    ]
+  },
+  "2022": {
+    "households": 2589344,
+    "base_members": 5860125,
+    "tail_households": 111912,
+    "total_members_bounds": [
+      6589881,
+      6615773
+    ],
+    "tail_mean_bounds": [
+      "60813/9326",
+      "94456/13989"
+    ],
+    "tail_mean_decimal": [
+      6.520802058760455,
+      6.752162413324755
+    ]
+  },
+  "difference_2022_minus_2011": {
+    "exact": [
+      "-90584233/516203426",
+      "53091092/258101713"
+    ],
+    "decimal": [
+      -0.1754816578842311,
+      0.20569833257945094
+    ],
+    "both_signs_possible": true
+  }
+}

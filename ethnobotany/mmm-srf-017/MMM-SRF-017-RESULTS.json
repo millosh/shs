@@ -1,0 +1,53 @@
+{
+  "bounds_by_Pcinja_universe": {
+    "85": {
+      "max": 77,
+      "min": 26,
+      "possible_count": 52,
+      "witness_degree_histograms": [
+        [
+          0,
+          59,
+          0,
+          8,
+          18
+        ],
+        [
+          7,
+          1,
+          77,
+          0,
+          0
+        ]
+      ]
+    },
+    "86": {
+      "max": 77,
+      "min": 26,
+      "possible_count": 52,
+      "witness_degree_histograms": [
+        [
+          0,
+          60,
+          0,
+          9,
+          17
+        ],
+        [
+          8,
+          1,
+          77,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "overlap_counts": [
+    47,
+    40,
+    50,
+    18
+  ],
+  "total_overlap_memberships": 155
+}

@@ -1,0 +1,38 @@
+{
+  "conditional_joint_mass_bounds_tenths_percent": [
+    365,
+    682
+  ],
+  "end_components": [
+    {
+      "duration_if_ordered": [
+        0,
+        94
+      ],
+      "end_interval_BCE": [
+        4705,
+        4648
+      ],
+      "end_mass_tenths_percent": 621
+    },
+    {
+      "duration_if_ordered": [
+        37,
+        108
+      ],
+      "end_interval_BCE": [
+        4641,
+        4634
+      ],
+      "end_mass_tenths_percent": 61
+    }
+  ],
+  "gap_length_years": 7,
+  "hull_span": 71,
+  "start_interval_BCE": [
+    4742,
+    4678
+  ],
+  "start_mass_tenths_percent": 683,
+  "union_span": 64
+}

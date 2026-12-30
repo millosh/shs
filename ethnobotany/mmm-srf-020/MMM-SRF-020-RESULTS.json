@@ -1,0 +1,35 @@
+{
+  "reported_respondents": 633,
+  "reported_statements": 7212,
+  "categories": {
+    "fruit": {
+      "species": 26,
+      "reports": 2225,
+      "conditional_participants": [
+        86,
+        633
+      ],
+      "reports_per_species": "2225/26"
+    },
+    "tea": {
+      "species": 49,
+      "reports": 1609,
+      "conditional_participants": [
+        33,
+        633
+      ],
+      "reports_per_species": "1609/49"
+    },
+    "stew": {
+      "species": 11,
+      "reports": 1163,
+      "conditional_participants": [
+        106,
+        633
+      ],
+      "reports_per_species": "1163/11"
+    }
+  },
+  "three_report_totals": 4997,
+  "possible_participant_orderings": "all permutations of distinct counts feasible under independent category assignment"
+}

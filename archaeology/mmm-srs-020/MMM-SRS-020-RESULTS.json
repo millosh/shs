@@ -1,0 +1,74 @@
+{
+  "row_sums": [
+    304,
+    105,
+    199
+  ],
+  "displayed_totals": [
+    326,
+    111,
+    216
+  ],
+  "displayed_minus_row_sum": [
+    22,
+    6,
+    17
+  ],
+  "row_mismatches": 0,
+  "displayed_total_minus_trenches": -1,
+  "textile_row_counts": [
+    98,
+    30,
+    68
+  ],
+  "share_by_row_sum": [
+    {
+      "exact": "49/152",
+      "decimal": 0.3223684210526316
+    },
+    {
+      "exact": "2/7",
+      "decimal": 0.2857142857142857
+    },
+    {
+      "exact": "68/199",
+      "decimal": 0.3417085427135678
+    }
+  ],
+  "share_by_displayed": [
+    {
+      "exact": "49/163",
+      "decimal": 0.3006134969325153
+    },
+    {
+      "exact": "10/37",
+      "decimal": 0.2702702702702703
+    },
+    {
+      "exact": "17/54",
+      "decimal": 0.3148148148148148
+    }
+  ],
+  "conditional_trench_bounds": [
+    [
+      {
+        "exact": "10/37",
+        "decimal": 0.2702702702702703
+      },
+      {
+        "exact": "12/37",
+        "decimal": 0.32432432432432434
+      }
+    ],
+    [
+      {
+        "exact": "17/54",
+        "decimal": 0.3148148148148148
+      },
+      {
+        "exact": "85/216",
+        "decimal": 0.39351851851851855
+      }
+    ]
+  ]
+}

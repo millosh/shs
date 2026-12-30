@@ -1,0 +1,43 @@
+{
+  "regional": {
+    "Belgrade": {
+      "with_child_share": "19371/225788",
+      "without_child_share": "18154/125191",
+      "odds_ratio": "2073413727/3747294218",
+      "difference": "-1673880491/28266625508"
+    },
+    "Vojvodina": {
+      "with_child_share": "6325/57931",
+      "without_child_share": "19863/158920",
+      "odds_ratio": "879535525/1025049978",
+      "difference": "-145514453/9206394520"
+    },
+    "Sumadija and Western Serbia": {
+      "with_child_share": "4493/84685",
+      "without_child_share": "359/6480",
+      "odds_ratio": "27501653/28788928",
+      "difference": "-51491/21950352"
+    },
+    "Southern and Eastern Serbia": {
+      "with_child_share": "2584/27157",
+      "without_child_share": "554/7369",
+      "odds_ratio": "8804980/6806721",
+      "difference": "3996518/200119933"
+    }
+  },
+  "pooled_counts": [
+    534725,
+    57877,
+    825428,
+    76238
+  ],
+  "pooled": {
+    "with_child_share": "38119/450833",
+    "without_child_share": "57877/592602",
+    "odds_ratio": "20383182275/23886648178",
+    "difference": "-3503465903/267164537466"
+  },
+  "mantel_haenszel_OR": "4316544676702814454640932/5095318023747247320534875",
+  "mh_decimal": 0.847159030424621,
+  "pooled_decimal": 0.8533295305020338
+}

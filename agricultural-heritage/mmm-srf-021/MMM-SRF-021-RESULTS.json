@@ -1,0 +1,68 @@
+{
+  "rows": {
+    "cereals-maize": [
+      12,
+      839,
+      403,
+      7,
+      1249
+    ],
+    "industrial": [
+      19,
+      286,
+      366,
+      36,
+      688
+    ],
+    "forage": [
+      43,
+      100,
+      34,
+      39,
+      173
+    ],
+    "vegetables": [
+      71,
+      280,
+      961,
+      352,
+      1593
+    ],
+    "fruit-grape": [
+      48,
+      117,
+      383,
+      767,
+      1267
+    ]
+  },
+  "totals": [
+    193,
+    1622,
+    2147,
+    1201,
+    4970
+  ],
+  "landrace_shares": {
+    "cereals-maize": 0.005604483586869495,
+    "industrial": 0.05232558139534884,
+    "forage": 0.2254335260115607,
+    "vegetables": 0.22096672944130571,
+    "fruit-grape": 0.6053670086819258
+  },
+  "landraces_per_listed_species": {
+    "cereals-maize": 0.5833333333333334,
+    "industrial": 1.894736842105263,
+    "forage": 0.9069767441860465,
+    "vegetables": 4.957746478873239,
+    "fruit-grape": 15.979166666666666
+  },
+  "pooled": 0.24164989939637826,
+  "equal_group": 0.2219394658234021,
+  "count_share_reversals": [
+    [
+      "forage",
+      "vegetables"
+    ]
+  ]
+}

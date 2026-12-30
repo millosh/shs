@@ -1,0 +1,23 @@
+{
+  "interpretations_of_2022_total": {
+    "54454": {
+      "component_sum": "8696",
+      "count_component": "19714095271/1274856",
+      "mean_change": "-3775907/637428",
+      "mean_component": "-8627947495/1274856",
+      "mean_new": "54454/1317",
+      "mean_old": "22879/484",
+      "population_change": 8696
+    },
+    "54544": {
+      "component_sum": "8786",
+      "count_component": "19729297711/1274856",
+      "mean_change": "-3732347/637428",
+      "mean_component": "-8528412895/1274856",
+      "mean_new": "54544/1317",
+      "mean_old": "22879/484",
+      "population_change": 8786
+    }
+  },
+  "settlement_count_change": 349
+}

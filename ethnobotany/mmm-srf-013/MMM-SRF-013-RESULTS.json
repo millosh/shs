@@ -1,0 +1,40 @@
+{
+  "age_bins": [
+    7,
+    21,
+    64,
+    21,
+    0
+  ],
+  "age_sum": 113,
+  "category_count_sum": 111,
+  "category_counts": [
+    30,
+    81
+  ],
+  "common_denominators": [],
+  "compatible_binary_counts_if_total_113": [
+    [
+      31,
+      82
+    ]
+  ],
+  "percent_from_111": [
+    "1000/37",
+    "2700/37"
+  ],
+  "percent_from_113": [
+    "3000/113",
+    "8100/113"
+  ],
+  "possible_denominators_by_count": [
+    [],
+    []
+  ],
+  "reported_percent_tenths": [
+    274,
+    726
+  ],
+  "reported_total": 113,
+  "unaccounted_count": 2
+}

@@ -1,0 +1,30 @@
+{
+  "Belgrade_share": {
+    "exact": "51770/97923",
+    "percentage_points": 52.868069809952715
+  },
+  "Vojvodina_share": {
+    "exact": "112237/215508",
+    "percentage_points": 52.080201199027414
+  },
+  "difference": {
+    "exact": "55421803/7034396628",
+    "percentage_points": 0.7878686109253037
+  },
+  "within": {
+    "exact": "158511273637596127861816927/14897992871594827201949932512",
+    "percentage_points": 1.0639773760384914
+  },
+  "mix": {
+    "exact": "-13711554714803735064165405/4965997623864942400649977504",
+    "percentage_points": -0.27610876511318766
+  },
+  "age_0_4_difference": {
+    "exact": "-22591461/7053731972",
+    "percentage_points": -0.32027671436450206
+  },
+  "age_65_69_difference": {
+    "exact": "42518947/2101744874",
+    "percentage_points": 2.0230308409925497
+  }
+}
