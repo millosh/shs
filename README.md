@@ -8,6 +8,7 @@ Source-traceable research infrastructure and open intellectual work across the s
 
 - [Research documentation and disciplinary catalogue](docs/index.md)
 - [Browse by identifier series, document type, status and date](docs/catalogue/index.md)
+- [Bibliographical notes by field and subfield](bibliography/README.md)
 - [Essays](essays/) — canonical home for interpretive and reflective writing
 - [Research and catalogue policy](docs/policies/catalogue.md)
 - [Machine-readable research catalogue](research-index.json)

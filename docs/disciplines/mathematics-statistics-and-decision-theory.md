@@ -6,6 +6,8 @@
 
 **15 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/mathematics-statistics-and-decision-theory/bibliography.org)
+
 ## Discrete mathematics and symmetry
 
 - [Preserving relative timing under abstraction: a finite orbit-counting reference](../../general-research/mmm-main-004/README.md) — `MMM-MAIN-004`

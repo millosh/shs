@@ -6,6 +6,8 @@
 
 **9 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/economics-and-business/bibliography.org)
+
 ## Institutional economics and game theory
 
 - [When individually dominant adoption loses joint value: a finite congestion counterexample](../../general-research/mmm-main-008/README.md) — `MMM-MAIN-008`

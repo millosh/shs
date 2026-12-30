@@ -6,6 +6,8 @@
 
 **6 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/engineering-and-applied-sciences/bibliography.org)
+
 ## Electrical and signal engineering
 
 - [Overlapping binary integration windows identify transitions without fully identifying phase](../../electrical-engineering/mmm-main-094/README.md) — `MMM-MAIN-094`

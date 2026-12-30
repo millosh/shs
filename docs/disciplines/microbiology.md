@@ -6,6 +6,8 @@
 
 **35 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/microbiology/bibliography.org)
+
 ## Microbiome and aging
 
 - [When longevity-associated microbiome signals disagree: an estimand-aware comparison gate](../../microbiology/mmm-micro-001/README.md) — `MMM-MICRO-001`

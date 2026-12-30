@@ -6,6 +6,8 @@
 
 **46 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/humanities-and-linguistics/bibliography.org)
+
 ## Linguistics, formal semantics and pragmatics
 
 - [Quantifier scope and ambiguous completion claims: a finite evidence-semantics audit](../../general-research/mmm-main-015/README.md) — `MMM-MAIN-015`

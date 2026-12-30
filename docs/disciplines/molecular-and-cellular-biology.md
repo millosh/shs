@@ -6,6 +6,8 @@
 
 **42 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/molecular-and-cellular-biology/bibliography.org)
+
 ## Molecular measurement, biomarkers and aging research
 
 - [Repeated measurements and shared error in molecular-aging biomarkers: an exact synthetic variance audit](../../molecular-biology/mmm-bio-001/README.md) — `MMM-BIO-001`

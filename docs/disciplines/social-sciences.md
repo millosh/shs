@@ -6,6 +6,8 @@
 
 **71 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/social-sciences/bibliography.org)
+
 ## Anthropology, ethnobotany and oral knowledge
 
 - [Independent evidence streams or repeated reports? A Pirot ethnobotany crosswalk and an exact dependence sensitivity example](../../general-research/mmm-main-009/README.md) — `MMM-MAIN-009`

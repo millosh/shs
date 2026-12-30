@@ -6,6 +6,8 @@
 
 **3 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/physics-and-astronomy/bibliography.org)
+
 ## Statistical mechanics and thermodynamics
 
 - [Minimum energy and canonical macrostate weight can rank differently: an exact finite threshold fixture](../../general-research/mmm-main-050/README.md) — `MMM-MAIN-050`

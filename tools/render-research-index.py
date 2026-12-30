@@ -215,6 +215,7 @@ def render_pages(catalog, check_links=False, root=None):
         "",
         "- [Research documentation and disciplinary catalogue](docs/index.md)",
         "- [Browse by identifier series, document type, status and date](docs/catalogue/index.md)",
+        "- [Bibliographical notes by field and subfield](bibliography/README.md)",
         "- [Essays](essays/) — canonical home for interpretive and reflective writing",
         "- [Research and catalogue policy](docs/policies/catalogue.md)",
         "- [Machine-readable research catalogue](research-index.json)",
@@ -236,6 +237,7 @@ def render_pages(catalog, check_links=False, root=None):
               "- [Catalogue views](catalogue/index.md): series, type, publication status, review status and chronology.",
               "- [Research and catalogue policy](policies/catalogue.md): classification, authorship, provenance, citation and reproducibility.",
               "- [SHS catalogue in BibTeX](bibliography/shs-catalogue.bib) and [CSL-JSON](bibliography/shs-catalogue.json).",
+              "- [External-source bibliographical notes by field and subfield](../bibliography/README.md).",
               "- [Canonical machine-readable catalogue](../research-index.json).",
               "- [Essays](../essays/).",
               "", "Secondary topics are recorded in the catalogue for interdisciplinary discovery; they do not increase the canonical record count.",
@@ -247,6 +249,7 @@ def render_pages(catalog, check_links=False, root=None):
         lines = [
             "[All disciplines](../index.md) · [Catalogue views](../catalogue/index.md)",
             "", f"**{len(rows)} records.** Records appear under their primary disciplinary subfield.",
+            "", f"[Bibliographical notes for this discipline](../../bibliography/fields/{s['slug']}/bibliography.org)",
             "",
         ]
         for sub in s["subsections"]:

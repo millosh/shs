@@ -6,6 +6,8 @@
 
 **9 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/operations-research/bibliography.org)
+
 ## Scheduling and workload allocation
 
 - [A no-setup optimal schedule can conceal a handoff-cost tie-break: exact five-job flow-shop audit](../../general-research/mmm-main-012/README.md) — `MMM-MAIN-012`

@@ -6,6 +6,8 @@
 
 **4 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/ecology-and-evolutionary-biology/bibliography.org)
+
 ## Ecological sampling and resource assessment
 
 - [Unequal inclusion weights: exact bias–variance tradeoffs in a four-unit fisheries survey fixture](../../general-research/mmm-main-072/README.md) — `MMM-MAIN-072`

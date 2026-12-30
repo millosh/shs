@@ -1,0 +1,30 @@
+* Bibliographical notes and provenance protocol
+- Version: 0.1.0
+- Established: 2026-12-30
+- Scope: SHS public research catalogue; private research and publication intake remain separate.
+
+** Three layers
+1. Canonical source registry: stable locator identifiers, observed links, observed labels, citation evidence, optional curated work metadata.
+2. Field and subfield notes: contextual relevance, intellectual traditions, research themes, competing evidence, limitations, open research questions.
+3. Research notes: original SHS work, with independent editorial and publication lifecycle in research-index.json.
+
+The discipline taxonomy is the canonical SHS research catalogue. An external source may occur in many subfields and disciplines without multiplying its source ID; these are relevance edges rather than new publications.
+
+** Evidence and identity
+- A source link observed in a public SHS record is not evidence that its full text was read or that every claim is supported. Links are extracted with paper ID, path, heading and line reference; a normalized text SHA-256 supports incremental reconciliation.
+- DOI identifiers take precedence when explicitly present in the URL or link label. Otherwise identifier keys use an observed URL with scheme normalization, tracking/fragment removal and trailing-slash normalization. Observed locators, including fragments, are preserved. Alternative URLs for a single work remain separate until reconciled by authoritative metadata; a locator may identify a corpus, dataset, standard, website, review, primary document, or scholarly publication.
+- Do not infer author, year, edition, title, publication venue, review status or reading status from an ambiguous link. Record confirmed metadata and the supporting authority in curation.json; use a curation note for contextual assessment and status. Distinguish first observed, metadata verified, abstract inspected, full text inspected, critically analyzed, and superseded. The initial corpus snapshot records an observation, not an historical date of first discovery.
+- Distinguish historical primary evidence, scholarly interpretation, competing theories, foundational and contemporary literature, methodological references, corpora, data and standards. Cite the exact edition or version where available. For linguistic work, keep literary, vernacular, dialectological and reconstructed forms distinct, while recording bidirectional influences and contact languages.
+- Public documentation contains only public research and bibliographic evidence. Maintain the private research and review queue separately; the bibliography is not authorization to republish third-party content or private material.
+- Retain revisions in Git. Explicitly note changes in factual metadata, assessment, and competing interpretations. Do not silently merge uncertain source identities. External review and novelty assessments remain separate.
+
+** Operating procedure
+- To ingest new public work, update research-index.json using the existing catalogue workflow. Run python3 tools/render-bibliography.py --ingest from the repository. An optional --source-cache accepts a directory of public manuscript texts named by research ID, for an offline initial import.
+- On unchanged normalized text hashes, reuse observations. On missing text, preserve previous evidence only if the path agrees; a newly missing record must be marked missing rather than silently omitted. Review obsolete field directories after taxonomy changes; historical data stays in Git.
+- Edit bibliography/registry/curation.json for editorial additions (field orientation, subfield note, source-specific metadata and note). Provide an evidence locator and date with each independently verified source amendment; no empty "verified" claims.
+- Run python3 tools/render-bibliography.py to regenerate notes from the current catalogue and evidence; python3 tools/render-bibliography.py --check and python3 tools/test_bibliography.py validate deterministic generation.
+- Keep CSL-JSON provisional until metadata is reconciled; it is not a citation-ready verified literature corpus.
+- Use deterministic software for ingestion, normalization, deduplication, coverage, change detection and citation graph maintenance. Use disciplinary judgment for source interpretation, contradictions, literature selection, evidence quality and scientific conclusions.
+
+** Coverage boundaries
+Initial coverage is the public research catalogue, not a systematic search of all scholarship. A source link in a non-bibliographical heading is retained as an observed external link and must be curated to determine its role. Publicly cited works are not automatically endorsed. The initial note set is a living baseline; in every field, foundational/historical coverage, recent literature and scholarly controversies require a dedicated research pass.

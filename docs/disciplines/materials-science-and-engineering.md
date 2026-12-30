@@ -6,6 +6,8 @@
 
 **71 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/materials-science-and-engineering/bibliography.org)
+
 ## Miniaturization and design geometry
 
 - [Geometry before new hardware: a planar miniaturization bound for a benign printed frame](../../materials-additive-manufacturing/mmm-mat-001/README.md) — `MMM-MAT-001`

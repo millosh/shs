@@ -6,6 +6,8 @@
 
 **5 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/legal-studies-and-informatics/bibliography.org)
+
 ## Legal evidence, commercial agreements and rights
 
 - [Latest document is not necessarily the applicable evidence: a finite jurisdiction-and-version audit](../../general-research/mmm-main-034/README.md) — `MMM-MAIN-034`

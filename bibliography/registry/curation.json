@@ -1,0 +1,25 @@
+{
+  "schema": "shs.bibliography.curation.v1",
+  "fields": {
+    "mathematics-statistics-and-decision-theory": {"orientation":"Distinguish proof, exact enumeration and statistical inference. Compare information-preserving transformations with summary-induced nonidentifiability; connect finite counterexamples to the conditions of general theorems without assuming generalization."},
+    "computing-and-information-science": {"orientation":"Keep algorithms, formal models, implementation evidence and deployed-system measurements separate. Map provenance, data representation, information loss, distributed coordination and learning-system evaluation to their relevant technical traditions."},
+    "systems-science-and-control-theory": {"orientation":"Compare cybernetic feedback, state-space models, observability, coordination and control across their distinct assumptions. Preserve the difference between simulated behavior and measured system dynamics."},
+    "economics-and-business": {"orientation":"Distinguish accounting identities, stylized decision models, causal empirical studies and normative institutional claims. Compare aggregation, incentives, uncertainty and coordination across traditions."},
+    "operations-research": {"orientation":"Track exact combinatorial solutions, optimization assumptions, feasibility constraints and robust/sensitivity analyses. Differentiate computational examples from decisions in actual operations."},
+    "social-sciences": {"orientation":"Maintain distinctions among social categories, observation design, aggregate measures, individual inference, historical interpretation and quantitative identification. Compare competing explanatory frameworks and their specific evidential requirements."},
+    "humanities-and-linguistics": {"orientation":"Keep textual witnesses, literary conventions, vernacular usage, dialectological evidence and historical reconstructions distinct; examine bidirectional influence, contact and lingua franca effects. Treat translation, interpretation, linguistic form and cultural context as related but nonidentical layers."},
+    "architecture-and-urban-studies": {"orientation":"Map form, spatial use, planning and material constraints separately from social outcomes. Connect design propositions with historical evidence and independently measured conditions."},
+    "legal-studies-and-informatics": {"orientation":"Separate primary legal texts and jurisdiction-specific authorities from interpretation, formal representation and computational tools. Preserve version, jurisdiction and normative versus descriptive status."},
+    "research-methodology-and-epistemology": {"orientation":"Track provenance, reproducibility, sampling, measurement validity, inference limits, falsification, evidence lineage and independent review. Explicitly separate methodological demonstrations from disciplinary evidence."},
+    "molecular-and-cellular-biology": {"orientation":"Separate molecular and cellular mechanisms, measurement models, synthetic fixtures and empirical evidence. Record assay contexts and biological limitations; do not treat formal examples as health or mechanistic results."},
+    "microbiology": {"orientation":"Distinguish microbial composition, ecological interactions, host context, observational association and validated causal evidence. Track sample, assay, endpoint and population comparability; distinguish synthetic computations from biological measurements."},
+    "materials-science-and-engineering": {"orientation":"Differentiate mathematical geometry, material/process specifications, theoretical limits and experimentally demonstrated performance. Record tolerances, calibration, process boundaries and uncertainty."},
+    "chemistry": {"orientation":"Distinguish nomenclature, stoichiometric or reaction models, empirical measurement and mechanistic evidence. Record chemical conditions and the domain of validity of calculations."},
+    "physics-and-astronomy": {"orientation":"Compare idealized mathematical models, observational constraints, measurement and physical theory. Avoid attributing real physical systems' properties to synthetic examples."},
+    "ecology-and-evolutionary-biology": {"orientation":"Separate population-level patterns, ecological models, evolutionary mechanisms, observed history and causal interpretation. Record assumptions about abundance, relationships, sampling and scale."},
+    "earth-and-environmental-sciences": {"orientation":"Track spatial and temporal resolution, proxy interpretation, physical processes and observation design. Separate model scenarios and measurements and make uncertainty due to aggregation explicit."},
+    "engineering-and-applied-sciences": {"orientation":"Distinguish requirements, design models, simulations, verified calculations and field or laboratory qualification. Link methods to relevant standards and their applicable conditions without claiming certification."}
+  },
+  "sources": {},
+  "subfields": {}
+}

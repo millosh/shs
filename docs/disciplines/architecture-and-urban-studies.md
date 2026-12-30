@@ -6,6 +6,8 @@
 
 **3 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/architecture-and-urban-studies/bibliography.org)
+
 ## Spatial cognition and wayfinding
 
 - [Landmark distinguishability and loss tolerance in idealized spatial graphs](../../general-research/mmm-main-006/README.md) — `MMM-MAIN-006`

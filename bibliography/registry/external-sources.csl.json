@@ -1,0 +1,3610 @@
+[
+  {
+    "URL": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/connect.htm",
+    "id": "SRC-002d3a9bfb380a7f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/b5b59055d0fc802551f2bf9042da37d516301c15/docs/results.md",
+    "id": "SRC-008b68640a3406d3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://stanford.edu/~boyd/papers/gossip_opt.html",
+    "id": "SRC-01a727d0ab72389d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1108/rpj-01-2017-0008",
+    "URL": "https://doi.org/10.1108/rpj-01-2017-0008",
+    "id": "SRC-01e8405def03b0ac",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cambridge.org/core/books/abs/tinbergens-legacy/tinbergens-four-questions-and-contemporary-behavioral-biology/E86D9C99BB47483FF3E5792B042F6674",
+    "id": "SRC-02a69eab05484800",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://algs4.cs.princeton.edu/41graph/index.php",
+    "id": "SRC-02f992da33cbbb5c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://web.stanford.edu/class/cs240/readings/leases.pdf",
+    "id": "SRC-039f7767bc73f2db",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/j.1745-459x.1989.tb00463.x",
+    "URL": "https://doi.org/10.1111/j.1745-459x.1989.tb00463.x",
+    "id": "SRC-03b524ed0869a54d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/4390734/",
+    "id": "SRC-041541df6ecfdd0b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://web.stanford.edu/class/psych205/papers/Grice-1975.pdf",
+    "id": "SRC-04477810dda421be",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ti.com/lit/ab/scea046b/scea046b.pdf",
+    "id": "SRC-0511a1a8d0d81d4f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://assets.publishing.service.gov.uk/media/6380b093d3bf7f153eedbe8e/MASAAG_Paper_124.pdf",
+    "id": "SRC-0562ec3ff13c96fd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ir.cwi.nl/pub/20247",
+    "id": "SRC-05a45c0e9121adf4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2664.2009.01732.x",
+    "id": "SRC-063cb79795b594cd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nmar.rs/the-old-and-the-gone-fruits-of-serbia-2/",
+    "id": "SRC-07412adfe485ec8b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/fea13993e31a7d83398defbfc58df5ad727bb035/experiments/partial_trial.py",
+    "id": "SRC-0798ae91a52fa272",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://research.slu.se/en/publications/decline-of-the-maize-landrace-cultivation-in-eastern-serbia/",
+    "id": "SRC-08aa515dd1a222bd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://scindeks-clanci.ceon.rs/data/pdf/1821-3944/2022/1821-39442203076T.pdf#page=4",
+    "id": "SRC-08e4731fca34fef7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://consc.net/papers/extended.html",
+    "id": "SRC-0947f90976673140",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/experiments/attention.py",
+    "id": "SRC-09ce74b51111beea",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://media.fisheries.noaa.gov/2022-06/MRIP-Survey-Design-and-Statistical-Methods-2022-06-17.pdf",
+    "id": "SRC-0ae12b302ce44dea",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1373/clinchem.2008.112797",
+    "URL": "https://doi.org/10.1373/clinchem.2008.112797",
+    "id": "SRC-0b2e9d38fdd381de",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pi.math.cornell.edu/~levine/18.312/alg-comb-lecture-16.pdf",
+    "id": "SRC-0b38c6b9f1bfcff5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10527412/",
+    "id": "SRC-0c6d35b888548596",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1007/978-3-030-05252-2_2",
+    "URL": "https://doi.org/10.1007/978-3-030-05252-2_2",
+    "id": "SRC-0cc6378d4ed706e5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pure.tudelft.nl/ws/portalfiles/portal/258455375/vanOudheusden_BNW-def_Final.pdf",
+    "id": "SRC-0cfa960db78c6854",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/37117794/",
+    "id": "SRC-0e1a6fd83e1d5e81",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/voting-methods/",
+    "id": "SRC-0ecabb1395dd9781",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/naive-painting-practices-of-kovaica-02104",
+    "id": "SRC-0ecdd98f9c297d21",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jtbi.2015.02.029",
+    "URL": "https://doi.org/10.1016/j.jtbi.2015.02.029",
+    "id": "SRC-0f26dd8cf494514a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ba4360b470bbb17d64b17b6efe3627cbafe8ebc3/experiments/routed.py",
+    "id": "SRC-0fe1cbe3f38694fb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://link.springer.com/article/10.1007/s00224-021-10066-5",
+    "id": "SRC-0fefbf7615d6f2ce",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/nn.2404",
+    "URL": "https://doi.org/10.1038/nn.2404",
+    "id": "SRC-102554cb4cbcc68e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://data.stat.gov.rs/Home/Result/310404010401?displayMode=table&languageCode=en-US",
+    "id": "SRC-1034b5909abf98d5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://millops.community.uaf.edu/amit-135/amit-135-lesson-2/",
+    "id": "SRC-10cc358a69e6bac6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/3d520b25369e69b00fcc1e05accf13e13466e7f5/experiments/population15.py",
+    "id": "SRC-113d9deb6075c148",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nist.gov/publications/design-additive-manufacturing-ontology-support-manufacturability-analysis",
+    "id": "SRC-121eb582720d8b89",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1017/cbo9781139168229.008",
+    "URL": "https://doi.org/10.1017/cbo9781139168229.008",
+    "id": "SRC-1258baaaa82732a6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/3d520b25369e69b00fcc1e05accf13e13466e7f5/experiments/attention.csv",
+    "id": "SRC-139a5f80c534a20f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1103/physreve.109.064411",
+    "URL": "https://doi.org/10.1103/physreve.109.064411",
+    "id": "SRC-13c157c0e745acd5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1257/aer.100.3.641",
+    "URL": "https://doi.org/10.1257/aer.100.3.641",
+    "id": "SRC-14c98dc4a0fbc93d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://confucius-analects.org/en/books/12/11/",
+    "id": "SRC-166d1d3c83c6b17d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_parcolab/sr_parcolab-dep-advcl.html",
+    "id": "SRC-168ca3541aa69e69",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/TR/prov-o/",
+    "id": "SRC-16af379548cafdd9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1002/cyto.a.20623",
+    "URL": "https://doi.org/10.1002/cyto.a.20623",
+    "id": "SRC-16b212ed3745e96c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2007.08564",
+    "id": "SRC-16b3d6fe6e5c9d83",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1093/analys/58.1.7",
+    "URL": "https://doi.org/10.1093/analys/58.1.7",
+    "id": "SRC-16bb744d4c8851ee",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.patcog.2014.01.005",
+    "URL": "https://doi.org/10.1016/j.patcog.2014.01.005",
+    "id": "SRC-17fe0250ba55e493",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ideas.repec.org/a/ecj/econjl/v99y1989i394p116-31.html",
+    "id": "SRC-18a7decb34380a7e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.bea.gov/help/glossary/fisher-index",
+    "id": "SRC-18fcf0a9b0c45f9b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ccs.neu.edu/home/amal/papers/impselfadj.pdf",
+    "id": "SRC-19485887d0074a8a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.37658/gr2456-57065kk",
+    "URL": "https://doi.org/10.37658/gr2456-57065kk",
+    "id": "SRC-194b84653bdcb0a9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://foucault.info/documents/foucault.technologiesOfSelf.en/",
+    "id": "SRC-19a1b633da8c3fb8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://web.ics.purdue.edu/~nowack/geos557/seismology-pdfs/lecture14c.pdf#page=1",
+    "id": "SRC-19ba45012f31b862",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/j.2006.0030-1299.14714.x",
+    "URL": "https://doi.org/10.1111/j.2006.0030-1299.14714.x",
+    "id": "SRC-19f6f50e809404c5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/decisions/13.COM/10.B.31",
+    "id": "SRC-1a1493e236b5b1c1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://harrismatrix.com/wp-content/uploads/2019/01/Principles_of_Archaeological_Stratigraphy.-2nd-edition.pdf",
+    "id": "SRC-1b1cd2730b420342",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s42255-021-00377-9",
+    "URL": "https://doi.org/10.1038/s42255-021-00377-9",
+    "id": "SRC-1b3ff01f5bb3b76d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/evo.12101",
+    "URL": "https://doi.org/10.1111/evo.12101",
+    "id": "SRC-1b496eceb48d9515",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/experiments/fair_matrix.csv",
+    "id": "SRC-1b771bedc55814c0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/TR/2009/REC-skos-reference-20090818/",
+    "id": "SRC-1be204b1a80ba215",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ad9996087ac19f42962c242683d7f7e173c07055/experiments/epochs.py",
+    "id": "SRC-1beb55377bbbd26e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4b9a2df733ac235680a267b4a05809bfccc08a4d/experiments/reboot_matrix.csv",
+    "id": "SRC-1c4640363c1079ae",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://academic.oup.com/clinchem/article/71/6/634/8119148",
+    "id": "SRC-1c76fdd8fe8f7422",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/experiments/fair.py",
+    "id": "SRC-1f0d968224369331",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9706623/",
+    "id": "SRC-1fa15ac68c23ee23",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://publikacije.stat.gov.rs/G2025/PdfE/G20252058.pdf#page=41",
+    "id": "SRC-1fca54c373681503",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/b978-0-12-420138-5.00001-x",
+    "URL": "https://doi.org/10.1016/b978-0-12-420138-5.00001-x",
+    "id": "SRC-22b40b160f5ff3a3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ecf0b7c50445c37030e4036ba0782a6267648bdd/experiments/mesh_results.csv",
+    "id": "SRC-22c04933b482c167",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13235277/",
+    "id": "SRC-2352253e019ae67b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/transhumance-the-seasonal-droving-of-livestock-02434",
+    "id": "SRC-2362bde0760f807c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://lens.elifesciences.org/46923/",
+    "id": "SRC-23eced88e1e300ba",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://research.tue.nl/p/en/research-outputs/approximation-algorithms-for-scheduling-unrelated-parallel-machin-3",
+    "id": "SRC-24a5a5cc7db25632",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/b5b59055d0fc802551f2bf9042da37d516301c15/experiments/domain_results.csv",
+    "id": "SRC-24d526399c5fddbc",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.apenergy.2022.120624",
+    "URL": "https://doi.org/10.1016/j.apenergy.2022.120624",
+    "id": "SRC-25048e0c72675461",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/s0022-5193(05)80631-9",
+    "URL": "https://doi.org/10.1016/s0022-5193(05)80631-9",
+    "id": "SRC-254d2ca3fb9cdb43",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://publikacije.stat.gov.rs/G2023/PdfE/G20234006.pdf#page=28",
+    "id": "SRC-25602f32308c7c2b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://2covenants.ohchr.org/About-ICCPR.html",
+    "id": "SRC-265d72d4bd5214ad",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubs.usgs.gov/sir/2015/5185/sir20155185.pdf#page=61",
+    "id": "SRC-2674d9d43c58c7ee",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ab2cb28f4cec1664e4beac38109bc6cd9aa16dd3/experiments/site18.py",
+    "id": "SRC-2682b9b945ad0d38",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.research.ed.ac.uk/files/19747319/Bonsal_et_al_Radiocarbon.pdf#page=4",
+    "id": "SRC-26baf2dbd5039377",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1074/mcp.r120.002190",
+    "URL": "https://doi.org/10.1074/mcp.r120.002190",
+    "id": "SRC-26c51f119b80d7a5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://people.orie.cornell.edu/dpw/orie6334/Fall2016/lecture6.pdf",
+    "id": "SRC-26cc440048fb3c35",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://boskovic.linguistics.uconn.edu/wp-content/uploads/sites/2801/2019/05/cliticplacement.pdf",
+    "id": "SRC-270e42f77b957016",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://csrc.nist.gov/glossary/term/least_privilege",
+    "id": "SRC-27fa7433d5758c29",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://sep.csumb.edu/class/ENVS550/s3/lit/LinearModels/2001/Gotelli%2BGolwell_2001_Richness.pdf",
+    "id": "SRC-2822633f6bcda78b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ecf0b7c50445c37030e4036ba0782a6267648bdd/experiments/transition_matrix.csv",
+    "id": "SRC-2864fae2c1117d41",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stat.gov.rs/en-us/vesti/20231020-porodice/?a=0&s=1701",
+    "id": "SRC-28a90e28c58646e0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/oecd-supply-chain-resilience-review_9930d256/94e3a8ea-en.pdf",
+    "id": "SRC-28baaf930c51a824",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://npkopaonik.rs/en/flora/",
+    "id": "SRC-28e6d566b6c52122",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_parcolab/index.html",
+    "id": "SRC-295eec6b04826373",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1128/msystems.00053-18",
+    "URL": "https://doi.org/10.1128/msystems.00053-18",
+    "id": "SRC-29c199609c1340b8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+    "id": "SRC-29c3c7d093e1344c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/docs/what-is-mad.md",
+    "id": "SRC-2a8f22a4b50ca0fb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/27677118/",
+    "id": "SRC-2ae951d1805b2a66",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3389/fphar.2020.01020",
+    "URL": "https://doi.org/10.3389/fphar.2020.01020",
+    "id": "SRC-2afa56fcb752e2df",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Degree.html",
+    "id": "SRC-2bf377e32abd0612",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nature.com/articles/16483",
+    "id": "SRC-2c25b773bd7cefe5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ncbi.nlm.nih.gov/books/NBK91994/",
+    "id": "SRC-2c7ca30469a704b4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1007/s10404-007-0251-7",
+    "URL": "https://doi.org/10.1007/s10404-007-0251-7",
+    "id": "SRC-2d497f495b50f22b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.srbija.gov.rs/vest/en/291513/pirot-carpet-making-inscribed-on-unescos-representative-list-of-intangible-cultural-heritage-of-humanity.php",
+    "id": "SRC-2dba15e2b7bd112f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nist.gov/publications/part-decomposition-and-evaluation-based-standard-design-guidelines-additive",
+    "id": "SRC-2dccfb93512f03de",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/b5b59055d0fc802551f2bf9042da37d516301c15/experiments/fault_domains.csv",
+    "id": "SRC-2e8b7e8ee23f01d5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patron-s-day-01010",
+    "id": "SRC-2ed08dec4653f6e1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/decisions/21.COM/7.B.23",
+    "id": "SRC-2edd6bbe532584be",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-US/5-vestisaopstenja/news-events/20240223-uporedni-pregled-broja-stanova",
+    "id": "SRC-30b82c23b2a91cc7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://cellprofiler-manual.s3.amazonaws.com/CPmanual/MeasureGranularity.html",
+    "id": "SRC-30c1ac51ae885991",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://shop.elsevier.com/books/principles-of-archaeological-stratigraphy/harris/978-0-12-326651-4",
+    "id": "SRC-30cdf6de8a988b17",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm",
+    "id": "SRC-30d5f1ea319b252c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://goldbook.iupac.org/terms/view/M03892",
+    "id": "SRC-30e1678d1db024d9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://publikacije.stat.gov.rs/G2025/Pdf/G20254002.pdf#page=20",
+    "id": "SRC-31694883657f73c7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/2cad1d3701c2d12c5e0cf52f54972e253e97fbac/docs/results.md",
+    "id": "SRC-317e94ab73816ec8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://journals.pan.pl/Content/127843/PDF/BPASTS_2023_71_4_3500.pdf",
+    "id": "SRC-32b5a83652386b41",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_mesh_quantization/README.md",
+    "id": "SRC-3364db6117434452",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://people.csail.mit.edu/jrennie/trg/papers/monderer-potential-96.pdf",
+    "id": "SRC-3369c02bc939b4ce",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0092867423011352",
+    "id": "SRC-33aff6114df48af8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/fea13993e31a7d83398defbfc58df5ad727bb035/experiments/conflict16.py",
+    "id": "SRC-346f7bc22bdd95b4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/wittgenstein/",
+    "id": "SRC-3529ca24aad62ceb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1088/1361-6501/ada847",
+    "URL": "https://doi.org/10.1088/1361-6501/ada847",
+    "id": "SRC-36bd48bc12a884cb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://european-language-equality.eu/wp-content/uploads/2024/12/serbian.pdf",
+    "id": "SRC-36fb1c2a1a65b8ec",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://zkm.de/en/artworks/gfe-16-ns",
+    "id": "SRC-36fc6f95640ae405",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.moma.org/calendar/exhibitions/3931",
+    "id": "SRC-37e3167228f6e2df",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1086/267990",
+    "URL": "https://doi.org/10.1086/267990",
+    "id": "SRC-3888b3b4e1b06272",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.tree.2015.03.007",
+    "URL": "https://doi.org/10.1016/j.tree.2015.03.007",
+    "id": "SRC-38ae2314ed377bc3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Gender.html",
+    "id": "SRC-391b3994bc43496a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1128/aem.02226-12",
+    "URL": "https://doi.org/10.1128/aem.02226-12",
+    "id": "SRC-3976ac4d023c2eaa",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/mit6_622_s23_lec16_hand.pdf",
+    "id": "SRC-39b27ebb184db723",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039551/",
+    "id": "SRC-39e67ff2529dd072",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1126/science.1123412",
+    "URL": "https://doi.org/10.1126/science.1123412",
+    "id": "SRC-39fcc87c388b1b40",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1037/0033-295x.106.1.119",
+    "URL": "https://doi.org/10.1037/0033-295x.106.1.119",
+    "id": "SRC-3a56be19aabb5810",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3386/w18711",
+    "URL": "https://doi.org/10.3386/w18711",
+    "id": "SRC-3a9c867e9666306c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0264127517308523",
+    "id": "SRC-3ad04f1dd7de5bb0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063296/",
+    "id": "SRC-3adcc253b91c3c21",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.apenergy.2018.01.023",
+    "URL": "https://doi.org/10.1016/j.apenergy.2018.01.023",
+    "id": "SRC-3b56775031b7f5df",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/decisions/21.COM/7.B.59",
+    "id": "SRC-3bdfc3cf6a8a7b5c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-pos-NOUN.html",
+    "id": "SRC-3c2093ced0422702",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2106.pdf",
+    "id": "SRC-3c9611e47e70970a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_parcolab/sr_parcolab-dep-ccomp.html",
+    "id": "SRC-3d3eed04db6cae12",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3390/ma18030507",
+    "URL": "https://doi.org/10.3390/ma18030507",
+    "id": "SRC-3d4259d7a2133e91",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2298/jfi1704113m",
+    "URL": "https://doi.org/10.2298/jfi1704113m",
+    "id": "SRC-3d7e01b67780d28f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1017/rdc.2025.10113",
+    "URL": "https://doi.org/10.1017/rdc.2025.10113",
+    "id": "SRC-3e38d9cb5a412d92",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ucp-press-web10.uchicago.edu/ucp/books/book/chicago/W/bo3616369.html",
+    "id": "SRC-3e50077099963884",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8928147/",
+    "id": "SRC-3ec8080a2cd86b76",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-4-manipulability/",
+    "id": "SRC-3f409188de08ebed",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://topologicalmedialab.net/xinwei/classes/readings/ZhuangZi/Zhuangzi%20Watson%20c1-7.pdf#page=63",
+    "id": "SRC-3f42d5958f2cc5d9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1128/mbio.00036-12",
+    "URL": "https://doi.org/10.1128/mbio.00036-12",
+    "id": "SRC-3f7d2cc50c0a8224",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-dep-advcl.html",
+    "id": "SRC-3fb3fc9b481a9195",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+    "URL": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+    "id": "SRC-400722d0db02bf7b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://tei-c.org/release/doc/tei-p5-doc/en/html/TC.html",
+    "id": "SRC-41aaeee8daefd8d9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/31502536/",
+    "id": "SRC-41ae33ac08935051",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ursulakleguin.com/chapter-10-conversations-in-mishnory",
+    "id": "SRC-42734df1a8be13df",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.ifacol.2015.06.157",
+    "URL": "https://doi.org/10.1016/j.ifacol.2015.06.157",
+    "id": "SRC-42ac4d431ae59dd2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.22190/full2002235t",
+    "URL": "https://doi.org/10.22190/full2002235t",
+    "id": "SRC-42c1d783185967da",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1515/phon-2022-2023",
+    "URL": "https://doi.org/10.1515/phon-2022-2023",
+    "id": "SRC-42ed3d4efdc0fd9a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ietf.org/ietf-ftp/rfc/rfc8098.html",
+    "id": "SRC-4354f672a32bd233",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://apps.bea.gov/scb/pdf/misc/nipaguid.pdf",
+    "id": "SRC-436d90de9d3b23c7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://docs.paramate.trinckle.com/trcad/page_tesselation.php",
+    "id": "SRC-43d0089a1cc26ebf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.imperial.ac.uk/media/imperial-college/research-centres-and-groups/principles-of-biomolecular-systems/ouldridge_notes_2018_2019.pdf",
+    "id": "SRC-446251dd04c8e518",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ad9996087ac19f42962c242683d7f7e173c07055/docs/results.md",
+    "id": "SRC-448ec94589384255",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7608074/",
+    "id": "SRC-44b0b44689db2905",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5455840/",
+    "id": "SRC-45067ca20ed4d77a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.analog.com/en/resources/technical-articles/types-of-adcs-and-dacs.html",
+    "id": "SRC-4508474b5592c443",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1017/cbo9780511518317",
+    "URL": "https://doi.org/10.1017/cbo9780511518317",
+    "id": "SRC-453915e320e410de",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.msu.hr/zbirke/Media%20Art%20Collection/21/en.html",
+    "id": "SRC-45404611dba3dd23",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/social-choice/",
+    "id": "SRC-45adc7665d436f93",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2014/09/education-at-a-glance-2014_g1g44022/eag-2014-en.pdf",
+    "id": "SRC-45dc54bb4a67c849",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://eprints.whiterose.ac.uk/id/eprint/212758/",
+    "id": "SRC-45f5589e26185df8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://aa.usno.navy.mil/data/JulianDate",
+    "id": "SRC-465d6f86d59a600e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jcm.2016.02.012",
+    "URL": "https://doi.org/10.1016/j.jcm.2016.02.012",
+    "id": "SRC-46851e7e9e871a77",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jclepro.2017.01.171",
+    "URL": "https://doi.org/10.1016/j.jclepro.2017.01.171",
+    "id": "SRC-46ec157c445a2d6f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2307/2234208",
+    "URL": "https://doi.org/10.2307/2234208",
+    "id": "SRC-474e37841bef08dd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6212326/",
+    "id": "SRC-4799d36b94ef73dd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://boskovic.linguistics.uconn.edu/papers/",
+    "id": "SRC-47df6a2c80f33c62",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.46793/etnbot23.085m",
+    "URL": "https://doi.org/10.46793/etnbot23.085m",
+    "id": "SRC-47e37945c847aece",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://web.cs.wpi.edu/~cs557/f14/papers/saltzer1975_alt.html",
+    "id": "SRC-4828e70c363d80fe",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1002/ecs2.3745",
+    "URL": "https://doi.org/10.1002/ecs2.3745",
+    "id": "SRC-486186f89620f64f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=66030&section=3.2",
+    "id": "SRC-48dc0202dac3198d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://doc.cgal.org/latest/PMP_Mesh_repair/index.html",
+    "id": "SRC-48fedf8787f0119c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nkns.etnografskimuzej.rs/en/zlakusa-pottery-making-inscribed-representative-list-intangible-cultural-heritage-humanity",
+    "id": "SRC-491989721135e3f5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.cell.2023.10.018",
+    "URL": "https://doi.org/10.1016/j.cell.2023.10.018",
+    "id": "SRC-492412ce3697cbeb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33619379/",
+    "id": "SRC-492ddc8f88f9e4f9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/TR/prov-dm/",
+    "id": "SRC-498e2e314b7701c5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://botanicaserbica.bio.bg.ac.rs/arhiva/pdf/2024_48_2_916_full.pdf",
+    "id": "SRC-4b00eb123e54a8b6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://link.springer.com/article/10.1007/s00170-022-09924-4",
+    "id": "SRC-4b60c5ed066a233a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.procir.2018.12.007",
+    "URL": "https://doi.org/10.1016/j.procir.2018.12.007",
+    "id": "SRC-4c5ae1b72a72bd00",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-PronType.html",
+    "id": "SRC-4c60de62fcbddef0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://bioinformatics.ccr.cancer.gov/docs/qiime2/Lesson6/",
+    "id": "SRC-4ca9b73c0ac19b68",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3389/fmicb.2019.02407",
+    "URL": "https://doi.org/10.3389/fmicb.2019.02407",
+    "id": "SRC-4cda28f72a774413",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.sciencedirect.com/science/article/pii/S2214860417304359",
+    "id": "SRC-4d9e38521a343f84",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nist.gov/publications/design-rules-modularity-additive-manufacturing",
+    "id": "SRC-4dbc9bbb3669af32",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1186/gb-2013-14-10-r115",
+    "URL": "https://doi.org/10.1186/gb-2013-14-10-r115",
+    "id": "SRC-4e47db4042de962a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/d5a7c7059d02ee150a71d56a55fd172de7552c7e/experiments/restart_matrix.py",
+    "id": "SRC-4ea72f0807a29fef",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.benjamins.com/catalog/cilt.369.11kyu",
+    "id": "SRC-4eb371d7e9ac27d1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-pos-PROPN.html",
+    "id": "SRC-4eb4650b46cc7c90",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://eprints.gla.ac.uk/2029/1/BonsallRADIOCARBON_46%28_1%29_293-300.pdf#page=1",
+    "id": "SRC-4f29bc97f835e839",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jas.2017.01.002",
+    "URL": "https://doi.org/10.1016/j.jas.2017.01.002",
+    "id": "SRC-4f4905c5bfb6f7c6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://mathworld.wolfram.com/DominoTiling.html",
+    "id": "SRC-4fb4f6d6fbf69a8b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.ijar.2004.10.006",
+    "URL": "https://doi.org/10.1016/j.ijar.2004.10.006",
+    "id": "SRC-5072b4ae7a8d8341",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-us/popisni-podaci-eksel-tabele/",
+    "id": "SRC-5085416365a4982d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1017/s0140525x98001277",
+    "URL": "https://doi.org/10.1017/s0140525x98001277",
+    "id": "SRC-5089eb8ce643bb20",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/experiments/process_matrix.csv",
+    "id": "SRC-50b94ee0e4c4a912",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://openstax.org/books/principles-financial-accounting/pages/3-6-prepare-a-trial-balance",
+    "id": "SRC-515db5db7cdbc501",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/35012251",
+    "URL": "https://doi.org/10.1038/35012251",
+    "id": "SRC-518d3d5cca3d477b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://publikacije.stat.gov.rs/G2026/PdfE/G202617019.pdf",
+    "id": "SRC-51dfabb8fca662b4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://digitallibrary.un.org/record/775095/files/A_C.6_L.537_Rev.1_Add.1-EN.pdf#page=50",
+    "id": "SRC-5303281e00bfbbd8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1007/s004420100716",
+    "URL": "https://doi.org/10.1007/s004420100716",
+    "id": "SRC-531af3496f0267f8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.acm.org/publications/policies/artifact-review-and-badging-current",
+    "id": "SRC-537fbbe7e911fdc4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.cad.2020.102907",
+    "URL": "https://doi.org/10.1016/j.cad.2020.102907",
+    "id": "SRC-53d647377781ecbd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s42255-024-01185-7",
+    "URL": "https://doi.org/10.1038/s42255-024-01185-7",
+    "id": "SRC-53eab665fb12a491",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/35446231/",
+    "id": "SRC-55cb556607a9b83f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://etnografskimuzej.rs/en/zbirka/crafts/",
+    "id": "SRC-55ea0a9c074ee82c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1186/s10033-019-0368-0",
+    "URL": "https://doi.org/10.1186/s10033-019-0368-0",
+    "id": "SRC-56b9cbc4b08f2ed8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/0006-3207(92)91201-3",
+    "URL": "https://doi.org/10.1016/0006-3207(92)91201-3",
+    "id": "SRC-56d058c4f6923794",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://scikit-image.org/docs/stable/api/skimage.morphology",
+    "id": "SRC-56f92aeaa9221921",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf",
+    "id": "SRC-56fbf59053a2f613",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1002/9781118445112.stat06122.pub2",
+    "URL": "https://doi.org/10.1002/9781118445112.stat06122.pub2",
+    "id": "SRC-570658751c5e1648",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://aclanthology.org/2022.coling-1.322/",
+    "id": "SRC-572034733282c76e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1186/1742-7622-5-7",
+    "URL": "https://doi.org/10.1186/1742-7622-5-7",
+    "id": "SRC-592fc69bd82a598e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/pragmatics/index.html",
+    "id": "SRC-598d230ef24522c7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4669363/",
+    "id": "SRC-5a571b1869420461",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stir.ac.uk/research/hub/publication/561048",
+    "id": "SRC-5a65d6f0cc8192c3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s43587-024-00692-2",
+    "URL": "https://doi.org/10.1038/s43587-024-00692-2",
+    "id": "SRC-5b92a273536c0b2e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.antropoloskodrustvosrbije.com/wp-content/uploads/57-kongres-Izvodi_saopstenja.pdf#page=58",
+    "id": "SRC-5cb601d83f7567bc",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+    "id": "SRC-5cef465c5c864a3d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/j.1439-0310.1963.tb01161.x",
+    "URL": "https://doi.org/10.1111/j.1439-0310.1963.tb01161.x",
+    "id": "SRC-5cfe556139685455",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://mathworld.wolfram.com/MinimumDominatingSet.html",
+    "id": "SRC-5d092cc24694804a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nist.gov/additive-manufacturing/material-extrusion",
+    "id": "SRC-5d18ca80d36b6684",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.loc.gov/item/41030526/",
+    "id": "SRC-5d5376da54f68d99",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-VerbForm.html",
+    "id": "SRC-5e2b85826ee7d35d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nkns.etnografskimuzej.rs/en/popis-nkns/rug-making-pirot",
+    "id": "SRC-5edc0c3ce43f92d3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1128/aem.01033-24",
+    "URL": "https://doi.org/10.1128/aem.01033-24",
+    "id": "SRC-6024d26bbd7c7da1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://lass.cs.umass.edu/~shenoy/courses/spring19/readings/cap-lynch.pdf",
+    "id": "SRC-6075fad308cda161",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-us/5-vestisaopstenja/news-events/20230707-domacinstavapremabrclan/?a=0&s=0",
+    "id": "SRC-6092bf8003d9e52a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships",
+    "id": "SRC-617f2ad75c09aab6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771982/",
+    "id": "SRC-618dadbd14d8696a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1186/s40779-022-00434-8",
+    "URL": "https://doi.org/10.1186/s40779-022-00434-8",
+    "id": "SRC-62ae087e75f177ce",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s41598-018-31884-7",
+    "URL": "https://doi.org/10.1038/s41598-018-31884-7",
+    "id": "SRC-64242f8f653c3b62",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ba4360b470bbb17d64b17b6efe3627cbafe8ebc3/docs/recovery-contract.md",
+    "id": "SRC-644580b1ea8d07ea",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.mocbilja.rs/istorijat-instituta/",
+    "id": "SRC-64a4aada99b6a3aa",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.sirogojno.rs/en/about-museum",
+    "id": "SRC-64c33ffaa3be6540",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6022828/",
+    "id": "SRC-6517b874c6dbcda6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ukl.squarespace.com/foreword-the-birthday-of-the-world",
+    "id": "SRC-6527ea0cf8fe612c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.who.int/publications/i/item/9789241514033",
+    "id": "SRC-65a025444d63f4be",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ornl.gov/publication/creating-toolpaths-without-starts-and-stops-extrusion-based-systems",
+    "id": "SRC-6600b35cc679e9b9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.5465/amr.1997.9711022113",
+    "URL": "https://doi.org/10.5465/amr.1997.9711022113",
+    "id": "SRC-660f80c534bc7d50",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://botany.natur.cuni.cz/algo/soubory/EKOprotist/clanky/Ugland_et-al_2003_richness.pdf#page=3",
+    "id": "SRC-664303abd59cbb40",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nkns.rs/en/popis-nkns/slovak-naive-art-painting-naivno-slikarstvo-slovaka",
+    "id": "SRC-6661cfede990fb1e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-pos-ADJ.html",
+    "id": "SRC-66a04864e50e43f6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052340/",
+    "id": "SRC-66d7ca948b1359d9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/d5a7c7059d02ee150a71d56a55fd172de7552c7e/docs/results.md",
+    "id": "SRC-66e33230fd3c1195",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/",
+    "id": "SRC-69a55b56b5cd7d30",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-us/5-vestisaopstenja/news-events/20230525-starost-i-pol/",
+    "id": "SRC-6aafe575dbb00542",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/36399547/",
+    "id": "SRC-6ac6e292434182e0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.addma.2020.101492",
+    "URL": "https://doi.org/10.1016/j.addma.2020.101492",
+    "id": "SRC-6b45536326193d0e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1017/s0022216x06001179",
+    "URL": "https://doi.org/10.1017/s0022216x06001179",
+    "id": "SRC-6b65f34c1fa381c4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/docs/results.md",
+    "id": "SRC-6b924743c7212602",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4b9a2df733ac235680a267b4a05809bfccc08a4d/experiments/reboot_matrix.py",
+    "id": "SRC-6b932acaed9d7e22",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5695134/",
+    "id": "SRC-6c34c544e3296180",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/Decisions/12.com/11.b.28",
+    "id": "SRC-6cfe616a27ee479d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.unidroit.org/english/principles/contracts/principles2016/principles2016-e.pdf",
+    "id": "SRC-6d118ea256dbfc18",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.dna.caltech.edu/courses/cs191/paperscs191/Wolpert_1969.pdf",
+    "id": "SRC-6d7e2ef922c703a3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://oyc.yale.edu/english/engl-300",
+    "id": "SRC-6eae8ec4ead6fd3b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/b5b59055d0fc802551f2bf9042da37d516301c15/experiments/fault_domains.py",
+    "id": "SRC-6f6ebecc645f17be",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://hantuem2011.wordpress.com/wp-content/uploads/2014/07/boas1896-the-limitations-of-comparative-method-in-anthropology.pdf",
+    "id": "SRC-70203f82aa6a6aec",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-dep-nsubj.html",
+    "id": "SRC-7214ee4cfc3b6259",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.4984",
+    "id": "SRC-725eb8b13e227573",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cambridge.org/core/books/charismatic-nations/ancestral-voices/C15235E813619179441DEEA63A029923",
+    "id": "SRC-7421dca421b34633",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.esf.edu/biology/faculty/documents/Tinbergen1963onethology.pdf",
+    "id": "SRC-74a9c0815ae3a811",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://publikacije.stat.gov.rs/G2023/HtmlE/G20231179.html",
+    "id": "SRC-74feeed99f139d9a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cambridge.org/core/journals/proceedings-of-the-design-society/article/enhancing-endoflife-sustainability-through-modularity-and-interface-design-in-product-development/15AB7374508B4B9CFD6978127BE03372",
+    "id": "SRC-750c7af34f124151",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23431585/",
+    "id": "SRC-75ad395ff9c898a3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stat.gov.rs/en-US/vesti/20231201-invaliditet/?a=0&s=0102",
+    "id": "SRC-7645e51f127c77fe",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.mspro.2014.07.036",
+    "URL": "https://doi.org/10.1016/j.mspro.2014.07.036",
+    "id": "SRC-766d5d2fbefc7022",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_parcolab/sr_parcolab-feat-Case.html",
+    "id": "SRC-7686a97c1a3be60e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ncbi.nlm.nih.gov/books/NBK26907/",
+    "id": "SRC-772a2b0a0068693a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1037/0033-2909.132.3.354",
+    "URL": "https://doi.org/10.1037/0033-2909.132.3.354",
+    "id": "SRC-77862e7314fd16e4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nkns.rs/en/popis-nkns/kolo-dance-three-steps-kolo-six-steps-kolo-kolo-u-tri-kolo-u-shest",
+    "id": "SRC-77c9d38c012e8346",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/",
+    "id": "SRC-784d3dada2bd8854",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8854310/",
+    "id": "SRC-78d41ead01522879",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Export_to_STL_or_OBJ.md",
+    "id": "SRC-78f78b58712b4dda",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Number.html",
+    "id": "SRC-799146efe739134f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.incda-fundulea.ro/rar/nr31/rar31.2.pdf",
+    "id": "SRC-7b554678cd9b56f5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1098/rstb.2009.0095",
+    "URL": "https://doi.org/10.1098/rstb.2009.0095",
+    "id": "SRC-7c3e733e65eae0c9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1823.pdf",
+    "id": "SRC-7d4013f657db4013",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/experiments/test_certified.py",
+    "id": "SRC-7e00c5b1a898d72b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.si.edu/object/archives/components/sova-nmah-ac-0915-ref212",
+    "id": "SRC-7eddff8b5e634ab7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/b5b59055d0fc802551f2bf9042da37d516301c15/experiments/market.py",
+    "id": "SRC-7f321cd43561b221",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/scientific-realism/",
+    "id": "SRC-7f41bf4ef3e8d87e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ad9996087ac19f42962c242683d7f7e173c07055/experiments/epoch_results.csv",
+    "id": "SRC-7f9e88699b0ca4a7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ab2cb28f4cec1664e4beac38109bc6cd9aa16dd3/experiments/window18.csv",
+    "id": "SRC-803decffa243276e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1152/physiol.00003.2021",
+    "URL": "https://doi.org/10.1152/physiol.00003.2021",
+    "id": "SRC-8042bacd1b73246c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0118432",
+    "URL": "https://doi.org/10.1371/journal.pone.0118432",
+    "id": "SRC-806684b7b5525655",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nationalacademies.org/read/25303/chapter/6",
+    "id": "SRC-80b4b07823c8c1c6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://etnografskimuzej.rs/en/zbirka/pottery/",
+    "id": "SRC-81b2e147f0f41533",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.addma.2018.03.008",
+    "URL": "https://doi.org/10.1016/j.addma.2018.03.008",
+    "id": "SRC-81f3e0360191260b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1002/cyto.a.23863",
+    "URL": "https://doi.org/10.1002/cyto.a.23863",
+    "id": "SRC-82c7f1b9b640a612",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://oyc.yale.edu/english/engl-300/lecture-7",
+    "id": "SRC-8300eb40ea7682ee",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.heliyon.2022.e11592",
+    "URL": "https://doi.org/10.1016/j.heliyon.2022.e11592",
+    "id": "SRC-83a8564f2c0b13bd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3312.htm",
+    "id": "SRC-83c11adda09a783a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://iris.who.int/bitstream/handle/10665/379236/9789240098268-eng.pdf",
+    "id": "SRC-83fe83f15a7d496f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www-users.cse.umn.edu/~reiner/Classes/GaleShapleyOriginalArticle.pdf",
+    "id": "SRC-8403c171312dac93",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/docs/concept.org",
+    "id": "SRC-84f0def738d0ea4f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://arxiv.org/abs/1705.08500",
+    "id": "SRC-8539c1b62f19faeb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/20838408/",
+    "id": "SRC-8595475ebde7558e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1137/0402027",
+    "URL": "https://doi.org/10.1137/0402027",
+    "id": "SRC-85e48833f9ee43d9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://prod-www.acm.bloomreach.cloud/publications/policies/artifact-review-and-badging-current",
+    "id": "SRC-85fcb4b74623638e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ecf0b7c50445c37030e4036ba0782a6267648bdd/experiments/mesh_trial.py",
+    "id": "SRC-85fcc7165319f293",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.wto.org/english/res_e/booksp_e/analytic_index_e/tbt_01_e.htm",
+    "id": "SRC-863df8441026771b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2598934/",
+    "id": "SRC-86d611180773169e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-us/5-vestisaopstenja/news-events/20231117-stanovnistvoekonomskaakt/",
+    "id": "SRC-877bb03c4336532e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1128/aem.01996-06",
+    "URL": "https://doi.org/10.1128/aem.01996-06",
+    "id": "SRC-878549a03e02879a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
+    "id": "SRC-88f5ce58b65e185e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/experiments/certified.py",
+    "id": "SRC-89173f3e7a81894a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stat.gov.rs/en-us/vesti/20230608-sobe-i-pomocne-prostorije/?a=0&s=2504",
+    "id": "SRC-89be2dd1327732df",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.15184/aqy.2017.41",
+    "URL": "https://doi.org/10.15184/aqy.2017.41",
+    "id": "SRC-8a148dec728fd6fc",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.rfc-editor.org/info/rfc3464/",
+    "id": "SRC-8ba42e0bfb10a447",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://scispace.com/pdf/on-linguistic-aspects-of-translation-ffclhaw0n2.pdf#page=1",
+    "id": "SRC-8c4fbc2c08a23c5d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.tim.2025.01.013",
+    "URL": "https://doi.org/10.1016/j.tim.2025.01.013",
+    "id": "SRC-8c5512cb96ab4d4c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://eprints.whiterose.ac.uk/id/eprint/212758/1/100_92534_Archa106_Horejs_etal_255-317verr.pdf#page=28",
+    "id": "SRC-8c6f56f72197f9f9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://csrc.nist.gov/glossary/term/information_system_resilience",
+    "id": "SRC-8c99bdda414de30b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://media.unesco.org/sites/default/files/webform/mow001/serbia_miroslav_gospel.pdf#page=2",
+    "id": "SRC-8ca10bdbfa67dac6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Voice.html",
+    "id": "SRC-8cdc7a20342838a7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/3d520b25369e69b00fcc1e05accf13e13466e7f5/experiments/test_mad15.py",
+    "id": "SRC-8d208049dbe1ab93",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://doi.ub.kg.ac.rs/2023/10-46793-etnbot23-085m/",
+    "id": "SRC-8d88f563bc903b01",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.oecd.org/en/publications/getting-to-services-in-towns-and-villages_df1e9b88-en/full-report/component-5.html",
+    "id": "SRC-8db737b29d41be98",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28973811/",
+    "id": "SRC-8ec2a13890fa135f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s42255-021-00348-0",
+    "URL": "https://doi.org/10.1038/s42255-021-00348-0",
+    "id": "SRC-8ee53586320482ac",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ncbi.nlm.nih.gov/books/NBK9940/",
+    "id": "SRC-8f0955f596066bc6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.gu.se/en/news/ancient-dna-reveals-the-origins-of-languages",
+    "id": "SRC-8f4331f08a22c6d4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://fisheries.org/docs/books/55049C/15.pdf#page=16",
+    "id": "SRC-8f8de076571eedbe",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936463",
+    "id": "SRC-8fad3cd397a73eb7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/mad.htm",
+    "id": "SRC-8fe13850e35d224c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/iraqi-maqam-00076",
+    "id": "SRC-8fed97c6e5eccdaa",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/2041-210x.12029",
+    "URL": "https://doi.org/10.1111/2041-210x.12029",
+    "id": "SRC-9162f21a525b7362",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://link.springer.com/article/10.1007/s00158-017-1877-z",
+    "id": "SRC-930fb130fa0cd1cf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-dep-ccomp.html",
+    "id": "SRC-93b3e1cdc20a98f8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1109/34.273735",
+    "URL": "https://doi.org/10.1109/34.273735",
+    "id": "SRC-93d8c413c9eb605f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://goldbook.iupac.org/terms/view/11546",
+    "id": "SRC-940cca67f5502ce0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://zenodo.org/records/16934188",
+    "id": "SRC-941272f373aae60b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://etnografskimuzej.rs/en/ethnographic-museum-day-with-the-new-exhibition-ceramics-mark/",
+    "id": "SRC-9476a1c73bc35283",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nkns.etnografskimuzej.rs/en/popis-nkns/zlakusa-pottery",
+    "id": "SRC-9524f18d0416b30e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.jmlr.org/beta/papers/v11/el-yaniv10a.html",
+    "id": "SRC-954042d55f2f6560",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/gamelan-01607",
+    "id": "SRC-95b7772ce6ccbc60",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.matdes.2017.09.020",
+    "URL": "https://doi.org/10.1016/j.matdes.2017.09.020",
+    "id": "SRC-96f2b457c62f6d04",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s43587-023-00389-y",
+    "URL": "https://doi.org/10.1038/s43587-023-00389-y",
+    "id": "SRC-97dd6c902047ac22",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1515/eng-2022-0032",
+    "URL": "https://doi.org/10.1515/eng-2022-0032",
+    "id": "SRC-99db00b3745b4ca7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3390/polym15143065",
+    "URL": "https://doi.org/10.3390/polym15143065",
+    "id": "SRC-9a8e8552b7993682",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1073/pnas.96.6.3257",
+    "URL": "https://doi.org/10.1073/pnas.96.6.3257",
+    "id": "SRC-9afee9b8d7f793d4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/17145148/",
+    "id": "SRC-9b55e945dd2ea4b5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-12",
+    "id": "SRC-9c86ae1fff3e5079",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1128/mbio.00324-13",
+    "URL": "https://doi.org/10.1128/mbio.00324-13",
+    "id": "SRC-9db24c7e4b8dad8f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://astro.mff.cuni.cz/vyuka/AST021/2015-2016/Kabath-2.pdf",
+    "id": "SRC-9ddb004d1cce69db",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://hdl.handle.net/10535/7707",
+    "id": "SRC-9de65c8ed79b0a5e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.marxists.org/subject/yugoslavia/self-management/1950/06/x01.htm",
+    "id": "SRC-9e0bb84a1d6cf718",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://oyc.yale.edu/english/engl-300/lecture-19",
+    "id": "SRC-9e2ba71c6037d126",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ba4360b470bbb17d64b17b6efe3627cbafe8ebc3/docs/results.md",
+    "id": "SRC-9e5ce72b8680479a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/19838180/",
+    "id": "SRC-9e72ed396ba080f7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/evolution-cultural/",
+    "id": "SRC-9ed55e41a0f12a4a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/nrg1471",
+    "URL": "https://doi.org/10.1038/nrg1471",
+    "id": "SRC-9f7e27b277612eb0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://arxiv.org/abs/1001.2010",
+    "id": "SRC-9fe44c9f638373ff",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/Decisions/15.COM/8.b.5",
+    "id": "SRC-a04e1361fa7f1272",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/TR/prov-overview/",
+    "id": "SRC-a1458fe99ed44f57",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/1619963/",
+    "id": "SRC-a1f4c9a2fc350cb9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.skills4am.eu/documents/CU/68/Design%20for%20Material%20Extrusion.pdf#page=184",
+    "id": "SRC-a23adf27403b42b1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.zis.gov.rs/en/vesti/2026-pirot-kilim-making-inscribed-on-unescos-list/",
+    "id": "SRC-a306d4ea61baccbd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+    "id": "SRC-a3256004ff95048b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stat.gov.rs/en-us/vesti/20230929-migracije/?a=0&s=0302",
+    "id": "SRC-a3476496a0e354b8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.mocbilja.rs/services/",
+    "id": "SRC-a35d516b576a261c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://nopr.niscpr.res.in/bitstream/123456789/45686/3/IJTK%2018%281%29%2025-33.pdf",
+    "id": "SRC-a37211c61798722d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.ruslit.2006.01.002",
+    "URL": "https://doi.org/10.1016/j.ruslit.2006.01.002",
+    "id": "SRC-a399d68b2bda47b0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3390/jmmp4030071",
+    "URL": "https://doi.org/10.3390/jmmp4030071",
+    "id": "SRC-a3d75a23701e66d0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ab2cb28f4cec1664e4beac38109bc6cd9aa16dd3/experiments/standby18.py",
+    "id": "SRC-a458939e8bf52e72",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Definite.html",
+    "id": "SRC-a47ec819f9e68444",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patrons-day-01010",
+    "id": "SRC-a493a029270c3afd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://users.monash.edu/~davidwo/papers/HMSW-FaultTolerant.pdf",
+    "id": "SRC-a526ed872253acaa",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://fieldreport.caes.uga.edu/publications/B1177/designing-research-and-demonstration-tests-for-farmers-fields/",
+    "id": "SRC-a53713318d63fe83",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.15252/msb.20188746",
+    "URL": "https://doi.org/10.15252/msb.20188746",
+    "id": "SRC-a57ac868360f5ce7",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference",
+    "id": "SRC-a6c66b366f3aaff2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ad9996087ac19f42962c242683d7f7e173c07055/experiments/handoff_matrix.csv",
+    "id": "SRC-a7074a9dcdc8459c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/3d520b25369e69b00fcc1e05accf13e13466e7f5/docs/results.md",
+    "id": "SRC-a76ca3ec635a5849",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/15333621/",
+    "id": "SRC-a89d50012ed513a5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ocw.mit.edu/courses/18-310-principles-of-discrete-applied-mathematics-fall-2013/3235079dd74eb61e56f41ea2bb595d64_MIT18_310F13_Ch9.pdf",
+    "id": "SRC-a8df7d71e2a98ab9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cnbc.cmu.edu/braingroup/papers/Marr-1982.Chapter%201.pdf",
+    "id": "SRC-a8e3e3a29b5c4183",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/experiments/peer_trial.py",
+    "id": "SRC-aa5951791d686592",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.unesco.org/archives/multimedia/document-3659",
+    "id": "SRC-aa7823158d06fb1b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stat.cmu.edu/~kadane/principles.pdf",
+    "id": "SRC-ab0dacc9e9bcb751",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_parcolab/sr_parcolab-dep-nsubj.html",
+    "id": "SRC-ab34310e96c9776e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www2.oberlin.edu/physics/dstyer/StatMech/book.pdf",
+    "id": "SRC-abd9923587d034a5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1007/s10921-022-00854-5",
+    "URL": "https://doi.org/10.1007/s10921-022-00854-5",
+    "id": "SRC-adecc6d7d3d7c6ab",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://science.nasa.gov/learn/heat/resource/why-milankovitch-orbital-cycles-cant-explain-earths-current-warming/",
+    "id": "SRC-ae1d0144c5c83508",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pure.au.dk/ws/portalfiles/portal/402718288/wicksell.pdf#page=16",
+    "id": "SRC-aeeee8b8f652104c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6811648/",
+    "id": "SRC-afae3e5df21e24a9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022AV000684",
+    "id": "SRC-afc101457afb9823",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/experiments/failure12.py",
+    "id": "SRC-b0f048b337b2f9da",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.serbia.travel/en/old-village-open-air-museum/",
+    "id": "SRC-b19b22078bbfab7e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Case.html",
+    "id": "SRC-b1da4e39c1eb3d4c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nature.com/articles/s41598-020-59384-7",
+    "id": "SRC-b1e89369da54bbc8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nist.gov/publications/investigating-role-geometric-dimensioning-and-tolerancing-additive-manufacturing",
+    "id": "SRC-b1fde19e8023ab1a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://oyc.yale.edu/english/engl-300/lecture-8",
+    "id": "SRC-b246466004deff14",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/nrmicro2832",
+    "URL": "https://doi.org/10.1038/nrmicro2832",
+    "id": "SRC-b26f83fc1ab87cfd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://philpapers.org/archive/MUEHDT.pdf#page=52",
+    "id": "SRC-b2857b54bab00dd8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/state/serbia-RS",
+    "id": "SRC-b2c8c681d5d8907a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://data.usgs.gov/modelcatalog/model/d5be58e8-28cf-442b-9c97-4f0d171fbf28",
+    "id": "SRC-b37305a3c771cae5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ask.ifas.ufl.edu/publication/ag447",
+    "id": "SRC-b3a8ff722fd4b296",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Church/",
+    "id": "SRC-b3d86af52498f631",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.legislation.gov.uk/understanding-legislation",
+    "id": "SRC-b3de5291751f0938",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1086/204317",
+    "URL": "https://doi.org/10.1086/204317",
+    "id": "SRC-b47cad6fd486fe8d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ab2cb28f4cec1664e4beac38109bc6cd9aa16dd3/experiments/adaptive18.py",
+    "id": "SRC-b4b3924faf29aaa6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://publikacije.stat.gov.rs/G2023/PdfE/G20232056.pdf#page=33",
+    "id": "SRC-b4e9e063a6ef77d2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/",
+    "id": "SRC-b6527150452d3de2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://arheologija.rs/wp-content/uploads/2023/08/GSAD_26_2010.pdf#page=9",
+    "id": "SRC-b719f693282a6cb2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591341/",
+    "id": "SRC-b746dc9c218a08b1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2307/1951053",
+    "URL": "https://doi.org/10.2307/1951053",
+    "id": "SRC-b7784810a725cea8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/soc4.13153",
+    "URL": "https://doi.org/10.1111/soc4.13153",
+    "id": "SRC-b7ace62863bd878c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/truth-values/",
+    "id": "SRC-b7c4b5935d8878e9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0959652621027608",
+    "id": "SRC-b7ddb5e225581af6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.mdpi.com/2504-4494/4/3/71",
+    "id": "SRC-b803aedba33ab589",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2307/2312726",
+    "URL": "https://doi.org/10.2307/2312726",
+    "id": "SRC-b8ded3c81cc7a33a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6084572/",
+    "id": "SRC-b913818201d24fe1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0888613X04001124",
+    "id": "SRC-b9570545cf6b18ad",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://markbeech.com/pdf/Beech-2007-Nicopolis-environmental.pdf",
+    "id": "SRC-baf499dc31e59f83",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/2868172/",
+    "id": "SRC-bb3964c136588b48",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.mdpi.com/2504-4494/4/4/112",
+    "id": "SRC-bbb3aaa1f219189e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/d5a7c7059d02ee150a71d56a55fd172de7552c7e/experiments/durable.py",
+    "id": "SRC-bc28132f79e923df",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1287/orsc.2.1.71",
+    "URL": "https://doi.org/10.1287/orsc.2.1.71",
+    "id": "SRC-bca66dbec6ae1eda",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1002/nav.3800010110",
+    "URL": "https://doi.org/10.1002/nav.3800010110",
+    "id": "SRC-bce2ad3474d835e5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/logic-manyvalued/index.html",
+    "id": "SRC-bd089457e838c27d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5692188/",
+    "id": "SRC-bd2e22e45bcccf7c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC138895/",
+    "id": "SRC-bd33b90e6a3f7cdf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.stat.gov.rs/media/394356/brosura-popis-stanovnistva-eng.pdf",
+    "id": "SRC-bd7004169bd14787",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1002/hyp.7755",
+    "URL": "https://doi.org/10.1002/hyp.7755",
+    "id": "SRC-bdec5378b582c244",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/s0304-3975(01)00144-x",
+    "URL": "https://doi.org/10.1016/s0304-3975(01)00144-x",
+    "id": "SRC-bdf444d7c25300d8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://help.prusa3d.com/article/arachne-perimeter-generator_352769",
+    "id": "SRC-bfad69c9568abd75",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.umasspress.com/9780870235931/technologies-of-the-self/",
+    "id": "SRC-c0268a3779a2d157",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/j.1432-1033.1989.tb15215.x",
+    "URL": "https://doi.org/10.1111/j.1432-1033.1989.tb15215.x",
+    "id": "SRC-c058792365da3ac3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/zlakusa-pottery-making-hand-wheel-pottery-making-in-the-village-of-zlakusa-01466",
+    "id": "SRC-c1ba0caa281f9c28",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/decisions/19.COM/7.B.6",
+    "id": "SRC-c26229e86ab90b06",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/ng.729",
+    "URL": "https://doi.org/10.1038/ng.729",
+    "id": "SRC-c2fdd21165e454dd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/Decisions/19.COM/7.b.6",
+    "id": "SRC-c405ba30c11aa9fc",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://darwinproject.ac.uk/about-darwin/origin-species",
+    "id": "SRC-c4ffe244a31c02f3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/fea13993e31a7d83398defbfc58df5ad727bb035/experiments/phase16.csv",
+    "id": "SRC-c57a38ea42fbe414",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.archaeopress.com/Archaeopress/download/9781803270425",
+    "id": "SRC-c5b93af865a98b4c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nature.com/articles/s43587-022-00248-2",
+    "id": "SRC-c5d3d46894ef04bb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.addma.2025.105044",
+    "URL": "https://doi.org/10.1016/j.addma.2025.105044",
+    "id": "SRC-c5e0154eebbbcb5a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://esajournals.onlinelibrary.wiley.com/doi/pdf/10.1890/0012-9658%282002%29083%5B2248%3AESORWD%5D2.0.CO%3B2",
+    "id": "SRC-c5e95c2c0290b2d9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC61115/",
+    "id": "SRC-c66c1cac75fcd512",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7505444/",
+    "id": "SRC-c685f81413bd901b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ideas.repec.org/a/kap/revind/v28y2006i2p165-182.html",
+    "id": "SRC-c6ebd4f4257ad7d0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4975204/",
+    "id": "SRC-c71c27e369cc02dc",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335309/",
+    "id": "SRC-c753106251c3547c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/docs/results.md",
+    "id": "SRC-c8c56fa48cb6ff0b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2307/1934352",
+    "URL": "https://doi.org/10.2307/1934352",
+    "id": "SRC-c9771fca5f6589cf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://eur-lex.europa.eu/collection/eu-law/consleg.html?locale=en",
+    "id": "SRC-ca1028e6381cc7ee",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4c1db077457da85bd9fb21eddb4e67d55233479c/experiments/fair_matrix.py",
+    "id": "SRC-ca88c5d504bd774c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1017/rdc.2017.28",
+    "URL": "https://doi.org/10.1017/rdc.2017.28",
+    "id": "SRC-cc3e9427f006c4ad",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/s43587-022-00248-2",
+    "URL": "https://doi.org/10.1038/s43587-022-00248-2",
+    "id": "SRC-cc4d6e3976ba229e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/usnistgov/SCTK/blob/master/doc/sctk.htm",
+    "id": "SRC-cc58d859f031b688",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.addma.2022.103135",
+    "URL": "https://doi.org/10.1016/j.addma.2022.103135",
+    "id": "SRC-cc5c6687c9108e64",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10",
+    "id": "SRC-cdad6f4a3560eddf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/kolo-traditional-folk-dance-01270",
+    "id": "SRC-ce00e0a564e21109",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6797658/",
+    "id": "SRC-ce315ecc4a1a4f7e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ad9996087ac19f42962c242683d7f7e173c07055/experiments/handoff_matrix.py",
+    "id": "SRC-cef149ef230f4e0e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7450672/",
+    "id": "SRC-cf51adace4ca977b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://infoteka.bg.ac.rs/pdf/Eng/2008/INFOTHECA_IX_1-2_May2008_35a-42a.pdf#page=4",
+    "id": "SRC-d001762778c8c7ee",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2013/03/oecd-guidelines-on-measuring-subjective-well-being_g1g28641/9789264191655-en.pdf",
+    "id": "SRC-d004db9222ccf83e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/experiments/local12.py",
+    "id": "SRC-d04456cbf5c5d56d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-US/5-vestisaopstenja/news-events/20230731-skolska-sprema-pismenost/?a=0&s=0",
+    "id": "SRC-d06069824453745d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/fea13993e31a7d83398defbfc58df5ad727bb035/experiments/test_mad16.py",
+    "id": "SRC-d0f40e9f8e705440",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1093/aje/kwk011",
+    "URL": "https://doi.org/10.1093/aje/kwk011",
+    "id": "SRC-d12a9fb41f3bd936",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.31399/asm.hb.v24a.a0006949",
+    "URL": "https://doi.org/10.31399/asm.hb.v24a.a0006949",
+    "id": "SRC-d26ea3994743a065",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1787/4b1f722b-en",
+    "URL": "https://doi.org/10.1787/4b1f722b-en",
+    "id": "SRC-d310e108138775b0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.mdpi.com/1099-4300/21/9/884",
+    "id": "SRC-d344742d6434544f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://arxiv.org/abs/1902.06002",
+    "id": "SRC-d34537f9de91535b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2458/azu_rc.57.18188",
+    "URL": "https://doi.org/10.2458/azu_rc.57.18188",
+    "id": "SRC-d3aadfd5b6855cd5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.gov.uk/government/publications/multi-criteria-analysis-manual-for-making-government-policy",
+    "id": "SRC-d3fdcf8a8161b917",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://fms.fisheries.org/wp-content/uploads/sites/76/2024/06/ANGLER-SURVEY-METHODS-PDF_OCR.pdf",
+    "id": "SRC-d4511212f8d3498a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3390/su15065168",
+    "URL": "https://doi.org/10.3390/su15065168",
+    "id": "SRC-d5731c49748e6608",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5965649/",
+    "id": "SRC-d57ab74ee772e0e0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1126/science.4.103.901",
+    "URL": "https://doi.org/10.1126/science.4.103.901",
+    "id": "SRC-d5ac81866922701f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.4159/harvard.9780674731615.c18",
+    "URL": "https://doi.org/10.4159/harvard.9780674731615.c18",
+    "id": "SRC-d5b8622d92687160",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.justice.gov/atr/herfindahl-hirschman-index",
+    "id": "SRC-d5c43f9b891cccf0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1093/mind/lix.236.433",
+    "URL": "https://doi.org/10.1093/mind/lix.236.433",
+    "id": "SRC-d61eb1388c437f31",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jep.2006.11.007",
+    "URL": "https://doi.org/10.1016/j.jep.2006.11.007",
+    "id": "SRC-d668c66df29668b1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/4b9a2df733ac235680a267b4a05809bfccc08a4d/docs/results.md",
+    "id": "SRC-d6cf4fb0a8697681",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/fea13993e31a7d83398defbfc58df5ad727bb035/experiments/evidence16.py",
+    "id": "SRC-d6e3358e51be63f4",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/fea13993e31a7d83398defbfc58df5ad727bb035/experiments/conflict16.csv",
+    "id": "SRC-d70fe0a76b1d0dca",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.6028/jres.119.017",
+    "URL": "https://doi.org/10.6028/jres.119.017",
+    "id": "SRC-d7c98b7cca2ae371",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jtrangeo.2003.10.005",
+    "URL": "https://doi.org/10.1016/j.jtrangeo.2003.10.005",
+    "id": "SRC-d86396cf8183fe31",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1186/s40798-021-00332-8",
+    "URL": "https://doi.org/10.1186/s40798-021-00332-8",
+    "id": "SRC-d8bba0b21750bc39",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.acha.2010.02.001",
+    "URL": "https://doi.org/10.1016/j.acha.2010.02.001",
+    "id": "SRC-d8cdb1726f5f657c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/28378504/",
+    "id": "SRC-d923a876a51d0a79",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/usnistgov/SCTK/blob/master/doc/options.htm",
+    "id": "SRC-d9f087f3ffd0050b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://stat.gov.rs/media/394342/brosura-popis-stanovnistva-eng.pdf",
+    "id": "SRC-da37c0360be8f6f0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1145/363235.363259",
+    "URL": "https://doi.org/10.1145/363235.363259",
+    "id": "SRC-da4ab286cea9bf3f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/d5a7c7059d02ee150a71d56a55fd172de7552c7e/experiments/test_durable.py",
+    "id": "SRC-da51f8f00feea65e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/2cad1d3701c2d12c5e0cf52f54972e253e97fbac/experiments/cognitive17.csv",
+    "id": "SRC-dc517127078bf992",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://gistbok-ltb.ucgis.org/current/concept/AM-05-044",
+    "id": "SRC-dc87012fb8e0936a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/23422337/",
+    "id": "SRC-dd16d12c31d649b1",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.15184/aqy.2015.101",
+    "URL": "https://doi.org/10.15184/aqy.2015.101",
+    "id": "SRC-dd4565b031b7f1a2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/2cad1d3701c2d12c5e0cf52f54972e253e97fbac/experiments/witness17.py",
+    "id": "SRC-dd945253c9cdab2e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1371/journal.pbio.2005282",
+    "URL": "https://doi.org/10.1371/journal.pbio.2005282",
+    "id": "SRC-ddb5bb7bab06589c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.addma.2016.06.003",
+    "URL": "https://doi.org/10.1016/j.addma.2016.06.003",
+    "id": "SRC-de116b6adee88b42",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://goldbook.iupac.org/terms/view/E02283",
+    "id": "SRC-de17c00e08d86ead",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.jep.2013.02.006",
+    "URL": "https://doi.org/10.1016/j.jep.2013.02.006",
+    "id": "SRC-de2da7c49a2a96bd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nuffield.ox.ac.uk/economics/history/paper20/path.htm",
+    "id": "SRC-de8f171a7f2409b9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.spl.2013.09.005",
+    "URL": "https://doi.org/10.1016/j.spl.2013.09.005",
+    "id": "SRC-df09fbea0ab47e66",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ab2cb28f4cec1664e4beac38109bc6cd9aa16dd3/docs/results.md",
+    "id": "SRC-df9934348899805d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/experiments/scaling.csv",
+    "id": "SRC-dfb3d00167f578f5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135",
+    "id": "SRC-dfb56e88747ef652",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/d5a7c7059d02ee150a71d56a55fd172de7552c7e/experiments/restart_matrix.csv",
+    "id": "SRC-dfe9793c649807e3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1007/978-981-13-8281-9",
+    "URL": "https://doi.org/10.1007/978-981-13-8281-9",
+    "id": "SRC-e0911e3b4f154a11",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://musicdynamicslab.media.uconn.edu/wp-content/uploads/sites/433/2016/03/LargeJones1999Ahedits.pdf",
+    "id": "SRC-e0bb1d31786c3ce9",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/2cad1d3701c2d12c5e0cf52f54972e253e97fbac/experiments/cognitive17.py",
+    "id": "SRC-e0c46120f7935f86",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1890/06-1736.1",
+    "URL": "https://doi.org/10.1890/06-1736.1",
+    "id": "SRC-e0e425591dc38e5c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://plato.stanford.edu/entries/logic-manyvalued/",
+    "id": "SRC-e0ed0b6178185c96",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1093/ije/dyr041",
+    "URL": "https://doi.org/10.1093/ije/dyr041",
+    "id": "SRC-e13f08cc6190d8c5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ecf0b7c50445c37030e4036ba0782a6267648bdd/docs/recovery-contract.md",
+    "id": "SRC-e199210181002502",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://patents.google.com/patent/US787412A/en",
+    "id": "SRC-e1fef923f4843750",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://hraf.yale.edu/advanced-ccc/_downloads/4c06a88ab9ba628aab07089ec48fecf8/3_Sampling_Phylogenies_FJ.pdf#page=12",
+    "id": "SRC-e220c11c4a0bd91f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1083/jcb.202001064",
+    "URL": "https://doi.org/10.1083/jcb.202001064",
+    "id": "SRC-e293e613fb83b116",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://cup.columbia.edu/book/you-and-your-profile/9780231551595/",
+    "id": "SRC-e29d34275af9d123",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/29187837/",
+    "id": "SRC-e2ebf5de15754ac6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1161/circulationaha.115.017719",
+    "URL": "https://doi.org/10.1161/circulationaha.115.017719",
+    "id": "SRC-e322b9cc4c06738e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://doiserbia.nb.rs/Article.aspx?id=0350-76532556007M",
+    "id": "SRC-e34421e8f515a3d8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://schiaffonati.faculty.polimi.it/TFI/newell_simon_1976.pdf",
+    "id": "SRC-e437602574d82943",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://vukbatanovic.github.io/SETimes.SR/",
+    "id": "SRC-e43df5425710b6c0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/9821a0596faf70c52de2c3804a7328d573f9ffb9/experiments/failure12.csv",
+    "id": "SRC-e5f95967ace889c0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.fao.org/4/W6914E/W6914E02.htm",
+    "id": "SRC-e68a7835d164f06b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://gradschool.princeton.edu/deans-initiatives-awards-events/dean%E2%80%99s-initiatives/viget-honor-roll/alan-mathison-turing",
+    "id": "SRC-e69a79203a8e13d6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ba4360b470bbb17d64b17b6efe3627cbafe8ebc3/experiments/domain_trial.py",
+    "id": "SRC-e6b74d1116d39a50",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352044/",
+    "id": "SRC-e73821e904553616",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1890/11-1952.1",
+    "URL": "https://doi.org/10.1890/11-1952.1",
+    "id": "SRC-e74221ee952f81c2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://link.springer.com/article/10.1186/1471-2288-13-152",
+    "id": "SRC-e784447abade3352",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.nist.gov/el/intelligent-systems-division-73500/production-systems-group/nist-additive-manufacturing-test",
+    "id": "SRC-e9e699ef457afeaf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1186/s42492-020-0041-6",
+    "URL": "https://doi.org/10.1186/s42492-020-0041-6",
+    "id": "SRC-ea9ebff8acfbc06c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://popis2022.stat.gov.rs/en-us/5-vestisaopstenja/news-events/20230825-bracni-status-fertilitet/?a=0&s=0",
+    "id": "SRC-eaa35da84a667e5f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2298/balc2556007m",
+    "URL": "https://doi.org/10.2298/balc2556007m",
+    "id": "SRC-ed3d002bc2b4ba3a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1177/02780771261493534",
+    "URL": "https://doi.org/10.1177/02780771261493534",
+    "id": "SRC-edd1dcaecfc79628",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1073/pnas.1013171108",
+    "URL": "https://doi.org/10.1073/pnas.1013171108",
+    "id": "SRC-ee364bcbd698b7af",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1007/978-1-0716-1024-4_1",
+    "URL": "https://doi.org/10.1007/978-1-0716-1024-4_1",
+    "id": "SRC-eee807bcd2ee46de",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-feat-Number-psor.html",
+    "id": "SRC-eef97b14b7c6075b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ba4360b470bbb17d64b17b6efe3627cbafe8ebc3/experiments/test_mad14.py",
+    "id": "SRC-ef088ebc4b1554e2",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=925693",
+    "id": "SRC-ef4bf3f18a9f1503",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+    "id": "SRC-efbee22a27a48e0a",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1146/annurev.es.04.110173.000245",
+    "URL": "https://doi.org/10.1146/annurev.es.04.110173.000245",
+    "id": "SRC-efc396b7b4e58f59",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1073/pnas.96.4.1463",
+    "URL": "https://doi.org/10.1073/pnas.96.4.1463",
+    "id": "SRC-f04a73e0f6a15d61",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4692135/",
+    "id": "SRC-f10435d61fb49e5d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.18485/pomology.2024.58.221_222.1",
+    "URL": "https://doi.org/10.18485/pomology.2024.58.221_222.1",
+    "id": "SRC-f18e760435c5148d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.ecolind.2011.07.012",
+    "URL": "https://doi.org/10.1016/j.ecolind.2011.07.012",
+    "id": "SRC-f1c93e75d9dfa9ec",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ad9996087ac19f42962c242683d7f7e173c07055/experiments/interrupted.py",
+    "id": "SRC-f33e316dc6b8da94",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1890/13-0133.1",
+    "URL": "https://doi.org/10.1890/13-0133.1",
+    "id": "SRC-f378429ab917504b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://universaldependencies.org/treebanks/sr_set/sr_set-pos-VERB.html",
+    "id": "SRC-f3a24f7e6b15b3a8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://arxiv.org/abs/1104.3913",
+    "id": "SRC-f426b7bafa4fb3bf",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05",
+    "id": "SRC-f5c461cbb0b43ca5",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1038/nrg2825",
+    "URL": "https://doi.org/10.1038/nrg2825",
+    "id": "SRC-f7b84f7614c557b8",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1016/j.ejor.2015.04.004",
+    "URL": "https://doi.org/10.1016/j.ejor.2015.04.004",
+    "id": "SRC-f8474cdf04e7bc0e",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/j.1460-2466.1999.tb02815.x",
+    "URL": "https://doi.org/10.1111/j.1460-2466.1999.tb02815.x",
+    "id": "SRC-f85bd5f0642e2b4f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/33731896/",
+    "id": "SRC-f8b816e7e0d8cfa0",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://academic.oup.com/bib/article/19/4/679/2871295",
+    "id": "SRC-f8e7cf6adcb12dd6",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.ursulakleguin.com/foreword-the-birthday-of-the-world",
+    "id": "SRC-f99b85c1e7235374",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1073/pnas.231499798",
+    "URL": "https://doi.org/10.1073/pnas.231499798",
+    "id": "SRC-fb0522ca34497a8f",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_euler_number.html",
+    "id": "SRC-fb7db6ad24aeac32",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://agrores.agro.unibl.org/wp-content/uploads/2024/12/Book-of-Abstracts-AgroReS-2023.pdf#page=91",
+    "id": "SRC-fb88244eb23a64be",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6193594/",
+    "id": "SRC-fb9e8a2d3f3e6630",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://tams.informatik.uni-hamburg.de/publications/2017/Adaptive%20Slicing%20for%20the%20FDM%20Process%20Revisited.pdf",
+    "id": "SRC-fbaf6673b34a94fd",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://faculty.econ.ucdavis.edu/faculty/nehring/teaching/econ106/readings/kahneman-tversky-prospect-theory.pdf",
+    "id": "SRC-fbb4e6c5864cb2ab",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://mitpress.mit.edu/9780262620017/the-image-of-the-city/",
+    "id": "SRC-fbddf8c017906410",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.1111/brv.12008",
+    "URL": "https://doi.org/10.1111/brv.12008",
+    "id": "SRC-fc2f709bfc432e4d",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://www.planchet.net/EXT/ISFA/1226.nsf/0/697ca5ddd6c6615fc125711c003ebf52/%24FILE/Markowitz_1952.pdf",
+    "id": "SRC-fc6571329472dea3",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://iopscience.iop.org/article/10.1088/2631-7990/add4d2",
+    "id": "SRC-fc671268832be37b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://github.com/millosh/mad/blob/ab2cb28f4cec1664e4beac38109bc6cd9aa16dd3/experiments/adaptive18.csv",
+    "id": "SRC-fd458c3bcf7953be",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.3389/fmicb.2017.02224",
+    "URL": "https://doi.org/10.3389/fmicb.2017.02224",
+    "id": "SRC-fdc241de6fd4ec27",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://pureadmin.unileoben.ac.at/ws/portalfiles/portal/9588842/A_guide_to_additive_manufacturing.pdf#page=116",
+    "id": "SRC-fe307af145973e0c",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "DOI": "10.2307/1934145",
+    "URL": "https://doi.org/10.2307/1934145",
+    "id": "SRC-ff80c4465a00d383",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://ich.unesco.org/en/RL/singing-to-the-accompaniment-of-the-gusle-01377",
+    "id": "SRC-ff9f072588a0f46b",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  },
+  {
+    "URL": "https://isac-net.org/miflowcyt-2/",
+    "id": "SRC-ffe47a247db4facb",
+    "note": "Provisional source locator; bibliographic identity/reading not independently verified.",
+    "type": "document"
+  }
+]

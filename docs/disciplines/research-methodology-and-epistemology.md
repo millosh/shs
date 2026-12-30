@@ -6,6 +6,8 @@
 
 **11 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/research-methodology-and-epistemology/bibliography.org)
+
 ## Evidence, measurement and interpretation
 
 - [A three-outcome evidence gate for research completion: exhaustive finite qualification](../../systems/mmm-main-003/README.md) — `MMM-MAIN-003`

@@ -6,6 +6,8 @@
 
 **31 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/computing-and-information-science/bibliography.org)
+
 ## Distributed systems, consensus and fault tolerance
 
 - [What can a surviving population reconstruct?](../../systems/mad-reconstruction.md) — `mad-reconstruction`

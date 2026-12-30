@@ -30,6 +30,7 @@ The catalogue currently contains **380 research records**. Records are classifie
 - [Catalogue views](catalogue/index.md): series, type, publication status, review status and chronology.
 - [Research and catalogue policy](policies/catalogue.md): classification, authorship, provenance, citation and reproducibility.
 - [SHS catalogue in BibTeX](bibliography/shs-catalogue.bib) and [CSL-JSON](bibliography/shs-catalogue.json).
+- [External-source bibliographical notes by field and subfield](../bibliography/README.md).
 - [Canonical machine-readable catalogue](../research-index.json).
 - [Essays](../essays/).
 

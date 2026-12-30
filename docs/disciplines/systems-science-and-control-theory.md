@@ -6,6 +6,8 @@
 
 **14 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/systems-science-and-control-theory/bibliography.org)
+
 ## Feedback, hysteresis and monitoring
 
 - [Hysteresis reduces status changes at the cost of retained assertions: an exhaustive trace audit](../../general-research/mmm-main-019/README.md) — `MMM-MAIN-019`

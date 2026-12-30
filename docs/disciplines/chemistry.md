@@ -6,6 +6,8 @@
 
 **1 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/chemistry/bibliography.org)
+
 ## Stoichiometry and reaction-network models
 
 - [Net composition change does not identify gross transformation extent: an exact finite stoichiometric example](../../general-research/mmm-main-048/README.md) — `MMM-MAIN-048`

@@ -6,6 +6,8 @@
 
 **4 records.** Records appear under their primary disciplinary subfield.
 
+[Bibliographical notes for this discipline](../../bibliography/fields/earth-and-environmental-sciences/bibliography.org)
+
 ## Geophysics and seismology
 
 - [Equal reflector depth and zero-offset travel time need not identify small-offset moveout curvature](../../general-research/mmm-main-086/README.md) — `MMM-MAIN-086`
