@@ -1,0 +1,16 @@
+{
+  "direction_counts": {
+    "reverse": 4,
+    "same": 11,
+    "tie": 1
+  },
+  "expected_recoveries": [
+    4,
+    6
+  ],
+  "latent_ratio_bounds": [
+    "1/6",
+    "8/3"
+  ],
+  "scenario_count": 16
+}

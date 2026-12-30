@@ -145,6 +145,16 @@
                 "bootstrap",
                 "coverage"
               ]
+            },
+            {
+              "id": "MMM-MAIN-108",
+              "title": "Fixed pooled selective coverage and risk do not identify worst-group risk",
+              "path": "artificial-intelligence/mmm-main-108/",
+              "secondary_topics": [
+                "selective classification",
+                "coverage",
+                "subgroup risk"
+              ]
             }
           ]
         }
@@ -351,6 +361,16 @@
                 "reachability",
                 "compartments"
               ]
+            },
+            {
+              "id": "MMM-MAIN-110",
+              "title": "Timestamp recency is not version-lineage maximality",
+              "path": "information-science/mmm-main-110/",
+              "secondary_topics": [
+                "provenance",
+                "revision DAG",
+                "timestamp ranking"
+              ]
             }
           ]
         },
@@ -407,6 +427,31 @@
                 "observer state",
                 "permissions"
               ]
+            },
+            {
+              "id": "MMM-MAIN-109",
+              "title": "Nominal-time eligibility and interval-robust eligibility under an abstract scoped federation",
+              "path": "distributed-systems/mmm-main-109/",
+              "secondary_topics": [
+                "time uncertainty",
+                "interval overlap",
+                "robust eligibility"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Algorithms and incremental computation",
+          "articles": [
+            {
+              "id": "MMM-MAIN-106",
+              "title": "Static dependency reachability versus value-sensitive incremental evaluation",
+              "path": "computer-science/mmm-main-106/",
+              "secondary_topics": [
+                "change propagation",
+                "Boolean DAG",
+                "cache validity"
+              ]
             }
           ]
         }
@@ -454,6 +499,16 @@
                 "Cybernetic observation",
                 "age of information",
                 "Cybersyn"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-111",
+              "title": "Order-invariant terminal residual versus order-sensitive transient summary",
+              "path": "systems-science/mmm-main-111/",
+              "secondary_topics": [
+                "terminal invariant",
+                "transient trajectories",
+                "scalar composition"
               ]
             }
           ]
@@ -755,6 +810,46 @@
                 "heritage transmission",
                 "network continuity"
               ]
+            },
+            {
+              "id": "MMM-SRF-008",
+              "title": "Heritage documentation and the difference between document multiplicity and evidentiary lineage",
+              "path": "ethnology/mmm-srf-008/",
+              "secondary_topics": [
+                "heritage documentation",
+                "source lineage",
+                "provenance"
+              ]
+            },
+            {
+              "id": "MMM-SRF-009",
+              "title": "Year-level documentation chronology for three Serbian intangible-heritage entries",
+              "path": "ethnology/mmm-srf-009/",
+              "secondary_topics": [
+                "heritage register",
+                "chronology",
+                "interval bounds"
+              ]
+            },
+            {
+              "id": "MMM-SRF-010",
+              "title": "Document role and language labels in three Serbian intangible-heritage nomination listings",
+              "path": "ethnology/mmm-srf-010/",
+              "secondary_topics": [
+                "document role",
+                "heritage metadata",
+                "language labels"
+              ]
+            },
+            {
+              "id": "MMM-SRF-011",
+              "title": "Reported ethnobotanical richness alone cannot identify cross-survey taxonomic overlap",
+              "path": "ethnobotany/mmm-srf-011/",
+              "secondary_topics": [
+                "ethnobotanical richness",
+                "taxonomic overlap",
+                "Jaccard bounds"
+              ]
             }
           ]
         },
@@ -869,6 +964,36 @@
                 "vessel counts",
                 "formation processes"
               ]
+            },
+            {
+              "id": "MMM-SRS-009",
+              "title": "Recovery sensitivity and direction ambiguity in archaeological assemblage comparison",
+              "path": "archaeology/mmm-srs-009/",
+              "secondary_topics": [
+                "recovery bias",
+                "assemblage counts",
+                "partial identification"
+              ]
+            },
+            {
+              "id": "MMM-SRS-010",
+              "title": "Pooled chronological bin counts can conceal shared temporal occupancy across archaeological contexts",
+              "path": "archaeology/mmm-srs-010/",
+              "secondary_topics": [
+                "chronological bins",
+                "context pooling",
+                "occupancy"
+              ]
+            },
+            {
+              "id": "MMM-SRS-011",
+              "title": "Equal abstract spatial coverage does not identify intersection of contextual observation windows",
+              "path": "archaeology/mmm-srs-011/",
+              "secondary_topics": [
+                "context representation",
+                "window intersection",
+                "sampling abstraction"
+              ]
             }
           ]
         },
@@ -903,6 +1028,16 @@
                 "household structure",
                 "rounding",
                 "denominators"
+              ]
+            },
+            {
+              "id": "MMM-SRS-008",
+              "title": "Population-size and reported literacy-rate components of aggregate count change, Serbia 2011–2022",
+              "path": "historical-demography/mmm-srs-008/",
+              "secondary_topics": [
+                "literacy classification",
+                "aggregate census",
+                "arithmetic decomposition"
               ]
             }
           ]
@@ -1012,6 +1147,46 @@
                 "arc interleaving",
                 "aggregate lengths"
               ]
+            },
+            {
+              "id": "MMM-SRL-008",
+              "title": "Precedence constraint count and linear-extension ambiguity: a South Slavic syntax methods note",
+              "path": "linguistics/mmm-srl-008/",
+              "secondary_topics": [
+                "South Slavic syntax",
+                "linear extensions",
+                "precedence constraints"
+              ]
+            },
+            {
+              "id": "MMM-SRL-009",
+              "title": "Joint missingness of abstract pitch and length cues: limits of marginal availability",
+              "path": "linguistics/mmm-srl-009/",
+              "secondary_topics": [
+                "Serbian phonology",
+                "joint missingness",
+                "cue identification"
+              ]
+            },
+            {
+              "id": "MMM-SRL-010",
+              "title": "Total dependency length does not identify rooted depth: synthetic Serbian treebank methods",
+              "path": "linguistics/mmm-srl-010/",
+              "secondary_topics": [
+                "treebank methods",
+                "dependency length",
+                "root depth"
+              ]
+            },
+            {
+              "id": "MMM-SRL-011",
+              "title": "Equal morphological category margins do not identify paired agreement",
+              "path": "linguistics/mmm-srl-011/",
+              "secondary_topics": [
+                "morphological annotation",
+                "margins",
+                "paired agreement"
+              ]
             }
           ]
         },
@@ -1069,6 +1244,16 @@
                 "UNESCO",
                 "ensemble metadata"
               ]
+            },
+            {
+              "id": "MMM-MAIN-105",
+              "title": "Pairwise layer annotations do not identify higher-order coincidence",
+              "path": "ethnomusicology/mmm-main-105/",
+              "secondary_topics": [
+                "layer annotation",
+                "set intersections",
+                "joint coincidence"
+              ]
             }
           ]
         },
@@ -1111,6 +1296,21 @@
                 "oral transmission",
                 "textual chronology",
                 "historical evidence"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Art history and computational art",
+          "articles": [
+            {
+              "id": "MMM-MAIN-107",
+              "title": "When transition tallies identify maximum dwell length: an abstract temporal-annotation boundary",
+              "path": "computational-art/mmm-main-107/",
+              "secondary_topics": [
+                "temporal annotation",
+                "transition counts",
+                "dwell length"
               ]
             }
           ]
@@ -1516,6 +1716,16 @@
                 "pseudocounts",
                 "scale invariance"
               ]
+            },
+            {
+              "id": "MMM-BIO-028",
+              "title": "Unpaired binary marker summaries do not identify joint association",
+              "path": "cell-biology-methods/mmm-bio-028/",
+              "secondary_topics": [
+                "pairing metadata",
+                "binary margins",
+                "covariance bounds"
+              ]
             }
           ]
         },
@@ -1583,6 +1793,16 @@
               "secondary_topics": [
                 "developmental thresholds",
                 "positional labels"
+              ]
+            },
+            {
+              "id": "MMM-BIO-029",
+              "title": "Equal rounded low-input observations can conceal different saturating response curves",
+              "path": "biochemistry-methods/mmm-bio-029/",
+              "secondary_topics": [
+                "quantization",
+                "parameter identification",
+                "saturating response"
               ]
             }
           ]
@@ -1795,6 +2015,26 @@
                 "richness bounds",
                 "identification"
               ]
+            },
+            {
+              "id": "MMM-MICRO-026",
+              "title": "Equal pooled abundance and unequal stratified two-label detection",
+              "path": "microbiology/mmm-micro-026/",
+              "secondary_topics": [
+                "stratified sampling",
+                "pooled abundance",
+                "label detection"
+              ]
+            },
+            {
+              "id": "MMM-MICRO-027",
+              "title": "Equal anonymized feature richness does not identify rooted branch coverage",
+              "path": "microbiology-methods/mmm-micro-027/",
+              "secondary_topics": [
+                "feature richness",
+                "rooted branch union",
+                "diversity"
+              ]
             }
           ]
         },
@@ -1929,6 +2169,26 @@
                 "domino tiling",
                 "checkerboard balance",
                 "discrete geometry"
+              ]
+            },
+            {
+              "id": "MMM-MAT-052",
+              "title": "Identical digital plaque area and perimeter can conceal exterior ligament width",
+              "path": "materials-additive-manufacturing/mmm-mat-052/",
+              "secondary_topics": [
+                "digital plaques",
+                "boundary geometry",
+                "ligament width"
+              ]
+            },
+            {
+              "id": "MMM-MAT-055",
+              "title": "Initially detachable tiles do not identify connected disassembly paths",
+              "path": "materials-additive-manufacturing/mmm-mat-055/",
+              "secondary_topics": [
+                "adjacency",
+                "connected disassembly",
+                "path enumeration"
               ]
             }
           ]
@@ -2146,6 +2406,26 @@
                 "traversals",
                 "label transitions",
                 "digital markers"
+              ]
+            },
+            {
+              "id": "MMM-MAT-053",
+              "title": "Equal digital volume, exposed area and bounding box can conceal minimum orientation contact",
+              "path": "materials-additive-manufacturing/mmm-mat-053/",
+              "secondary_topics": [
+                "voxel geometry",
+                "exposed faces",
+                "orientation contact"
+              ]
+            },
+            {
+              "id": "MMM-MAT-054",
+              "title": "Equal digital perimeter can conceal directional raster-run counts in small decorative masks",
+              "path": "materials-additive-manufacturing/mmm-mat-054/",
+              "secondary_topics": [
+                "raster runs",
+                "grid perimeter",
+                "directional geometry"
               ]
             }
           ]
@@ -2398,6 +2678,16 @@
               "secondary_topics": [
                 "runoff",
                 "storage"
+              ]
+            },
+            {
+              "id": "MMM-MAIN-104",
+              "title": "Spatial coincidence and ideal excess: a finite aggregation counterexample",
+              "path": "environmental-water-engineering/mmm-main-104/",
+              "secondary_topics": [
+                "spatial coincidence",
+                "runoff abstraction",
+                "rearrangement inequality"
               ]
             }
           ]

@@ -1,0 +1,10 @@
+{
+  "abstract_triples": 3375,
+  "max_triple_overlap_spread": 1,
+  "mixed_triple_classes": 1,
+  "pairwise_summary_classes": 15,
+  "target_pairwise_overlap_111": {
+    "0": 120,
+    "1": 360
+  }
+}

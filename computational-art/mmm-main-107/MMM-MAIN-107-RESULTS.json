@@ -1,0 +1,16 @@
+{
+  "3,3,2": {
+    "ambiguous_longest_A_run_classes": 0,
+    "ambiguous_sequence_count": 0,
+    "max_range": 0,
+    "sequences": 560,
+    "transition_classes": 158
+  },
+  "4,3,1": {
+    "ambiguous_longest_A_run_classes": 22,
+    "ambiguous_sequence_count": 120,
+    "max_range": 1,
+    "sequences": 280,
+    "transition_classes": 59
+  }
+}

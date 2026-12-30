@@ -1,0 +1,10 @@
+{
+  "fixtures": 648,
+  "static_reachable_gates": 4,
+  "total_gate_evaluations": 2232,
+  "value_sensitive_visits": {
+    "2": 72,
+    "3": 216,
+    "4": 360
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "balanced_fixture": {
+    "opposite_perfect_signs": 2,
+    "overlap_counts": {
+      "0": 1,
+      "1": 16,
+      "2": 36,
+      "3": 16,
+      "4": 1
+    },
+    "two_sided_extreme_probability": "1/35"
+  },
+  "marginal_pairs": 25,
+  "n": 8,
+  "pairing_assignments": 1190,
+  "sign_classes": {
+    "both_signs": 25
+  }
+}

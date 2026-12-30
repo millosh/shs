@@ -1,0 +1,18 @@
+{
+  "cumulative_residual_histogram": {
+    "23/64": 1,
+    "27/64": 1,
+    "29/64": 1,
+    "43/64": 1,
+    "45/64": 1,
+    "53/64": 1
+  },
+  "endpoint": [
+    "1/64"
+  ],
+  "first_threshold_histogram": {
+    "2": 5,
+    "3": 1
+  },
+  "orders": 6
+}

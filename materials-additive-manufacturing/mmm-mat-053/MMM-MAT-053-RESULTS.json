@@ -1,0 +1,14 @@
+{
+  "contact_counts_by_exposed_faces": {
+    "24": {
+      "1": 120
+    },
+    "26": {
+      "1": 160,
+      "2": 24
+    }
+  },
+  "eligible_masks": 304,
+  "exposed_face_classes": 2,
+  "mixed_min_contact_classes": 1
+}

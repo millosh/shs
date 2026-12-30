@@ -1,0 +1,57 @@
+{
+  "bounds": [
+    {
+      "hypothetical_cap": 83,
+      "jaccard_max": "69/83",
+      "jaccard_min": "69/83",
+      "overlap_max": 69,
+      "overlap_min": 69
+    },
+    {
+      "hypothetical_cap": 100,
+      "jaccard_max": "69/83",
+      "jaccard_min": "13/25",
+      "overlap_max": 69,
+      "overlap_min": 52
+    },
+    {
+      "hypothetical_cap": 125,
+      "jaccard_max": "69/83",
+      "jaccard_min": "27/125",
+      "overlap_max": 69,
+      "overlap_min": 27
+    },
+    {
+      "hypothetical_cap": 150,
+      "jaccard_max": "69/83",
+      "jaccard_min": "1/75",
+      "overlap_max": 69,
+      "overlap_min": 2
+    },
+    {
+      "hypothetical_cap": 152,
+      "jaccard_max": "69/83",
+      "jaccard_min": "0",
+      "overlap_max": 69,
+      "overlap_min": 0
+    },
+    {
+      "hypothetical_cap": 200,
+      "jaccard_max": "69/83",
+      "jaccard_min": "0",
+      "overlap_max": 69,
+      "overlap_min": 0
+    },
+    {
+      "hypothetical_cap": null,
+      "jaccard_max": "69/83",
+      "jaccard_min": "0",
+      "overlap_max": 69,
+      "overlap_min": 0
+    }
+  ],
+  "reported_species_counts": [
+    69,
+    83
+  ]
+}

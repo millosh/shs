@@ -1,0 +1,57 @@
+{
+  "all_roles_all_entries": [
+    "en"
+  ],
+  "document_role_rows": 9,
+  "labels": {
+    "01270": {
+      "consent": [
+        "sr",
+        "en"
+      ],
+      "inventory": [
+        "sr",
+        "en"
+      ],
+      "nomination": [
+        "en",
+        "fr"
+      ]
+    },
+    "01466": {
+      "consent": [
+        "sr",
+        "en"
+      ],
+      "inventory": [
+        "sr",
+        "en"
+      ],
+      "nomination": [
+        "en",
+        "fr"
+      ]
+    },
+    "02104": {
+      "consent": [
+        "sr",
+        "sk",
+        "en"
+      ],
+      "inventory": [
+        "sr",
+        "en"
+      ],
+      "nomination": [
+        "en",
+        "fr"
+      ]
+    }
+  },
+  "language_row_counts": {
+    "en": 9,
+    "fr": 3,
+    "sk": 1,
+    "sr": 6
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "all_digital_perimeter_edges": 36,
+  "all_occupied_cell_count": 47,
+  "by_manhattan_separation": {
+    "2": [
+      1,
+      2
+    ],
+    "3": [
+      1,
+      2
+    ],
+    "4": [
+      1,
+      2
+    ],
+    "5": [
+      1
+    ],
+    "6": [
+      1
+    ],
+    "7": [
+      1
+    ],
+    "8": [
+      1
+    ]
+  },
+  "digital_cell_pitch_mm_assumption": 2,
+  "eligible_pairs": 228,
+  "mixed_separation_classes": 3,
+  "outer_ligament_cells": {
+    "1": 212,
+    "2": 16
+  },
+  "separation_classes": 7
+}

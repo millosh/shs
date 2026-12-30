@@ -1,0 +1,43 @@
+{
+  "count_change": -89507,
+  "rate_pp_change": {
+    "decimal": -1.327387,
+    "exact": "-7423413073300/5592502603067"
+  },
+  "rate_share_percent_of_count_decline": {
+    "decimal": 92.860308,
+    "exact": "46482910974798897900/500568130492717969"
+  },
+  "size_share_percent_of_count_decline": {
+    "decimal": 7.139692,
+    "exact": "3573902074472899000/500568130492717969"
+  },
+  "symmetric_rate_component": {
+    "decimal": -83116.476243,
+    "exact": "-464829109747988979/5592502603067"
+  },
+  "symmetric_size_component": {
+    "decimal": -6390.523757,
+    "exact": "-35739020744728990/5592502603067"
+  },
+  "years": {
+    "2011": {
+      "illiterate": 127463,
+      "literate": 6380990,
+      "rate_percent": {
+        "decimal": 1.958422,
+        "exact": "1820900/929779"
+      },
+      "total": 6508453
+    },
+    "2022": {
+      "illiterate": 37956,
+      "literate": 5976917,
+      "rate_percent": {
+        "decimal": 0.631036,
+        "exact": "3795600/6014873"
+      },
+      "total": 6014873
+    }
+  }
+}

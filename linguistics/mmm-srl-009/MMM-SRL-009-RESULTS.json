@@ -1,0 +1,37 @@
+{
+  "assignments": 4900,
+  "metrics": {
+    "0": {
+      "fully_identified": 0,
+      "mean_candidate_count": "2",
+      "uniform_guess_expected_accuracy": "1/2"
+    },
+    "1": {
+      "fully_identified": 1,
+      "mean_candidate_count": "17/8",
+      "uniform_guess_expected_accuracy": "17/32"
+    },
+    "2": {
+      "fully_identified": 2,
+      "mean_candidate_count": "9/4",
+      "uniform_guess_expected_accuracy": "9/16"
+    },
+    "3": {
+      "fully_identified": 3,
+      "mean_candidate_count": "19/8",
+      "uniform_guess_expected_accuracy": "19/32"
+    },
+    "4": {
+      "fully_identified": 4,
+      "mean_candidate_count": "5/2",
+      "uniform_guess_expected_accuracy": "5/8"
+    }
+  },
+  "overlap_histogram": {
+    "0": 70,
+    "1": 1120,
+    "2": 2520,
+    "3": 1120,
+    "4": 70
+  }
+}

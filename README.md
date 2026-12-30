@@ -2,29 +2,29 @@
 
 Source-traceable research infrastructure and open intellectual work across the sciences, humanities and social sciences.
 
-**240 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
+**268 research notes across 18 fields** · [Essays](essays/) · [CC0 1.0](LICENSE)
 
 ## Browse by discipline
 
 | Research field | Notes |
 | :--- | ---: |
-| [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 13 |
-| [Computing and information science](#computing-and-information-science) | 25 |
-| [Systems science and control theory](#systems-science-and-control-theory) | 4 |
+| [Mathematics, statistics and decision theory](#mathematics-statistics-and-decision-theory) | 14 |
+| [Computing and information science](#computing-and-information-science) | 28 |
+| [Systems science and control theory](#systems-science-and-control-theory) | 5 |
 | [Economics and business](#economics-and-business) | 9 |
 | [Operations research](#operations-research) | 6 |
-| [Social sciences](#social-sciences) | 23 |
-| [Humanities and linguistics](#humanities-and-linguistics) | 19 |
+| [Social sciences](#social-sciences) | 31 |
+| [Humanities and linguistics](#humanities-and-linguistics) | 25 |
 | [Architecture and urban studies](#architecture-and-urban-studies) | 2 |
 | [Legal studies and informatics](#legal-studies-and-informatics) | 5 |
 | [Research methodology and epistemology](#research-methodology-and-epistemology) | 10 |
-| [Molecular and cellular biology](#molecular-and-cellular-biology) | 32 |
-| [Microbiology](#microbiology) | 25 |
-| [Materials science and engineering](#materials-science-and-engineering) | 51 |
+| [Molecular and cellular biology](#molecular-and-cellular-biology) | 34 |
+| [Microbiology](#microbiology) | 27 |
+| [Materials science and engineering](#materials-science-and-engineering) | 55 |
 | [Chemistry](#chemistry) | 1 |
 | [Physics and astronomy](#physics-and-astronomy) | 3 |
 | [Ecology and evolutionary biology](#ecology-and-evolutionary-biology) | 4 |
-| [Earth and environmental sciences](#earth-and-environmental-sciences) | 3 |
+| [Earth and environmental sciences](#earth-and-environmental-sciences) | 4 |
 | [Engineering and applied sciences](#engineering-and-applied-sciences) | 5 |
 
 Each note appears once, under the discipline of its central research question rather than its originating project or computational method. Cross-disciplinary topics are recorded in the [machine-readable research catalog](research-index.json).
@@ -61,6 +61,7 @@ Each note appears once, under the discipline of its central research question ra
 - [When pairwise summaries do not identify three-way overlap: an exact finite reporting audit](general-research/mmm-main-064/)
 - [Fixed treatment margins do not identify a blocked randomization reference distribution](general-research/mmm-main-070/)
 - [Exact finite coverage audit of a percentile-bootstrap interval on a Bernoulli grid](general-research/mmm-main-080/)
+- [Fixed pooled selective coverage and risk do not identify worst-group risk](artificial-intelligence/mmm-main-108/)
 
 ## Computing and information science
 
@@ -92,6 +93,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Non-equivalent taxonomies: retaining alternatives in a finite crosswalk](systems/mmm-main-002/)
 - [Local type checks do not guarantee an explicitly binary coupling contract](general-research/mmm-main-061/)
 - [A boundary exchange diagram can overstate port-to-port reachability](general-research/mmm-main-067/)
+- [Timestamp recency is not version-lineage maximality](information-science/mmm-main-110/)
 
 ### Artificial intelligence and computational routing
 
@@ -103,6 +105,11 @@ Each note appears once, under the discipline of its central research question ra
 ### Authorization, access and provenance
 
 - [Observation memory does not confer authority: an inert finite observer–permit model](general-research/mmm-main-049/)
+- [Nominal-time eligibility and interval-robust eligibility under an abstract scoped federation](distributed-systems/mmm-main-109/)
+
+### Algorithms and incremental computation
+
+- [Static dependency reachability versus value-sensitive incremental evaluation](computer-science/mmm-main-106/)
 
 ## Systems science and control theory
 
@@ -112,6 +119,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Zero net disturbance does not identify transient deviation in a stable first-order response](general-research/mmm-main-075/)
 - [Single-loss agreement does not identify double-loss output in monotone four-input truth tables](general-research/mmm-main-079/)
 - [Delivery and freshness differ: a bounded cybernetic observer model with a negative result](cybernetics/mmm-main-097/)
+- [Order-invariant terminal residual versus order-sensitive transient summary](systems-science/mmm-main-111/)
 
 ## Economics and business
 
@@ -170,6 +178,10 @@ Each note appears once, under the discipline of its central research question ra
 - [Transmission pathways can share contributors: a synthetic heritage documentation method](ethnology/mmm-srf-005/)
 - [Selection bounds for interpreting exhibits of vernacular architecture](ethnology/mmm-srf-006/)
 - [Adjacent-layer documentation counts versus two-step continuity in a cultural transmission record](ethnology/mmm-srf-007/)
+- [Heritage documentation and the difference between document multiplicity and evidentiary lineage](ethnology/mmm-srf-008/)
+- [Year-level documentation chronology for three Serbian intangible-heritage entries](ethnology/mmm-srf-009/)
+- [Document role and language labels in three Serbian intangible-heritage nomination listings](ethnology/mmm-srf-010/)
+- [Reported ethnobotanical richness alone cannot identify cross-survey taxonomic overlap](ethnobotany/mmm-srf-011/)
 
 ### Identity studies and cultural evolution
 
@@ -192,12 +204,16 @@ Each note appears once, under the discipline of its central research question ra
 - [Marginal chronology uncertainty and event-order inference: an abstract audit inspired by Vinča-Belo Brdo](archaeology/mmm-srs-002/)
 - [Dependence of reservoir-correction uncertainty can alter interval ordering](archaeology/mmm-srs-004/)
 - [Fragment-count rank need not identify vessel-count rank: a bounded archaeological formation model](archaeology/mmm-srs-005/)
+- [Recovery sensitivity and direction ambiguity in archaeological assemblage comparison](archaeology/mmm-srs-009/)
+- [Pooled chronological bin counts can conceal shared temporal occupancy across archaeological contexts](archaeology/mmm-srs-010/)
+- [Equal abstract spatial coverage does not identify intersection of contextual observation windows](archaeology/mmm-srs-011/)
 
 ### Historical demography
 
 - [Net population change versus regional redistribution in the 2011 and 2022 Serbian censuses](historical-demography/mmm-srs-003/)
 - [What five-year age bins identify about an under-18 population share: Serbia, 2002 and 2022](historical-demography/mmm-srs-006/)
 - [Household prevalence versus resident prevalence of one-person households in Serbia: a rounding-bounded contrast](historical-demography/mmm-srs-007/)
+- [Population-size and reported literacy-rate components of aggregate count change, Serbia 2011–2022](historical-demography/mmm-srs-008/)
 
 ## Humanities and linguistics
 
@@ -213,6 +229,10 @@ Each note appears once, under the discipline of its central research question ra
 - [Missing attestations and weighted disagreement bounds in dialect-map comparison](linguistics/mmm-srl-005/)
 - [Possible earliest attestation under interval chronology and a stipulated witness relation](linguistics/mmm-srl-006/)
 - [Aggregate dependency length does not determine interleaving arcs: a finite audit motivated by Serbian treebanks](linguistics/mmm-srl-007/)
+- [Precedence constraint count and linear-extension ambiguity: a South Slavic syntax methods note](linguistics/mmm-srl-008/)
+- [Joint missingness of abstract pitch and length cues: limits of marginal availability](linguistics/mmm-srl-009/)
+- [Total dependency length does not identify rooted depth: synthetic Serbian treebank methods](linguistics/mmm-srl-010/)
+- [Equal morphological category margins do not identify paired agreement](linguistics/mmm-srl-011/)
 
 ### History and philosophy of mathematics and technology
 
@@ -224,6 +244,7 @@ Each note appears once, under the discipline of its central research question ra
 
 - [Aggregate acceptance and criterion floors in a constructed listening rubric](general-research/mmm-main-027/)
 - [Comparative ensemble metadata without erasing source scope: two UNESCO heritage descriptions](general-research/mmm-main-057/)
+- [Pairwise layer annotations do not identify higher-order coincidence](ethnomusicology/mmm-main-105/)
 
 ### Literary theory and comparative interpretation
 
@@ -231,6 +252,10 @@ Each note appears once, under the discipline of its central research question ra
 - [Witness-level role-lens uncertainty in comparative oral-ballad scholarship](general-research/mmm-main-055/)
 - [Voluntary cooperation and the fragility of available joint proposals](literature-and-cooperation/mmm-main-101/)
 - [Collection dates, derivative publication dates and a conditional bound on an oral origin](folklore-and-historiography/mmm-main-103/)
+
+### Art history and computational art
+
+- [When transition tallies identify maximum dwell length: an abstract temporal-annotation boundary](computational-art/mmm-main-107/)
 
 ## Architecture and urban studies
 
@@ -295,6 +320,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Sharp conditional cumulative-signal bounds between sparse observations of a synthetic cellular marker](life-sciences/mmm-bio-025/)
 - [Equal binary overlap, unequal object counts: an exhaustive synthetic segmentation note](cell-biology/mmm-bio-026/)
 - [Pseudocount location and exact scale invariance in two-component synthetic count data](cell-biology-methods/mmm-bio-027/)
+- [Unpaired binary marker summaries do not identify joint association](cell-biology-methods/mmm-bio-028/)
 
 ### Metabolic control, cell dynamics and biochemical kinetics
 
@@ -306,6 +332,7 @@ Each note appears once, under the discipline of its central research question ra
 - [Two saturation observations need not determine a two-component prediction: an exact finite D38 fixture](general-research/mmm-main-052/)
 - [Equal partition variance can mask unequal segregation-tail risk in a finite cell-division model](general-research/mmm-main-054/)
 - [Pooled positional labels conceal history-specific thresholds in a finite abstract system](general-research/mmm-main-071/)
+- [Equal rounded low-input observations can conceal different saturating response curves](biochemistry-methods/mmm-bio-029/)
 
 ## Microbiology
 
@@ -338,6 +365,8 @@ Each note appears once, under the discipline of its central research question ra
 - [Does rounded rarefaction preserve an anonymous count spectrum?](life-sciences/mmm-micro-023/)
 - [Exact finite-sample loss comparison for two diversity concentration estimators](microbiology/mmm-micro-024/)
 - [Sharp anonymous richness bounds under set-valued observation labels](microbiology/mmm-micro-025/)
+- [Equal pooled abundance and unequal stratified two-label detection](microbiology/mmm-micro-026/)
+- [Equal anonymized feature richness does not identify rooted branch coverage](microbiology-methods/mmm-micro-027/)
 
 ### Ecological occupancy and detection
 
@@ -361,6 +390,8 @@ Each note appears once, under the discipline of its central research question ra
 - [Equal nominal area, perimeter and spans do not identify a digital outer-margin budget for miniature decorative motifs](materials-additive-manufacturing/mmm-mat-045/)
 - [Pairwise decorative orientation compatibility is not global cycle closure](materials-additive-manufacturing/mmm-mat-049/)
 - [Checkerboard balance and tileability of a tiny decorative digital mask](materials-additive-manufacturing/mmm-mat-051/)
+- [Identical digital plaque area and perimeter can conceal exterior ligament width](materials-additive-manufacturing/mmm-mat-052/)
+- [Initially detachable tiles do not identify connected disassembly paths](materials-additive-manufacturing/mmm-mat-055/)
 
 ### Dimensional metrology, tolerances and assembly
 
@@ -393,6 +424,8 @@ Each note appears once, under the discipline of its central research question ra
 - [Nominal shape summaries do not identify best-phase digital coarsening loss in miniature decorative motifs](materials-additive-manufacturing/mmm-mat-046/)
 - [Equal removed voxel volume does not identify exterior-connected voids](materials-additive-manufacturing/mmm-mat-048/)
 - [Traversal-dependent label transitions in miniature decorative digital markers](materials-additive-manufacturing/mmm-mat-050/)
+- [Equal digital volume, exposed area and bounding box can conceal minimum orientation contact](materials-additive-manufacturing/mmm-mat-053/)
+- [Equal digital perimeter can conceal directional raster-run counts in small decorative masks](materials-additive-manufacturing/mmm-mat-054/)
 
 ### Materials mechanics
 
@@ -452,6 +485,7 @@ Each note appears once, under the discipline of its central research question ra
 ### Hydrology and water balance
 
 - [Equal rainfall multisets and terminal storage need not identify runoff in a capped water-balance model](general-research/mmm-main-088/)
+- [Spatial coincidence and ideal excess: a finite aggregation counterexample](environmental-water-engineering/mmm-main-104/)
 
 ### Planetary climate
 

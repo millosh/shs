@@ -1,0 +1,47 @@
+{
+  "comparisons": [
+    {
+      "a": "Kolo",
+      "all_independent_year_endpoints_ordered": false,
+      "b": "Gusle singing"
+    },
+    {
+      "a": "Kolo",
+      "all_independent_year_endpoints_ordered": true,
+      "b": "Kovacica naive painting"
+    },
+    {
+      "a": "Gusle singing",
+      "all_independent_year_endpoints_ordered": true,
+      "b": "Kovacica naive painting"
+    }
+  ],
+  "conservative_year_lag_bounds": {
+    "Gusle singing": [
+      5,
+      7
+    ],
+    "Kolo": [
+      4,
+      6
+    ],
+    "Kovacica naive painting": [
+      11,
+      13
+    ]
+  },
+  "year_pairs": {
+    "Gusle singing": [
+      2012,
+      2018
+    ],
+    "Kolo": [
+      2012,
+      2017
+    ],
+    "Kovacica naive painting": [
+      2012,
+      2024
+    ]
+  }
+}

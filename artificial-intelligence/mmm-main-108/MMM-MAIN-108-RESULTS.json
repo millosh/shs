@@ -1,0 +1,12 @@
+{
+  "eligible": 272,
+  "excluded_empty_group": 8,
+  "pooled_coverage": "1/2",
+  "pooled_risk": "1/4",
+  "total": 280,
+  "worst_group_risk": {
+    "1": 32,
+    "1/2": 144,
+    "1/3": 96
+  }
+}

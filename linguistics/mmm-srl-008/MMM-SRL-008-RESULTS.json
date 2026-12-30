@@ -1,0 +1,14 @@
+{
+  "constraint_sets": 1140,
+  "feasible": 940,
+  "infeasible": 200,
+  "linear_extension_histogram": {
+    "0": 200,
+    "5": 120,
+    "10": 240,
+    "15": 240,
+    "20": 180,
+    "25": 120,
+    "30": 40
+  }
+}

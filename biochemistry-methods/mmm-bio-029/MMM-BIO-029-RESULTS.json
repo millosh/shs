@@ -1,0 +1,51 @@
+{
+  "classes": [
+    {
+      "k": [
+        1
+      ],
+      "quantized_hundredths": [
+        10,
+        18
+      ],
+      "unit_input_values": [
+        "1"
+      ]
+    },
+    {
+      "k": [
+        2,
+        3
+      ],
+      "quantized_hundredths": [
+        10,
+        19
+      ],
+      "unit_input_values": [
+        "4/3",
+        "3/2"
+      ]
+    },
+    {
+      "k": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "quantized_hundredths": [
+        10,
+        20
+      ],
+      "unit_input_values": [
+        "8/5",
+        "5/3",
+        "12/7",
+        "7/4",
+        "16/9"
+      ]
+    }
+  ],
+  "parameter_pairs": 8
+}

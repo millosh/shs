@@ -1,0 +1,24 @@
+{
+  "fixtures": 128,
+  "histogram": {
+    "False,False,False": 38,
+    "False,False,True": 38,
+    "True,False,False": 22,
+    "True,False,True": 22,
+    "True,True,False": 4,
+    "True,True,True": 4
+  },
+  "nominal_not_certified": 44,
+  "witnesses": {
+    "False": [
+      0,
+      0,
+      2
+    ],
+    "True": [
+      0,
+      0,
+      2
+    ]
+  }
+}
