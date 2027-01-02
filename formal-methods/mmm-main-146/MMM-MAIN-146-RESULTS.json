@@ -1,0 +1,47 @@
+{
+  "total_boolean_targets": 256,
+  "source_sufficient": 64,
+  "target_sufficient": 16,
+  "same_predictor": 4,
+  "target_sufficient_different_predictor": 12,
+  "target_not_sufficient": 48,
+  "target_error_numerator_over_4_histogram": {
+    "0": 4,
+    "1": 16,
+    "2": 24,
+    "3": 16,
+    "4": 4
+  },
+  "joint": [
+    {
+      "target_sufficient": false,
+      "errors": 1,
+      "count": 16
+    },
+    {
+      "target_sufficient": false,
+      "errors": 2,
+      "count": 16
+    },
+    {
+      "target_sufficient": false,
+      "errors": 3,
+      "count": 16
+    },
+    {
+      "target_sufficient": true,
+      "errors": 0,
+      "count": 4
+    },
+    {
+      "target_sufficient": true,
+      "errors": 2,
+      "count": 8
+    },
+    {
+      "target_sufficient": true,
+      "errors": 4,
+      "count": 4
+    }
+  ]
+}

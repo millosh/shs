@@ -1,0 +1,1 @@
+PASS: independent four-free-cell table reconstruction and all 27 predictor maps.

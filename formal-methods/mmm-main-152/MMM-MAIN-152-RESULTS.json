@@ -1,0 +1,231 @@
+{
+  "prior_min_cost": "13/4",
+  "perfect_information_cost": "25/8",
+  "evpi": "1/8",
+  "rows": [
+    {
+      "n": 0,
+      "expected_min_cost": "13/4",
+      "evsi": "0",
+      "break_even_charge_per_draw": null,
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "1",
+          "posterior_mean_k": "2",
+          "choice": "T"
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "expected_min_cost": "51/16",
+      "evsi": "1/16",
+      "break_even_charge_per_draw": "1/16",
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "1/2",
+          "posterior_mean_k": "1",
+          "choice": "T"
+        },
+        {
+          "concordant": 1,
+          "predictive_mass": "1/2",
+          "posterior_mean_k": "3",
+          "choice": "S"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "expected_min_cost": "101/32",
+      "evsi": "3/32",
+      "break_even_charge_per_draw": "3/64",
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "3/8",
+          "posterior_mean_k": "2/3",
+          "choice": "T"
+        },
+        {
+          "concordant": 1,
+          "predictive_mass": "1/4",
+          "posterior_mean_k": "2",
+          "choice": "T"
+        },
+        {
+          "concordant": 2,
+          "predictive_mass": "3/8",
+          "posterior_mean_k": "10/3",
+          "choice": "S"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "expected_min_cost": "4029/1280",
+      "evsi": "131/1280",
+      "break_even_charge_per_draw": "131/3840",
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "5/16",
+          "posterior_mean_k": "23/50",
+          "choice": "T"
+        },
+        {
+          "concordant": 1,
+          "predictive_mass": "3/16",
+          "posterior_mean_k": "17/10",
+          "choice": "T"
+        },
+        {
+          "concordant": 2,
+          "predictive_mass": "3/16",
+          "posterior_mean_k": "23/10",
+          "choice": "T"
+        },
+        {
+          "concordant": 3,
+          "predictive_mass": "5/16",
+          "posterior_mean_k": "177/50",
+          "choice": "S"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "expected_min_cost": "8053/2560",
+      "evsi": "267/2560",
+      "break_even_charge_per_draw": "267/10240",
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "177/640",
+          "posterior_mean_k": "58/177",
+          "choice": "T"
+        },
+        {
+          "concordant": 1,
+          "predictive_mass": "23/160",
+          "posterior_mean_k": "34/23",
+          "choice": "T"
+        },
+        {
+          "concordant": 2,
+          "predictive_mass": "51/320",
+          "posterior_mean_k": "2",
+          "choice": "T"
+        },
+        {
+          "concordant": 3,
+          "predictive_mass": "23/160",
+          "posterior_mean_k": "58/23",
+          "choice": "T"
+        },
+        {
+          "concordant": 4,
+          "predictive_mass": "177/640",
+          "posterior_mean_k": "650/177",
+          "choice": "S"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "expected_min_cost": "3221/1024",
+      "evsi": "107/1024",
+      "break_even_charge_per_draw": "107/5120",
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "65/256",
+          "posterior_mean_k": "31/130",
+          "choice": "T"
+        },
+        {
+          "concordant": 1,
+          "predictive_mass": "29/256",
+          "posterior_mean_k": "77/58",
+          "choice": "T"
+        },
+        {
+          "concordant": 2,
+          "predictive_mass": "17/128",
+          "posterior_mean_k": "59/34",
+          "choice": "T"
+        },
+        {
+          "concordant": 3,
+          "predictive_mass": "17/128",
+          "posterior_mean_k": "77/34",
+          "choice": "T"
+        },
+        {
+          "concordant": 4,
+          "predictive_mass": "29/256",
+          "posterior_mean_k": "155/58",
+          "choice": "S"
+        },
+        {
+          "concordant": 5,
+          "predictive_mass": "65/256",
+          "posterior_mean_k": "489/130",
+          "choice": "S"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "expected_min_cost": "25745/8192",
+      "evsi": "879/8192",
+      "break_even_charge_per_draw": "293/16384",
+      "rules": [
+        {
+          "concordant": 0,
+          "predictive_mass": "489/2048",
+          "posterior_mean_k": "86/489",
+          "choice": "T"
+        },
+        {
+          "concordant": 1,
+          "predictive_mass": "93/1024",
+          "posterior_mean_k": "38/31",
+          "choice": "T"
+        },
+        {
+          "concordant": 2,
+          "predictive_mass": "231/2048",
+          "posterior_mean_k": "118/77",
+          "choice": "T"
+        },
+        {
+          "concordant": 3,
+          "predictive_mass": "59/512",
+          "posterior_mean_k": "2",
+          "choice": "T"
+        },
+        {
+          "concordant": 4,
+          "predictive_mass": "231/2048",
+          "posterior_mean_k": "190/77",
+          "choice": "T"
+        },
+        {
+          "concordant": 5,
+          "predictive_mass": "93/1024",
+          "posterior_mean_k": "86/31",
+          "choice": "S"
+        },
+        {
+          "concordant": 6,
+          "predictive_mass": "489/2048",
+          "posterior_mean_k": "1870/489",
+          "choice": "S"
+        }
+      ]
+    }
+  ]
+}

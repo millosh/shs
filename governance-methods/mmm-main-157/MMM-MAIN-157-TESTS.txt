@@ -1,0 +1,1 @@
+PASS combinations and Boolean Floyd-Warshall closure on all 512 graphs

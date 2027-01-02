@@ -1,0 +1,205 @@
+[
+  {
+    "m": 0,
+    "best": {
+      "m": 0,
+      "known": [
+        0,
+        7
+      ],
+      "largest_unobserved_run": 6,
+      "completions": 64,
+      "discontinuous_completions": 63
+    },
+    "worst": {
+      "m": 0,
+      "known": [
+        0,
+        7
+      ],
+      "largest_unobserved_run": 6,
+      "completions": 64,
+      "discontinuous_completions": 63
+    }
+  },
+  {
+    "m": 1,
+    "best": {
+      "m": 1,
+      "known": [
+        0,
+        3,
+        7
+      ],
+      "largest_unobserved_run": 3,
+      "completions": 32,
+      "discontinuous_completions": 31
+    },
+    "worst": {
+      "m": 1,
+      "known": [
+        0,
+        1,
+        7
+      ],
+      "largest_unobserved_run": 5,
+      "completions": 32,
+      "discontinuous_completions": 31
+    }
+  },
+  {
+    "m": 2,
+    "best": {
+      "m": 2,
+      "known": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "largest_unobserved_run": 2,
+      "completions": 16,
+      "discontinuous_completions": 15
+    },
+    "worst": {
+      "m": 2,
+      "known": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "largest_unobserved_run": 4,
+      "completions": 16,
+      "discontinuous_completions": 15
+    }
+  },
+  {
+    "m": 3,
+    "best": {
+      "m": 3,
+      "known": [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      "largest_unobserved_run": 1,
+      "completions": 8,
+      "discontinuous_completions": 7
+    },
+    "worst": {
+      "m": 3,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        7
+      ],
+      "largest_unobserved_run": 3,
+      "completions": 8,
+      "discontinuous_completions": 7
+    }
+  },
+  {
+    "m": 4,
+    "best": {
+      "m": 4,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "largest_unobserved_run": 1,
+      "completions": 4,
+      "discontinuous_completions": 3
+    },
+    "worst": {
+      "m": 4,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "largest_unobserved_run": 2,
+      "completions": 4,
+      "discontinuous_completions": 3
+    }
+  },
+  {
+    "m": 5,
+    "best": {
+      "m": 5,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "largest_unobserved_run": 1,
+      "completions": 2,
+      "discontinuous_completions": 1
+    },
+    "worst": {
+      "m": 5,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "largest_unobserved_run": 1,
+      "completions": 2,
+      "discontinuous_completions": 1
+    }
+  },
+  {
+    "m": 6,
+    "best": {
+      "m": 6,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "largest_unobserved_run": 0,
+      "completions": 1,
+      "discontinuous_completions": 0
+    },
+    "worst": {
+      "m": 6,
+      "known": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "largest_unobserved_run": 0,
+      "completions": 1,
+      "discontinuous_completions": 0
+    }
+  }
+]

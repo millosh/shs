@@ -1,0 +1,80 @@
+* SHS proposed release — 31 December 2026, batch 003
+- 22 internally reviewed research notes; pending owner publication decision.
+- Bibliography supplement for this proposed batch only. The main catalogue and older whole-corpus evidence registry are not modified.
+- Context-level source review, not systematic full-text review or independent human peer review.
+
+** Architecture and urban studies
+*** Geometry and design representation (proposed)
+- [[file:../../geometry-design-methods/mmm-main-155/README.md][MMM-MAIN-155 — Matching endpoints is not matching form: a normalized catenary–parabola comparison]]
+  - [[https://www.museunacional.cat/exposicions-en-linia/es/gaudi-el-arquitecto/][Context source checked]] — Museu Nacional d’Art de Catalunya, Gaudí the Architect: suspended-model inversion; normalized catenary and parabola are abstract mathematical shapes, not a building model.
+
+** Computing and information science
+*** Algorithms and incremental computation
+- [[file:../../symbolic-ai-methods/mmm-main-147/README.md][MMM-MAIN-147 — Greedy pruning by surviving cardinality can miss the optimal filter order: a finite symbolic search note]]
+  - [[https://ntrs.nasa.gov/citations/19710028679][Context source checked]] — Feigenbaum, Buchanan and Lederberg (1970), On generality and problem solving, NASA record and abstract: specialist knowledge and search context, not DENDRAL performance.
+
+*** Authorization, access and provenance
+- [[file:../../formal-methods/mmm-main-144/README.md][MMM-MAIN-144 — When graph navigation ceases to certify provenance: a finite typed-path counterexample census]]
+  - [[https://www.w3.org/TR/prov-o/][Context source checked]] — W3C PROV-O (2013): qualified provenance relationships; not the paper’s invented path grammar.
+
+** Humanities and linguistics
+*** Literary theory and comparative interpretation
+- [[file:../../oral-tradition-methods/mmm-main-151/README.md][MMM-MAIN-151 — Count of possible archive record matches does not identify the invariant associations]]
+  - [[https://www-current.chs.harvard.edu/milman-parry-collection/][Context source checked]] — Harvard Milman Parry Collection and Library guide: archival metadata and separately preserved oral-literature records; no actual record associations used.
+
+*** Musicology and listening evaluation
+- [[file:../../ethnomusicology-methods/mmm-main-153/README.md][MMM-MAIN-153 — Unknown is not absent: a finite consistency audit for comparative polyphony metadata]]
+  - [[https://www.unesco.org/archives/multimedia/document-1737][Context source checked]] — UNESCO, Georgian Polyphonic Singing, Chakrulo, archive description only. Preserve unknown versus absence; no recordings or excerpts used.
+
+** Mathematics, statistics and decision theory
+*** Decision theory and uncertainty
+- [[file:../../formal-methods/mmm-main-148/README.md][MMM-MAIN-148 — Correlation of target-scope qualifications changes optimal contingent evidence cost despite identical marginals]]
+  - [[https://doi.org/10.1016/S0304-3975(01)00144-X][Context source checked]] — Buhrman and de Wolf (2002), Complexity measures and decision tree complexity; PROV-O and Ben-David et al. supply distinct certificate, provenance and transfer contexts.
+- [[file:../../formal-methods/mmm-main-150/README.md][MMM-MAIN-150 — Marginally identified evidence routes: worst-case cost versus worst-case regret]]
+  - [[https://arxiv.org/abs/1401.7043][Context source checked]] — Mastin, Jaillet and Chin (2014), Randomized Minmax Regret: distinct adversary information assumptions.
+- [[file:../../formal-methods/mmm-main-152/README.md][MMM-MAIN-152 — Value of imperfect calibration in an abstract two-route evidence decision]]
+  - [[https://doi.org/10.1515/em-2021-0012][Context source checked]] — Jackson et al. (2021), A guide to value of information methods: EVSI and EVPI; invented nonmedical costs and calibration law.
+- [[file:../../formal-methods/mmm-main-154/README.md][MMM-MAIN-154 — Finite-horizon calibration stopping under a stipulated prior]]
+  - [[https://pubmed.ncbi.nlm.nih.gov/22908218/][Context source checked]] — Rossell and Müller (2013), Sequential stopping for high-throughput experiments: adaptive stopping context; no empirical or clinical study replicated.
+- [[file:../../formal-methods/mmm-main-156/README.md][MMM-MAIN-156 — A sharp prior-shift radius for two fixed calibration rules]]
+  - [[https://pmc.ncbi.nlm.nih.gov/articles/PMC3520501/][Context source checked]] — Rossell and Müller (2013), Sequential stopping for high-throughput experiments; sensitivity of already-fixed policies is a different mathematical target.
+- [[file:../../formal-methods/mmm-main-158/README.md][MMM-MAIN-158 — Randomized minimax regret between two frozen calibration rules under bounded prior shift]]
+  - [[https://arxiv.org/abs/1401.7043][Context source checked]] — Mastin, Jaillet and Chin (2014), Randomized Minmax Regret; exact total-variation two-rule comparison.
+- [[file:../../formal-methods/mmm-main-160/README.md][MMM-MAIN-160 — Comparator information changes minimax regret under prior ambiguity]]
+  - [[https://arxiv.org/abs/1401.7043][Context source checked]] — Mastin, Jaillet and Chin (2014), Randomized Minmax Regret; comparator information alters the decision objective.
+
+** Research methodology and epistemology
+*** Evidence, measurement and interpretation
+- [[file:../../formal-methods/mmm-main-146/README.md][MMM-MAIN-146 — Local sufficiency is not transfer sufficiency: exhaustive boundary changes in three-bit truth tables]]
+  - [[https://doi.org/10.1007/s10994-009-5152-4][Context source checked]] — Ben-David et al. (2010), A theory of learning from different domains: source/target transfer context, not a derivation of the theorem.
+- [[file:../../scenario-methods/mmm-main-149/README.md][MMM-MAIN-149 — Set-valued speculative hypotheses can lose discriminating observations under marginal projection]]
+  - [[https://www.upress.umn.edu/9780816689040/summa-technologiae/][Context source checked]] — Lem, Summa Technologiae (1964; Joanna Zylinska translation), publisher description: speculative premise as motivation; mathematical support sets invented.
+
+** Social sciences
+*** Anthropology, ethnobotany and oral knowledge
+- [[file:../../heritage-documentation/mmm-srf-032/README.md][MMM-SRF-032 — Analogy is not continuity: an evidence-placement model for documenting vernacular tool traditions]]
+  - [[https://etnografskimuzej.rs/en/zbirka/agriculture/][Context source checked]] — Ethnographic Museum, Agriculture: catalogue entry 5106 and separate curatorial analogy to Vinča flint. No proof of continuity.
+- [[file:../../heritage-documentation/mmm-srf-033/README.md][MMM-SRF-033 — Regional labels and technique labels are not interchangeable in heritage catalogs]]
+  - [[https://etnografskimuzej.rs/en/zbirka/embroidery-and-lace/][Context source checked]] — Ethnographic Museum, Embroidery and lace: 3,422 holdings and contrasting cataloguing criteria. Tables entirely invented.
+- [[file:../../heritage-documentation/mmm-srf-034/README.md][MMM-SRF-034 — Workshop coverage versus item coverage in heritage collection audits]]
+  - [[https://etnografskimuzej.rs/en/zbirka/crafts/][Context source checked]] — Ethnographic Museum, Crafts: 2,300 reported items; workshop-level counts not supplied. All sampling frames hypothetical.
+
+*** Archaeology and archaeogenetics
+- [[file:../../archaeological-methods/mmm-srs-032/README.md][MMM-SRS-032 — Chronological gaps and durations: why separate summaries do not identify an ordering event]]
+  - [[https://www.cambridge.org/core/journals/antiquity/article/abs/end-of-the-affair-formal-chronological-modelling-for-the-top-of-the-neolithic-tell-of-vincabelo-brdo/70C03C6FB507DADFE9E573DF968A7351][Context source checked]] — Tasić et al. (2015), The end of the affair: public abstract verifies contextual modeled chronology statements. Toy gap and duration margins are invented, not posterior draws.
+
+*** Identity studies and cultural evolution
+- [[file:../../social-theory-methods/mmm-main-161/README.md][MMM-MAIN-161 — Identical profile–appraisal observations need not identify a direction of influence]]
+  - [[https://cup.columbia.edu/book/you-and-your-profile/9780231196017/][Context source checked]] — Moeller and D’Ambrosio (2021), You and Your Profile: public publisher description supports conceptual motivation, not a binary model of identity.
+
+*** Political science and social choice
+- [[file:../../governance-methods/mmm-main-157/README.md][MMM-MAIN-157 — Accessibility of exit and voice separately need not establish their composition]]
+  - [[https://www.aeaweb.org/articles?id=10.1257/aer.100.3.641][Context source checked]] — Hirschman (1970), Exit, Voice, and Loyalty; Ostrom (2010), Beyond Markets and States; artificial reachability, not institutional evidence.
+
+** Systems science and control theory
+*** Aggregation and joint structure
+- [[file:../../cybernetics/mmm-main-145/README.md][MMM-MAIN-145 — Pairwise compatibility does not determine the minimum response repertoire]]
+  - [[https://www.inist.org/Library/1956.Ashby.Introduction%20to%20Cybernetics.Chapman%20and%20Hall.pdf#page=110][Context source checked]] — Ashby, An Introduction to Cybernetics (1956), pp. 206–207: requisite variety context; the exact static hitting-set result is separate.
+- [[file:../../systems-methods/mmm-main-159/README.md][MMM-MAIN-159 — Contextual capabilities: a threshold coverage audit beyond equal marginal availability]]
+  - [[https://pmc.ncbi.nlm.nih.gov/articles/PMC15929/][Context source checked]] — Tononi, Sporns and Edelman (1999), Measures of degeneracy and redundancy in biological networks: context-related functions; abstract threshold example, no biological model.
+

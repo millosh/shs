@@ -1,0 +1,1 @@
+PASS: independent eight-state observation and replacement oracle; exact effect contrast.

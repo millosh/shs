@@ -1,0 +1,60 @@
+{
+  "family": "all forward-edge assignments on ordered 4-vertex DAG; L* I ending at designated artifact; analogy is noncertifying",
+  "graphs": 4096,
+  "untyped_reachable": 3927,
+  "typed_reachable": 1423,
+  "untyped_only": 2504,
+  "typed_longer": 274,
+  "histogram": [
+    {
+      "untyped": 1,
+      "typed": 1,
+      "count": 1024
+    },
+    {
+      "untyped": 1,
+      "typed": 2,
+      "count": 248
+    },
+    {
+      "untyped": 1,
+      "typed": 3,
+      "count": 18
+    },
+    {
+      "untyped": 1,
+      "typed": null,
+      "count": 1782
+    },
+    {
+      "untyped": 2,
+      "typed": 2,
+      "count": 124
+    },
+    {
+      "untyped": 2,
+      "typed": 3,
+      "count": 8
+    },
+    {
+      "untyped": 2,
+      "typed": null,
+      "count": 696
+    },
+    {
+      "untyped": 3,
+      "typed": 3,
+      "count": 1
+    },
+    {
+      "untyped": 3,
+      "typed": null,
+      "count": 26
+    },
+    {
+      "untyped": null,
+      "typed": null,
+      "count": 169
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "families": 3375,
+  "greedy_minus_optimal_test_count_histogram": {
+    "0": 3351,
+    "1": 24
+  },
+  "max_gap": 1,
+  "witness": {
+    "masks": [
+      3,
+      5,
+      10
+    ],
+    "greedy_order": [
+      0,
+      1,
+      2
+    ],
+    "optimal_order": [
+      1,
+      2,
+      0
+    ],
+    "greedy_cost": 7,
+    "optimal_cost": 6,
+    "retained": 0
+  }
+}

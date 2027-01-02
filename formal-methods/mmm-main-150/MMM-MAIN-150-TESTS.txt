@@ -1,0 +1,1 @@
+PASS: 15 interval fixtures, eight world cost enumeration and endpoint lower bound; 121 grid comparisons each.

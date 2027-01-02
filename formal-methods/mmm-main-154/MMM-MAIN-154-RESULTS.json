@@ -1,0 +1,1055 @@
+{
+  "horizon": 6,
+  "rows": [
+    {
+      "charge": "0",
+      "optimal_adaptive_cost": "25745/8192",
+      "expected_draws": "4683/1280",
+      "best_fixed_n": 6,
+      "best_fixed_cost": "25745/8192",
+      "adaptive_gain": "0",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "continue"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "continue"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "continue"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "continue"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "continue"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "continue"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "continue"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "continue"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "continue"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "continue"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    },
+    {
+      "charge": "1/128",
+      "optimal_adaptive_cost": "16191/5120",
+      "expected_draws": "15/8",
+      "best_fixed_n": 3,
+      "best_fixed_cost": "4059/1280",
+      "adaptive_gain": "9/1024",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "continue"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "continue"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "continue"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "S"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "continue"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "continue"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    },
+    {
+      "charge": "1/64",
+      "optimal_adaptive_cost": "8133/2560",
+      "expected_draws": "15/8",
+      "best_fixed_n": 2,
+      "best_fixed_cost": "51/16",
+      "adaptive_gain": "27/2560",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "continue"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "continue"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "continue"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "S"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "continue"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    },
+    {
+      "charge": "1/32",
+      "optimal_adaptive_cost": "205/64",
+      "expected_draws": "3/2",
+      "best_fixed_n": 1,
+      "best_fixed_cost": "103/32",
+      "adaptive_gain": "1/64",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "continue"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "continue"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "S"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "S"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    },
+    {
+      "charge": "1/24",
+      "optimal_adaptive_cost": "103/32",
+      "expected_draws": "3/2",
+      "best_fixed_n": 1,
+      "best_fixed_cost": "155/48",
+      "adaptive_gain": "1/96",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "continue"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "continue"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "S"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "S"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    },
+    {
+      "charge": "1/16",
+      "optimal_adaptive_cost": "13/4",
+      "expected_draws": "0",
+      "best_fixed_n": 0,
+      "best_fixed_cost": "13/4",
+      "adaptive_gain": "0",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "S"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "S"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "S"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    },
+    {
+      "charge": "1/8",
+      "optimal_adaptive_cost": "13/4",
+      "expected_draws": "0",
+      "best_fixed_n": 0,
+      "best_fixed_cost": "13/4",
+      "adaptive_gain": "0",
+      "rules": [
+        {
+          "n": 0,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 1,
+          "h": 1,
+          "action": "S"
+        },
+        {
+          "n": 2,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 2,
+          "h": 2,
+          "action": "S"
+        },
+        {
+          "n": 3,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 3,
+          "h": 3,
+          "action": "S"
+        },
+        {
+          "n": 4,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 4,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 5,
+          "h": 4,
+          "action": "S"
+        },
+        {
+          "n": 5,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 0,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 1,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 2,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 3,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 4,
+          "action": "T"
+        },
+        {
+          "n": 6,
+          "h": 5,
+          "action": "S"
+        },
+        {
+          "n": 6,
+          "h": 6,
+          "action": "S"
+        }
+      ]
+    }
+  ]
+}

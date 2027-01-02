@@ -1,0 +1,51 @@
+{
+  "conditional_gains": [
+    "0",
+    "7/64",
+    "3/64",
+    "-3/64",
+    "-1/32"
+  ],
+  "rows": [
+    {
+      "radius": "0",
+      "min_gain": "1/64",
+      "max_gain": "1/64",
+      "adaptive_probability": "1",
+      "mixed_regret": "0",
+      "best_pure_regret": "0"
+    },
+    {
+      "radius": "1/20",
+      "min_gain": "1/128",
+      "max_gain": "3/128",
+      "adaptive_probability": "1",
+      "mixed_regret": "0",
+      "best_pure_regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "min_gain": "0",
+      "max_gain": "1/32",
+      "adaptive_probability": "1",
+      "mixed_regret": "0",
+      "best_pure_regret": "0"
+    },
+    {
+      "radius": "3/20",
+      "min_gain": "-1/128",
+      "max_gain": "5/128",
+      "adaptive_probability": "5/6",
+      "mixed_regret": "5/768",
+      "best_pure_regret": "1/128"
+    },
+    {
+      "radius": "1/5",
+      "min_gain": "-1/64",
+      "max_gain": "3/64",
+      "adaptive_probability": "3/4",
+      "mixed_regret": "3/256",
+      "best_pure_regret": "1/64"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+PASS: per-candidate short-circuit counts for six orders over all 3375 families.

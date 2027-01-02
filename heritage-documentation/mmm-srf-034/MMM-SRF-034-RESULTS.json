@@ -1,0 +1,152 @@
+[
+  {
+    "workshop_item_counts": [
+      1,
+      1,
+      1,
+      9
+    ],
+    "uniform_four_item_all_workshops": "1/55",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      1,
+      2,
+      8
+    ],
+    "uniform_four_item_all_workshops": "16/495",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      1,
+      3,
+      7
+    ],
+    "uniform_four_item_all_workshops": "7/165",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      1,
+      4,
+      6
+    ],
+    "uniform_four_item_all_workshops": "8/165",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      1,
+      5,
+      5
+    ],
+    "uniform_four_item_all_workshops": "5/99",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      2,
+      2,
+      7
+    ],
+    "uniform_four_item_all_workshops": "28/495",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "uniform_four_item_all_workshops": "4/55",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "uniform_four_item_all_workshops": "8/99",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      3,
+      3,
+      5
+    ],
+    "uniform_four_item_all_workshops": "1/11",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      1,
+      3,
+      4,
+      4
+    ],
+    "uniform_four_item_all_workshops": "16/165",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      2,
+      2,
+      2,
+      6
+    ],
+    "uniform_four_item_all_workshops": "16/165",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      2,
+      2,
+      3,
+      5
+    ],
+    "uniform_four_item_all_workshops": "4/33",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      2,
+      2,
+      4,
+      4
+    ],
+    "uniform_four_item_all_workshops": "64/495",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "uniform_four_item_all_workshops": "8/55",
+    "one_per_workshop_all_workshops": "1"
+  },
+  {
+    "workshop_item_counts": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "uniform_four_item_all_workshops": "9/55",
+    "one_per_workshop_all_workshops": "1"
+  }
+]

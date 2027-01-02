@@ -1,0 +1,28 @@
+{
+  "scope": "4 labelled disturbance classes, 3 abstract response types; every nonempty acceptable set allowed, known context; no simultaneous consumption",
+  "families": 2401,
+  "histogram": [
+    {
+      "minimum_repertoire": 1,
+      "disjoint_lower_bound": 1,
+      "count": 721
+    },
+    {
+      "minimum_repertoire": 2,
+      "disjoint_lower_bound": 1,
+      "count": 60
+    },
+    {
+      "minimum_repertoire": 2,
+      "disjoint_lower_bound": 2,
+      "count": 1488
+    },
+    {
+      "minimum_repertoire": 3,
+      "disjoint_lower_bound": 3,
+      "count": 132
+    }
+  ],
+  "pairwise_bound_strict": 60,
+  "pairwise_compatible_but_no_universal_response": 60
+}

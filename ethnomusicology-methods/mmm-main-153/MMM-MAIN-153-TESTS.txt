@@ -1,0 +1,1 @@
+PASS: independent field factorization and inclusion-exclusion exact counts for 19683 ternary triples.

@@ -1,0 +1,1 @@
+PASS: all 15 masks and 105 hypothesis pairs, independent coordinate projection masks.

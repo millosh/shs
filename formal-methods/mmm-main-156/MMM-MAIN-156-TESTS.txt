@@ -1,0 +1,1 @@
+PASS ordered six-draw strings, witness and all single transfers with sharp span bound.

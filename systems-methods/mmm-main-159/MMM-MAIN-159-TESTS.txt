@@ -1,0 +1,1 @@
+PASS: 32768 row-word matrices inspected, 1000 eligible; exact count and witness agreement

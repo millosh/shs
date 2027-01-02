@@ -1,0 +1,1 @@
+PASS: seven independent pigeonhole bounds and binary completion formula; all 64 evidence placements.

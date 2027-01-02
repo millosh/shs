@@ -1,0 +1,64 @@
+{
+  "hypothetical_gaps": [
+    5,
+    10,
+    15,
+    20,
+    25
+  ],
+  "hypothetical_durations": [
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "histogram": [
+    {
+      "strictly_after_count": 2,
+      "couplings": 4,
+      "witness": [
+        6,
+        12,
+        15,
+        3,
+        9
+      ]
+    },
+    {
+      "strictly_after_count": 3,
+      "couplings": 48,
+      "witness": [
+        3,
+        12,
+        15,
+        6,
+        9
+      ]
+    },
+    {
+      "strictly_after_count": 4,
+      "couplings": 60,
+      "witness": [
+        3,
+        6,
+        15,
+        9,
+        12
+      ]
+    },
+    {
+      "strictly_after_count": 5,
+      "couplings": 8,
+      "witness": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    }
+  ],
+  "minimum_fraction": 0.4,
+  "maximum_fraction": 1.0
+}

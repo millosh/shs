@@ -1,0 +1,51 @@
+{
+  "gains": [
+    "0",
+    "7/64",
+    "3/64",
+    "-3/64",
+    "-1/32"
+  ],
+  "rows": [
+    {
+      "radius": "0",
+      "prior_comparator_mix": "1",
+      "prior_comparator_regret": "0",
+      "world_comparator_mix": "1",
+      "world_comparator_regret": "1/64",
+      "world_regret_of_prior_mix": "1/64"
+    },
+    {
+      "radius": "1/20",
+      "prior_comparator_mix": "1",
+      "prior_comparator_regret": "0",
+      "world_comparator_mix": "1",
+      "world_comparator_regret": "23/1280",
+      "world_regret_of_prior_mix": "23/1280"
+    },
+    {
+      "radius": "1/10",
+      "prior_comparator_mix": "1",
+      "prior_comparator_regret": "0",
+      "world_comparator_mix": "1",
+      "world_comparator_regret": "13/640",
+      "world_regret_of_prior_mix": "13/640"
+    },
+    {
+      "radius": "3/20",
+      "prior_comparator_mix": "5/6",
+      "prior_comparator_regret": "5/768",
+      "world_comparator_mix": "1",
+      "world_comparator_regret": "29/1280",
+      "world_regret_of_prior_mix": "37/1536"
+    },
+    {
+      "radius": "1/5",
+      "prior_comparator_mix": "3/4",
+      "prior_comparator_regret": "3/256",
+      "world_comparator_mix": "1",
+      "world_comparator_regret": "1/40",
+      "world_regret_of_prior_mix": "17/640"
+    }
+  ]
+}

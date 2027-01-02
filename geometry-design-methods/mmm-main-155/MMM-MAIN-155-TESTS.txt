@@ -1,0 +1,1 @@
+PASS: rational truncated-series tail bounds, 44 curve points, strict interior inequality and maximum/mean checks.

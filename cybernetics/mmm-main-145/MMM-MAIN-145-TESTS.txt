@@ -1,0 +1,1 @@
+PASS: all 2401 set families; explicit response assignments and union-size lower bound, triangular obstruction.
